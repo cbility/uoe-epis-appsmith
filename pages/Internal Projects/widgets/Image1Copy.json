@@ -32,6 +32,8 @@
   "needsErrorInfo": false,
   "objectFit": "contain",
   "onClick": "",
+  "originalBottomRow": 11,
+  "originalTopRow": 6,
   "parentColumnSpace": 23.390518188476562,
   "parentId": "0",
   "parentRowSpace": 10,

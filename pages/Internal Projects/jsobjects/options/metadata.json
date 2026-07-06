@@ -1,8 +1,8 @@
 {
   "gitSyncId": "67c81d0c4c2e425beef6a201_ed33b60d-0ae1-4fc4-94d9-3db1b3c9b98e",
-  "id": "Internal Projects_page",
+  "id": "Internal Projects_options",
   "unpublishedCollection": {
-    "name": "page",
+    "name": "options",
     "pageId": "Internal Projects",
     "pluginId": "js-plugin",
     "pluginType": "JS",
@@ -16,8 +16,8 @@
         "value": "InternalRiskStatusSelect.data.map(row => ({\n  label: row.internal_risk_status_name,\n  value: row.internal_risk_status_name\n}))"
       },
       {
-        "name": "myVar2",
-        "value": "{}"
+        "name": "internalWorkScheme",
+        "value": "InternalWorkSchemeSelect.data.map(row => ({\n  label: row.internal_work_scheme_name,\n  value: row.internal_work_scheme_name\n}))"
       }
     ]
   }

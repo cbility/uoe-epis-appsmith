@@ -1,0 +1,1 @@
+SELECT * FROM projects."internal_work_scheme" ORDER BY sort_order

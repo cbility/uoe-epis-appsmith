@@ -269,6 +269,9 @@
     },
     {
       "key": "schema.__root_schema__.children.inception_date.maxDate"
+    },
+    {
+      "key": "schema.__root_schema__.children.work_scheme.options"
     }
   ],
   "dynamicHeight": "FIXED",
@@ -318,6 +321,8 @@
   "maxDynamicHeight": 9000,
   "minDynamicHeight": 4,
   "onSubmit": "{{ProjectUpdateQuery.run(() => InternalProjectSelectQuery.run(), (error) => showAlert(`Error while updating resource!\\n ${error}`,'error'))}}",
+  "originalBottomRow": 91,
+  "originalTopRow": 11,
   "parentColumnSpace": 16.3125,
   "parentId": "0",
   "parentRowSpace": 10,
@@ -389,7 +394,7 @@
           "children": {},
           "dataType": "string",
           "defaultValue": "{{((sourceData, formData, fieldState) => (sourceData.energy_project_name))(update_form.sourceData, update_form.formData, update_form.fieldState)}}",
-          "fieldType": "Text Input",
+          "fieldType": "Multiline Text Input",
           "iconAlign": "left",
           "identifier": "energy_project_name",
           "isCustomField": false,
@@ -422,7 +427,8 @@
           "label": "Energy Risk Description",
           "labelTextSize": "0.875rem",
           "originalIdentifier": "energy_risk_description",
-          "position": 13
+          "position": 13,
+          "tooltip": "Justification for the risk status assigned to the project"
         },
         "energy_risk_status": {
           "accentColor": "{{((sourceData, formData, fieldState) => ((appsmith.theme.colors.primaryColor)))(update_form.sourceData, update_form.formData, update_form.fieldState)}}",
@@ -441,7 +447,7 @@
           "isVisible": true,
           "label": "Energy Risk Status",
           "labelTextSize": "0.875rem",
-          "options": "{{page.internalProjectRiskStatus}}",
+          "options": "{{options.internalProjectRiskStatus}}",
           "originalIdentifier": "energy_risk_status",
           "position": 12,
           "serverSideFiltering": false
@@ -463,10 +469,11 @@
           "isVisible": true,
           "label": "Energy Status",
           "labelTextSize": "0.875rem",
-          "options": "{{page.internalProjectStatus}}",
+          "options": "{{options.internalProjectStatus }}",
           "originalIdentifier": "energy_status",
           "position": 11,
-          "serverSideFiltering": false
+          "serverSideFiltering": false,
+          "tooltip": ""
         },
         "inception_date": {
           "accentColor": "{{((sourceData, formData, fieldState) => ((appsmith.theme.colors.primaryColor)))(update_form.sourceData, update_form.formData, update_form.fieldState)}}",
@@ -488,11 +495,12 @@
           "label": "Inception Date",
           "labelTextSize": "0.875rem",
           "maxDate": "{{((sourceData, formData, fieldState) => (new Date()))(update_form.sourceData, update_form.formData, update_form.fieldState)}}",
-          "minDate": "1920-12-31T18:30:00.000Z",
+          "minDate": "2015-12-31T18:30:00.000+00:00",
           "originalIdentifier": "inception_date",
           "position": 5,
           "shortcuts": false,
-          "timePrecision": "None"
+          "timePrecision": "None",
+          "tooltip": "Date of the idea for the project. Required for non-legacy projects."
         },
         "internal_details_id": {
           "accentColor": "{{((sourceData, formData, fieldState) => ((appsmith.theme.colors.primaryColor)))(update_form.sourceData, update_form.formData, update_form.fieldState)}}",
@@ -651,19 +659,21 @@
           "children": {},
           "dataType": "string",
           "defaultValue": "{{((sourceData, formData, fieldState) => (sourceData.work_scheme))(update_form.sourceData, update_form.formData, update_form.fieldState)}}",
-          "fieldType": "Text Input",
-          "iconAlign": "left",
+          "fieldType": "Select",
           "identifier": "work_scheme",
           "isCustomField": false,
-          "isDisabled": true,
-          "isRequired": false,
-          "isSpellCheck": false,
+          "isDisabled": false,
+          "isFilterable": false,
+          "isRequired": true,
           "isVisible": true,
-          "label": "Work Scheme",
+          "label": "Work Programme",
           "labelTextSize": "0.875rem",
+          "options": "{{options.internalWorkScheme}}",
           "originalIdentifier": "work_scheme",
           "position": 6,
-          "sourceData": "No Scheme"
+          "serverSideFiltering": false,
+          "sourceData": "No Scheme",
+          "tooltip": "If this project is associated with a programme of works then select the programme here. If there is no programme, select \"No Programme\""
         }
       },
       "dataType": "object",
