@@ -1,0 +1,13 @@
+INSERT INTO projects.internaldetails (
+	"projectid",
+	"internalprojectmanager",
+	"internalriskdescription",
+	"internalriskstatusname",
+	"internalstatusname"
+) VALUES (
+	'{{this.params.projectid}}',
+	'{{form_insertNewProject.formData.internalprojectmanager}}',
+	'{{form_insertNewProject.formData.internalriskdescription}}',
+	'{{form_insertNewProject.formData.internalriskstatusname}}',
+	'{{form_insertNewProject.formData.internalstatusname}}'
+) 

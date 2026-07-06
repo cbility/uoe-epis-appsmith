@@ -1,0 +1,1121 @@
+{
+  "accentColor": "{{appsmith.theme.colors.primaryColor}}",
+  "allowAddNewRow": "{{projects.cfiIsEditable}}",
+  "animateLoading": true,
+  "borderColor": "#E0DEDE",
+  "borderRadius": "{{appsmith.theme.borderRadius.appBorderRadius}}",
+  "borderWidth": "1",
+  "bottomRow": 114,
+  "boxShadow": "{{appsmith.theme.boxShadow.appBoxShadow}}",
+  "canFreezeColumn": true,
+  "childStylesheet": {
+    "button": {
+      "borderRadius": "{{appsmith.theme.borderRadius.appBorderRadius}}",
+      "boxShadow": "none",
+      "buttonColor": "{{appsmith.theme.colors.primaryColor}}"
+    },
+    "editActions": {
+      "discardBorderRadius": "{{appsmith.theme.borderRadius.appBorderRadius}}",
+      "discardButtonColor": "{{appsmith.theme.colors.primaryColor}}",
+      "saveBorderRadius": "{{appsmith.theme.borderRadius.appBorderRadius}}",
+      "saveButtonColor": "{{appsmith.theme.colors.primaryColor}}"
+    },
+    "iconButton": {
+      "borderRadius": "{{appsmith.theme.borderRadius.appBorderRadius}}",
+      "boxShadow": "none",
+      "buttonColor": "{{appsmith.theme.colors.primaryColor}}"
+    },
+    "menuButton": {
+      "borderRadius": "{{appsmith.theme.borderRadius.appBorderRadius}}",
+      "boxShadow": "none",
+      "menuColor": "{{appsmith.theme.colors.primaryColor}}"
+    }
+  },
+  "columnOrder": [
+    "descriptionofwork",
+    "campusid",
+    "worktypeid",
+    "customColumn4",
+    "customColumn1",
+    "equipmentcost",
+    "materialscost",
+    "labourcost",
+    "consultancycost",
+    "contingencycost",
+    "unspecifiedcost",
+    "campus",
+    "workType",
+    "customColumn3",
+    "cfino",
+    "projectworkid",
+    "legacyfundingsource",
+    "customColumn2",
+    "customColumn6",
+    "customColumn5",
+    "customColumn8",
+    "customColumn7"
+  ],
+  "columnUpdatedAt": 1755177977120,
+  "columnWidthMap": {
+    "Persistence_Factor": 273,
+    "Persistence_Factor_Source": 241,
+    "campus": 374,
+    "campusDetail": 276,
+    "campusid": 250,
+    "consultancycost": 191,
+    "contingencycost": 185,
+    "customColumn1": 172,
+    "customColumn2": 118,
+    "customColumn4": 211,
+    "customColumn8": 127,
+    "descriptionofwork": 200,
+    "equipmentcost": 184,
+    "materialscost": 171,
+    "workType": 350,
+    "worktypeid": 293
+  },
+  "compactMode": "SHORT",
+  "customIsLoading": false,
+  "customIsLoadingValue": "",
+  "defaultNewRow": "",
+  "defaultPageSize": 0,
+  "defaultSelectedRowIndex": 0,
+  "defaultSelectedRowIndices": [
+    0
+  ],
+  "delimiter": ",",
+  "dynamicBindingPathList": [
+    {
+      "key": "tableData"
+    },
+    {
+      "key": "primaryColumns.descriptionofwork.computedValue"
+    },
+    {
+      "key": "primaryColumns.descriptionofwork.isCellEditable"
+    },
+    {
+      "key": "primaryColumns.worktypeid.computedValue"
+    },
+    {
+      "key": "primaryColumns.worktypeid.isCellEditable"
+    },
+    {
+      "key": "primaryColumns.worktypeid.selectOptions"
+    },
+    {
+      "key": "primaryColumns.worktypeid.newRowSelectOptions"
+    },
+    {
+      "key": "primaryColumns.consultancycost.computedValue"
+    },
+    {
+      "key": "primaryColumns.consultancycost.isCellEditable"
+    },
+    {
+      "key": "primaryColumns.contingencycost.computedValue"
+    },
+    {
+      "key": "primaryColumns.contingencycost.isCellEditable"
+    },
+    {
+      "key": "primaryColumns.equipmentcost.computedValue"
+    },
+    {
+      "key": "primaryColumns.equipmentcost.isCellEditable"
+    },
+    {
+      "key": "primaryColumns.labourcost.computedValue"
+    },
+    {
+      "key": "primaryColumns.labourcost.isCellEditable"
+    },
+    {
+      "key": "primaryColumns.materialscost.computedValue"
+    },
+    {
+      "key": "primaryColumns.materialscost.isCellEditable"
+    },
+    {
+      "key": "primaryColumns.campus.computedValue"
+    },
+    {
+      "key": "primaryColumns.workType.computedValue"
+    },
+    {
+      "key": "primaryColumns.customColumn1.computedValue"
+    },
+    {
+      "key": "primaryColumns.campusid.computedValue"
+    },
+    {
+      "key": "primaryColumns.campusid.isCellEditable"
+    },
+    {
+      "key": "primaryColumns.campusid.selectOptions"
+    },
+    {
+      "key": "primaryColumns.campusid.newRowSelectOptions"
+    },
+    {
+      "key": "primaryColumns.customColumn2.computedValue"
+    },
+    {
+      "key": "primaryColumns.customColumn3.isDisabled"
+    },
+    {
+      "key": "primaryColumns.customColumn3.borderRadius"
+    },
+    {
+      "key": "primaryColumns.customColumn3.boxShadow"
+    },
+    {
+      "key": "allowAddNewRow"
+    },
+    {
+      "key": "accentColor"
+    },
+    {
+      "key": "borderRadius"
+    },
+    {
+      "key": "boxShadow"
+    },
+    {
+      "key": "primaryColumns.customColumn4.selectOptions"
+    },
+    {
+      "key": "primaryColumns.customColumn4.computedValue"
+    },
+    {
+      "key": "primaryColumns.cfino.computedValue"
+    },
+    {
+      "key": "primaryColumns.projectworkid.computedValue"
+    },
+    {
+      "key": "primaryColumns.customColumn5.computedValue"
+    },
+    {
+      "key": "primaryColumns.customColumn6.computedValue"
+    },
+    {
+      "key": "primaryColumns.customColumn7.computedValue"
+    },
+    {
+      "key": "primaryColumns.unspecifiedcost.computedValue"
+    },
+    {
+      "key": "primaryColumns.legacyfundingsource.computedValue"
+    },
+    {
+      "key": "primaryColumns.unspecifiedcost.isCellEditable"
+    }
+  ],
+  "dynamicPropertyPathList": [
+    {
+      "key": "tableData"
+    },
+    {
+      "key": "primaryColumns.descriptionofwork.onSubmit"
+    },
+    {
+      "key": "primaryColumns.worktypeid.onOptionChange"
+    },
+    {
+      "key": "primaryColumns.campusid.onOptionChange"
+    },
+    {
+      "key": "onAddNewRowSave"
+    },
+    {
+      "key": "primaryColumns.customColumn3.menuItems.menuItemi3690icuim.onClick"
+    },
+    {
+      "key": "allowAddNewRow"
+    },
+    {
+      "key": "primaryColumns.descriptionofwork.isCellEditable"
+    },
+    {
+      "key": "primaryColumns.campusid.isCellEditable"
+    },
+    {
+      "key": "primaryColumns.worktypeid.isCellEditable"
+    },
+    {
+      "key": "primaryColumns.equipmentcost.isCellEditable"
+    },
+    {
+      "key": "primaryColumns.materialscost.isCellEditable"
+    },
+    {
+      "key": "primaryColumns.labourcost.isCellEditable"
+    },
+    {
+      "key": "primaryColumns.consultancycost.isCellEditable"
+    },
+    {
+      "key": "primaryColumns.contingencycost.isCellEditable"
+    },
+    {
+      "key": "primaryColumns.customColumn3.isDisabled"
+    },
+    {
+      "key": "primaryColumns.equipmentcost.onSubmit"
+    },
+    {
+      "key": "primaryColumns.materialscost.onSubmit"
+    },
+    {
+      "key": "primaryColumns.labourcost.onSubmit"
+    },
+    {
+      "key": "primaryColumns.consultancycost.onSubmit"
+    },
+    {
+      "key": "primaryColumns.contingencycost.onSubmit"
+    },
+    {
+      "key": "primaryColumns.unspecifiedcost.isCellEditable"
+    }
+  ],
+  "dynamicTriggerPathList": [
+    {
+      "key": "primaryColumns.descriptionofwork.onSubmit"
+    },
+    {
+      "key": "primaryColumns.worktypeid.onOptionChange"
+    },
+    {
+      "key": "primaryColumns.campusid.onOptionChange"
+    },
+    {
+      "key": "onAddNewRowSave"
+    },
+    {
+      "key": "primaryColumns.customColumn3.menuItems.menuItemi3690icuim.onClick"
+    },
+    {
+      "key": "primaryColumns.equipmentcost.onSubmit"
+    },
+    {
+      "key": "primaryColumns.materialscost.onSubmit"
+    },
+    {
+      "key": "primaryColumns.labourcost.onSubmit"
+    },
+    {
+      "key": "primaryColumns.consultancycost.onSubmit"
+    },
+    {
+      "key": "primaryColumns.contingencycost.onSubmit"
+    }
+  ],
+  "enableClientSideSearch": true,
+  "flexVerticalAlignment": "start",
+  "horizontalAlignment": "LEFT",
+  "inlineEditingSaveOption": "CUSTOM",
+  "isLoading": false,
+  "isSortable": true,
+  "isVisible": true,
+  "isVisibleDownload": false,
+  "isVisibleFilters": false,
+  "isVisiblePagination": true,
+  "isVisibleSearch": false,
+  "key": "1a5jy2u036",
+  "label": "Data",
+  "leftColumn": 0,
+  "minWidth": 450,
+  "mobileBottomRow": 29,
+  "mobileLeftColumn": 55,
+  "mobileRightColumn": 64,
+  "mobileTopRow": 1,
+  "needsErrorInfo": false,
+  "onAddNewRowSave": "{{projects.addNewProjectWork()}}",
+  "originalBottomRow": 114,
+  "originalTopRow": 72,
+  "parentColumnSpace": 21.89921875,
+  "parentId": "p3iwtvwdts",
+  "parentRowSpace": 10,
+  "primaryColumnId": "projectworkid",
+  "primaryColumns": {
+    "campus": {
+      "alias": "campus",
+      "allowCellWrapping": false,
+      "allowSameOptionsInNewRow": true,
+      "columnType": "text",
+      "computedValue": "{{(() => { const tableData = table_projectWork.processedTableData || []; return tableData.length > 0 ? tableData.map((currentRow, currentIndex) => ( currentRow[\"campus\"])) :  currentRow[\"campus\"] })()}}",
+      "currencyCode": "USD",
+      "decimals": 0,
+      "enableFilter": true,
+      "enableSort": true,
+      "horizontalAlignment": "LEFT",
+      "id": "campus",
+      "index": 10,
+      "isCellEditable": false,
+      "isCellVisible": true,
+      "isDerived": false,
+      "isDisabled": false,
+      "isDiscardVisible": true,
+      "isEditable": false,
+      "isSaveVisible": true,
+      "isVisible": false,
+      "label": "campusDetail",
+      "notation": "standard",
+      "originalId": "campus",
+      "sticky": "",
+      "textSize": "0.875rem",
+      "thousandSeparator": true,
+      "validation": {},
+      "verticalAlignment": "CENTER",
+      "width": 150
+    },
+    "campusid": {
+      "alias": "campusid",
+      "allowCellWrapping": false,
+      "allowSameOptionsInNewRow": false,
+      "cellBackground": "",
+      "columnType": "select",
+      "computedValue": "{{(() => { const tableData = table_projectWork.processedTableData || []; return tableData.length > 0 ? tableData.map((currentRow, currentIndex) => ( currentRow.campusid || String(currentRow.campusid))) :  currentRow.campusid || String(currentRow.campusid) })()}}",
+      "currencyCode": "USD",
+      "decimals": 0,
+      "enableFilter": true,
+      "enableSort": true,
+      "fontStyle": "",
+      "horizontalAlignment": "LEFT",
+      "id": "campusid",
+      "index": 4,
+      "isCellEditable": "{{table_projectWork.processedTableData.map((currentRow, currentIndex) => ( projects.cfiIsEditable))}}",
+      "isCellVisible": true,
+      "isDerived": false,
+      "isDisabled": false,
+      "isDiscardVisible": true,
+      "isEditable": true,
+      "isSaveVisible": true,
+      "isVisible": true,
+      "label": "Campus/Energy Network",
+      "newRowSelectOptions": "{{getCampus.data.map(row => ({value: String(row.campusid), label: row.campusname}))}}",
+      "notation": "standard",
+      "onOptionChange": "{{projects.updateCampusDetails(); \n/* reset costs and emission calculations and emission factor options on all affected project assessments because of changed campus */projects.currentCfi.projectAssessments.entries().filter(([_, row]) => row.projectworkid === table_projectWork.triggeredRow.projectworkid).forEach(([index, row]) => {projects.resetFactorGroupOptionsAndCalculations(index, row);}) }}",
+      "originalId": "campusid",
+      "selectOptions": "{{table_projectWork.processedTableData.map((currentRow, currentIndex) => ( getCampus.data.map(row => ({value: row.campusid || String(row.campusid), label: row.campusname}))))}}",
+      "sticky": "",
+      "textColor": "",
+      "textSize": "0.875rem",
+      "thousandSeparator": true,
+      "validation": {
+        "isColumnEditableCellRequired": true
+      },
+      "verticalAlignment": "CENTER",
+      "width": 150
+    },
+    "cfino": {
+      "alias": "cfino",
+      "allowCellWrapping": false,
+      "allowSameOptionsInNewRow": true,
+      "cellBackground": "",
+      "columnType": "text",
+      "computedValue": "{{(() => { const tableData = table_projectWork.processedTableData || []; return tableData.length > 0 ? tableData.map((currentRow, currentIndex) => ( currentRow[\"cfino\"])) :  currentRow[\"cfino\"] })()}}",
+      "currencyCode": "USD",
+      "decimals": 0,
+      "enableFilter": true,
+      "enableSort": true,
+      "fontStyle": "",
+      "horizontalAlignment": "LEFT",
+      "id": "cfino",
+      "index": 9,
+      "isCellEditable": false,
+      "isCellVisible": true,
+      "isDerived": false,
+      "isDisabled": false,
+      "isDiscardVisible": true,
+      "isEditable": false,
+      "isSaveVisible": true,
+      "isVisible": false,
+      "label": "cfino",
+      "notation": "standard",
+      "originalId": "cfino",
+      "sticky": "",
+      "textColor": "",
+      "textSize": "0.875rem",
+      "thousandSeparator": true,
+      "validation": {},
+      "verticalAlignment": "CENTER",
+      "width": 150
+    },
+    "consultancycost": {
+      "alias": "consultancycost",
+      "allowCellWrapping": false,
+      "allowSameOptionsInNewRow": true,
+      "columnType": "currency",
+      "computedValue": "{{(() => { const tableData = table_projectWork.processedTableData || []; return tableData.length > 0 ? tableData.map((currentRow, currentIndex) => ( currentRow[\"consultancycost\"])) :  currentRow[\"consultancycost\"] })()}}",
+      "currencyCode": "GBP",
+      "decimals": 2,
+      "enableFilter": true,
+      "enableSort": true,
+      "horizontalAlignment": "LEFT",
+      "id": "consultancycost",
+      "index": 5,
+      "isCellEditable": "{{table_projectWork.processedTableData.map((currentRow, currentIndex) => ( projects.cfiIsEditable))}}",
+      "isCellVisible": true,
+      "isDerived": false,
+      "isDisabled": false,
+      "isDiscardVisible": true,
+      "isEditable": true,
+      "isSaveVisible": true,
+      "isVisible": true,
+      "label": "Consultancy Cost",
+      "notation": "standard",
+      "onSubmit": "{{projects.currentCfi.projectWork[table_projectWork.triggeredRowIndex].consultancycost = table_projectWork.triggeredRow.consultancycost}}",
+      "originalId": "consultancycost",
+      "sticky": "",
+      "textSize": "0.875rem",
+      "thousandSeparator": true,
+      "validation": {
+        "isColumnEditableCellRequired": true
+      },
+      "verticalAlignment": "CENTER",
+      "width": 150
+    },
+    "contingencycost": {
+      "alias": "contingencycost",
+      "allowCellWrapping": false,
+      "allowSameOptionsInNewRow": true,
+      "columnType": "currency",
+      "computedValue": "{{(() => { const tableData = table_projectWork.processedTableData || []; return tableData.length > 0 ? tableData.map((currentRow, currentIndex) => ( currentRow[\"contingencycost\"])) :  currentRow[\"contingencycost\"] })()}}",
+      "currencyCode": "GBP",
+      "decimals": 2,
+      "enableFilter": true,
+      "enableSort": true,
+      "horizontalAlignment": "LEFT",
+      "id": "contingencycost",
+      "index": 6,
+      "isCellEditable": "{{table_projectWork.processedTableData.map((currentRow, currentIndex) => ( projects.cfiIsEditable))}}",
+      "isCellVisible": true,
+      "isDerived": false,
+      "isDisabled": false,
+      "isDiscardVisible": true,
+      "isEditable": true,
+      "isSaveVisible": true,
+      "isVisible": true,
+      "label": "Contingency Cost",
+      "notation": "standard",
+      "onSubmit": "{{projects.currentCfi.projectWork[table_projectWork.triggeredRowIndex].contingencycost = table_projectWork.triggeredRow.contingencycost}}",
+      "originalId": "contingencycost",
+      "sticky": "",
+      "textSize": "0.875rem",
+      "thousandSeparator": true,
+      "validation": {
+        "isColumnEditableCellRequired": true
+      },
+      "verticalAlignment": "CENTER",
+      "width": 150
+    },
+    "customColumn1": {
+      "alias": "Persistence Factor",
+      "allowCellWrapping": false,
+      "allowSameOptionsInNewRow": true,
+      "buttonStyle": "rgb(3, 179, 101)",
+      "columnType": "number",
+      "computedValue": "{{(() => { const tableData = table_projectWork.processedTableData || []; return tableData.length > 0 ? tableData.map((currentRow, currentIndex) => ( currentRow.workType.persistencefactor)) :  currentRow.workType.persistencefactor })()}}",
+      "currencyCode": "USD",
+      "decimals": 0,
+      "enableFilter": true,
+      "enableSort": true,
+      "horizontalAlignment": "RIGHT",
+      "id": "customColumn1",
+      "index": 10,
+      "isCellEditable": false,
+      "isCellVisible": true,
+      "isDerived": true,
+      "isDisabled": false,
+      "isDiscardVisible": true,
+      "isEditable": false,
+      "isSaveVisible": true,
+      "isVisible": true,
+      "label": "Persistence Factor",
+      "labelColor": "#FFFFFF",
+      "notation": "standard",
+      "originalId": "customColumn1",
+      "sticky": "",
+      "textSize": "0.875rem",
+      "thousandSeparator": true,
+      "validation": {},
+      "verticalAlignment": "CENTER",
+      "width": 150
+    },
+    "customColumn2": {
+      "alias": "Total Cost",
+      "allowCellWrapping": false,
+      "allowSameOptionsInNewRow": true,
+      "buttonStyle": "rgb(3, 179, 101)",
+      "columnType": "currency",
+      "computedValue": "{{(() => { const tableData = table_projectWork.processedTableData || []; return tableData.length > 0 ? tableData.map((currentRow, currentIndex) => ( _.sum([currentRow.equipmentcost, currentRow.consultancycost,currentRow.contingencycost, currentRow.labourcost, currentRow.materialscost,\ncurrentRow.unspecifiedcost]))) :  _.sum([currentRow.equipmentcost, currentRow.consultancycost,currentRow.contingencycost, currentRow.labourcost, currentRow.materialscost,\ncurrentRow.unspecifiedcost]) })()}}",
+      "currencyCode": "GBP",
+      "decimals": 2,
+      "enableFilter": true,
+      "enableSort": true,
+      "horizontalAlignment": "LEFT",
+      "id": "customColumn2",
+      "index": 10,
+      "isCellEditable": false,
+      "isCellVisible": true,
+      "isDerived": true,
+      "isDisabled": false,
+      "isDiscardVisible": true,
+      "isEditable": false,
+      "isSaveVisible": true,
+      "isVisible": true,
+      "label": "Total Cost",
+      "labelColor": "#FFFFFF",
+      "notation": "standard",
+      "originalId": "customColumn2",
+      "sticky": "right",
+      "textSize": "0.875rem",
+      "thousandSeparator": true,
+      "validation": {},
+      "verticalAlignment": "CENTER",
+      "width": 150
+    },
+    "customColumn3": {
+      "alias": "Delete",
+      "allowCellWrapping": false,
+      "allowSameOptionsInNewRow": true,
+      "borderRadius": "{{table_projectWork.processedTableData.map((currentRow, currentIndex) => ( (appsmith.theme.borderRadius.appBorderRadius)))}}",
+      "boxShadow": "{{table_projectWork.processedTableData.map((currentRow, currentIndex) => ( \"none\"))}}",
+      "buttonStyle": "rgb(3, 179, 101)",
+      "columnType": "menuButton",
+      "computedValue": "",
+      "currencyCode": "USD",
+      "customAlias": "",
+      "decimals": 0,
+      "enableFilter": true,
+      "enableSort": true,
+      "horizontalAlignment": "LEFT",
+      "id": "customColumn3",
+      "index": 10,
+      "isCellEditable": false,
+      "isCellVisible": true,
+      "isDerived": true,
+      "isDisabled": "{{table_projectWork.processedTableData.map((currentRow, currentIndex) => ( !projects.cfiIsEditable))}}",
+      "isDiscardVisible": true,
+      "isEditable": false,
+      "isSaveVisible": true,
+      "isVisible": true,
+      "label": "Delete",
+      "labelColor": "#FFFFFF",
+      "menuButtonLabel": " ",
+      "menuButtoniconName": "trash",
+      "menuColor": "rgb(213, 0, 50)",
+      "menuItems": {
+        "menuItemi3690icuim": {
+          "iconName": "trash",
+          "id": "menuItemi3690icuim",
+          "index": 0,
+          "isDisabled": false,
+          "isVisible": true,
+          "label": "Click to confirm delete",
+          "onClick": "{{projects.deleteProjectWork()}}",
+          "widgetId": "3cd6z6u3bp"
+        }
+      },
+      "menuItemsSource": "STATIC",
+      "notation": "standard",
+      "originalId": "customColumn3",
+      "sticky": "",
+      "textSize": "0.875rem",
+      "thousandSeparator": true,
+      "validation": {},
+      "verticalAlignment": "CENTER",
+      "width": 150
+    },
+    "customColumn4": {
+      "alias": "Persistence Factor Source",
+      "allowCellWrapping": false,
+      "allowSameOptionsInNewRow": true,
+      "buttonStyle": "rgb(3, 179, 101)",
+      "columnType": "select",
+      "computedValue": "{{(() => { const tableData = table_projectWork.processedTableData || []; return tableData.length > 0 ? tableData.map((currentRow, currentIndex) => ( currentRow.worktypeid)) :  currentRow.worktypeid })()}}",
+      "currencyCode": "USD",
+      "decimals": 0,
+      "enableFilter": true,
+      "enableSort": true,
+      "horizontalAlignment": "LEFT",
+      "id": "customColumn4",
+      "index": 10,
+      "isCellEditable": false,
+      "isCellVisible": true,
+      "isDerived": true,
+      "isDisabled": false,
+      "isDiscardVisible": true,
+      "isEditable": false,
+      "isSaveVisible": true,
+      "isVisible": true,
+      "label": "Persistence Factor Source",
+      "labelColor": "#FFFFFF",
+      "notation": "standard",
+      "originalId": "customColumn4",
+      "selectOptions": "{{table_projectWork.processedTableData.map((currentRow, currentIndex) => (  getWorkType.data.map(row => ({\n  label: `${row.worktypesource}${row.year ? ' - ' + row.year : ''}`,\n  value: +row.worktypeid\n})) ))}}",
+      "sticky": "",
+      "textSize": "0.875rem",
+      "thousandSeparator": true,
+      "validation": {},
+      "verticalAlignment": "CENTER",
+      "width": 150
+    },
+    "customColumn5": {
+      "alias": "Cost Savings (Annualised)",
+      "allowCellWrapping": true,
+      "allowSameOptionsInNewRow": true,
+      "buttonStyle": "rgb(3, 179, 101)",
+      "columnType": "text",
+      "computedValue": "{{(() => { const tableData = table_projectWork.processedTableData || []; return tableData.length > 0 ? tableData.map((currentRow, currentIndex) => ( '£ ' + (_.sum(projects.currentCfi.projectAssessments.filter(a => a.projectworkid === currentRow.projectworkid).map(a => a.calculatedbaselineltcost - a.calculatedpostprojectltcost)) / currentRow.workType.persistencefactor).toLocaleString(undefined, {minimumFractionDigits: 2, maximumFractionDigits: 2 }) + ' / year')) :  '£ ' + (_.sum(projects.currentCfi.projectAssessments.filter(a => a.projectworkid === currentRow.projectworkid).map(a => a.calculatedbaselineltcost - a.calculatedpostprojectltcost)) / currentRow.workType.persistencefactor).toLocaleString(undefined, {minimumFractionDigits: 2, maximumFractionDigits: 2 }) + ' / year' })()}}",
+      "currencyCode": "USD",
+      "decimals": 0,
+      "enableFilter": true,
+      "enableSort": true,
+      "horizontalAlignment": "LEFT",
+      "id": "customColumn5",
+      "index": 10,
+      "isCellEditable": false,
+      "isCellVisible": true,
+      "isDerived": true,
+      "isDisabled": false,
+      "isDiscardVisible": true,
+      "isEditable": false,
+      "isSaveVisible": true,
+      "isVisible": true,
+      "label": "Cost Savings (Annualised)",
+      "labelColor": "#FFFFFF",
+      "notation": "standard",
+      "originalId": "customColumn5",
+      "sticky": "right",
+      "textSize": "0.875rem",
+      "thousandSeparator": true,
+      "validation": {},
+      "verticalAlignment": "CENTER",
+      "width": 150
+    },
+    "customColumn6": {
+      "alias": "Emission Savings (Total)",
+      "allowCellWrapping": true,
+      "allowSameOptionsInNewRow": true,
+      "buttonStyle": "rgb(3, 179, 101)",
+      "columnType": "text",
+      "computedValue": "{{(() => { const tableData = table_projectWork.processedTableData || []; return tableData.length > 0 ? tableData.map((currentRow, currentIndex) => ( (\n\t_.sum(\nprojects.currentCfi.projectAssessments\n\t\t.filter(a => a.projectworkid === currentRow.projectworkid)\n\t\t.map(a => a.calculatedbaselineltghgemissions - a.calculatedpostprojectltghgemissions)\n\t)\n).toLocaleString(undefined, {minimumFractionDigits: 0, maximumFractionDigits: 0})  + ' tCO2e')) :  (\n\t_.sum(\nprojects.currentCfi.projectAssessments\n\t\t.filter(a => a.projectworkid === currentRow.projectworkid)\n\t\t.map(a => a.calculatedbaselineltghgemissions - a.calculatedpostprojectltghgemissions)\n\t)\n).toLocaleString(undefined, {minimumFractionDigits: 0, maximumFractionDigits: 0})  + ' tCO2e' })()}}",
+      "currencyCode": "USD",
+      "decimals": 0,
+      "enableFilter": true,
+      "enableSort": true,
+      "horizontalAlignment": "LEFT",
+      "id": "customColumn6",
+      "index": 10,
+      "isCellEditable": false,
+      "isCellVisible": true,
+      "isDerived": true,
+      "isDisabled": false,
+      "isDiscardVisible": true,
+      "isEditable": false,
+      "isSaveVisible": true,
+      "isVisible": true,
+      "label": "Emission Savings (Total)",
+      "labelColor": "#FFFFFF",
+      "notation": "standard",
+      "originalId": "customColumn6",
+      "sticky": "right",
+      "textSize": "0.875rem",
+      "thousandSeparator": true,
+      "validation": {},
+      "verticalAlignment": "CENTER",
+      "width": 150
+    },
+    "customColumn7": {
+      "alias": "Simple Payback",
+      "allowCellWrapping": true,
+      "allowSameOptionsInNewRow": true,
+      "buttonStyle": "rgb(3, 179, 101)",
+      "columnType": "text",
+      "computedValue": "{{(() => { const tableData = table_projectWork.processedTableData || []; return tableData.length > 0 ? tableData.map((currentRow, currentIndex) => ( (() => { const assessments = projects.currentCfi.projectAssessments.filter(a => a.projectworkid === currentRow.projectworkid); const denominator = _.sum(assessments.map(a => a.calculatedbaselineltcost - a.calculatedpostprojectltcost)) / currentRow.workType.persistencefactor; if (denominator > 0) { const totalCosts = _.sum([currentRow.equipmentcost, currentRow.consultancycost, currentRow.contingencycost, currentRow.labourcost, currentRow.materialscost]); return (totalCosts / denominator).toLocaleString(undefined, { minimumFractionDigits: 2, maximumFractionDigits: 2 }) + ' years'; } return 'N/A'; })())) :  (() => { const assessments = projects.currentCfi.projectAssessments.filter(a => a.projectworkid === currentRow.projectworkid); const denominator = _.sum(assessments.map(a => a.calculatedbaselineltcost - a.calculatedpostprojectltcost)) / currentRow.workType.persistencefactor; if (denominator > 0) { const totalCosts = _.sum([currentRow.equipmentcost, currentRow.consultancycost, currentRow.contingencycost, currentRow.labourcost, currentRow.materialscost]); return (totalCosts / denominator).toLocaleString(undefined, { minimumFractionDigits: 2, maximumFractionDigits: 2 }) + ' years'; } return 'N/A'; })() })()}}",
+      "currencyCode": "USD",
+      "decimals": 0,
+      "enableFilter": true,
+      "enableSort": true,
+      "horizontalAlignment": "LEFT",
+      "id": "customColumn7",
+      "index": 10,
+      "isCellEditable": false,
+      "isCellVisible": true,
+      "isDerived": true,
+      "isDisabled": false,
+      "isDiscardVisible": true,
+      "isEditable": false,
+      "isSaveVisible": true,
+      "isVisible": true,
+      "label": "Simple Payback",
+      "labelColor": "#FFFFFF",
+      "notation": "standard",
+      "originalId": "customColumn7",
+      "sticky": "right",
+      "textSize": "0.875rem",
+      "thousandSeparator": true,
+      "validation": {},
+      "verticalAlignment": "CENTER",
+      "width": 150
+    },
+    "customColumn8": {
+      "alias": "SMAC",
+      "allowCellWrapping": true,
+      "allowSameOptionsInNewRow": true,
+      "buttonStyle": "rgb(3, 179, 101)",
+      "columnType": "text",
+      "computedValue": "",
+      "currencyCode": "USD",
+      "decimals": 0,
+      "enableFilter": true,
+      "enableSort": true,
+      "horizontalAlignment": "LEFT",
+      "id": "customColumn8",
+      "index": 10,
+      "isCellEditable": false,
+      "isCellVisible": true,
+      "isDerived": true,
+      "isDisabled": false,
+      "isDiscardVisible": true,
+      "isEditable": false,
+      "isSaveVisible": true,
+      "isVisible": true,
+      "label": "SMAC",
+      "labelColor": "#FFFFFF",
+      "notation": "standard",
+      "originalId": "customColumn8",
+      "sticky": "right",
+      "textSize": "0.875rem",
+      "thousandSeparator": true,
+      "validation": {},
+      "verticalAlignment": "CENTER",
+      "width": 150
+    },
+    "descriptionofwork": {
+      "alias": "descriptionofwork",
+      "allowCellWrapping": true,
+      "allowSameOptionsInNewRow": true,
+      "columnType": "text",
+      "computedValue": "{{(() => { const tableData = table_projectWork.processedTableData || []; return tableData.length > 0 ? tableData.map((currentRow, currentIndex) => ( currentRow[\"descriptionofwork\"])) :  currentRow[\"descriptionofwork\"] })()}}",
+      "currencyCode": "USD",
+      "decimals": 0,
+      "enableFilter": true,
+      "enableSort": true,
+      "horizontalAlignment": "LEFT",
+      "id": "descriptionofwork",
+      "index": 1,
+      "isCellEditable": "{{table_projectWork.processedTableData.map((currentRow, currentIndex) => ( projects.cfiIsEditable))}}",
+      "isCellVisible": true,
+      "isDerived": false,
+      "isDisabled": false,
+      "isDiscardVisible": true,
+      "isEditable": true,
+      "isSaveVisible": true,
+      "isVisible": true,
+      "label": "Description of Work",
+      "notation": "standard",
+      "onSubmit": "{{projects.updateDescriptionOfWork()}}",
+      "originalId": "descriptionofwork",
+      "sticky": "",
+      "textSize": "0.875rem",
+      "thousandSeparator": true,
+      "validation": {
+        "isColumnEditableCellRequired": true
+      },
+      "verticalAlignment": "CENTER",
+      "width": 150
+    },
+    "equipmentcost": {
+      "alias": "equipmentcost",
+      "allowCellWrapping": false,
+      "allowSameOptionsInNewRow": true,
+      "columnType": "currency",
+      "computedValue": "{{(() => { const tableData = table_projectWork.processedTableData || []; return tableData.length > 0 ? tableData.map((currentRow, currentIndex) => ( currentRow[\"equipmentcost\"])) :  currentRow[\"equipmentcost\"] })()}}",
+      "currencyCode": "GBP",
+      "decimals": 2,
+      "enableFilter": true,
+      "enableSort": true,
+      "horizontalAlignment": "LEFT",
+      "id": "equipmentcost",
+      "index": 7,
+      "isCellEditable": "{{table_projectWork.processedTableData.map((currentRow, currentIndex) => ( projects.cfiIsEditable))}}",
+      "isCellVisible": true,
+      "isDerived": false,
+      "isDisabled": false,
+      "isDiscardVisible": true,
+      "isEditable": true,
+      "isSaveVisible": true,
+      "isVisible": true,
+      "label": "Equipment Cost",
+      "notation": "standard",
+      "onSubmit": "{{projects.currentCfi.projectWork[table_projectWork.triggeredRowIndex].equipmentcost = table_projectWork.triggeredRow.equipmentcost}}",
+      "originalId": "equipmentcost",
+      "sticky": "",
+      "textSize": "0.875rem",
+      "thousandSeparator": true,
+      "validation": {
+        "isColumnEditableCellRequired": true
+      },
+      "verticalAlignment": "CENTER",
+      "width": 150
+    },
+    "labourcost": {
+      "alias": "labourcost",
+      "allowCellWrapping": false,
+      "allowSameOptionsInNewRow": true,
+      "columnType": "currency",
+      "computedValue": "{{(() => { const tableData = table_projectWork.processedTableData || []; return tableData.length > 0 ? tableData.map((currentRow, currentIndex) => ( currentRow[\"labourcost\"])) :  currentRow[\"labourcost\"] })()}}",
+      "currencyCode": "GBP",
+      "decimals": 2,
+      "enableFilter": true,
+      "enableSort": true,
+      "horizontalAlignment": "LEFT",
+      "id": "labourcost",
+      "index": 8,
+      "isCellEditable": "{{table_projectWork.processedTableData.map((currentRow, currentIndex) => ( projects.cfiIsEditable))}}",
+      "isCellVisible": true,
+      "isDerived": false,
+      "isDisabled": false,
+      "isDiscardVisible": true,
+      "isEditable": true,
+      "isSaveVisible": true,
+      "isVisible": true,
+      "label": "Labour Cost",
+      "notation": "standard",
+      "onSubmit": "{{projects.currentCfi.projectWork[table_projectWork.triggeredRowIndex].labourcost = table_projectWork.triggeredRow.labourcost}}",
+      "originalId": "labourcost",
+      "sticky": "",
+      "textSize": "0.875rem",
+      "thousandSeparator": true,
+      "validation": {
+        "isColumnEditableCellRequired": true
+      },
+      "verticalAlignment": "CENTER",
+      "width": 150
+    },
+    "legacyfundingsource": {
+      "alias": "legacyfundingsource",
+      "allowCellWrapping": false,
+      "allowSameOptionsInNewRow": true,
+      "cellBackground": "",
+      "columnType": "text",
+      "computedValue": "{{(() => { const tableData = table_projectWork.processedTableData || []; return tableData.length > 0 ? tableData.map((currentRow, currentIndex) => ( currentRow[\"legacyfundingsource\"])) :  currentRow[\"legacyfundingsource\"] })()}}",
+      "currencyCode": "USD",
+      "decimals": 0,
+      "enableFilter": true,
+      "enableSort": true,
+      "fontStyle": "",
+      "horizontalAlignment": "LEFT",
+      "id": "legacyfundingsource",
+      "index": 11,
+      "isCellEditable": false,
+      "isCellVisible": true,
+      "isDerived": false,
+      "isDisabled": false,
+      "isDiscardVisible": true,
+      "isEditable": false,
+      "isSaveVisible": true,
+      "isVisible": false,
+      "label": "legacyfundingsource",
+      "notation": "standard",
+      "originalId": "legacyfundingsource",
+      "sticky": "",
+      "textColor": "",
+      "textSize": "0.875rem",
+      "thousandSeparator": true,
+      "validation": {},
+      "verticalAlignment": "CENTER",
+      "width": 150
+    },
+    "materialscost": {
+      "alias": "materialscost",
+      "allowCellWrapping": false,
+      "allowSameOptionsInNewRow": true,
+      "columnType": "currency",
+      "computedValue": "{{(() => { const tableData = table_projectWork.processedTableData || []; return tableData.length > 0 ? tableData.map((currentRow, currentIndex) => ( currentRow[\"materialscost\"])) :  currentRow[\"materialscost\"] })()}}",
+      "currencyCode": "GBP",
+      "decimals": 2,
+      "enableFilter": true,
+      "enableSort": true,
+      "horizontalAlignment": "LEFT",
+      "id": "materialscost",
+      "index": 9,
+      "isCellEditable": "{{table_projectWork.processedTableData.map((currentRow, currentIndex) => ( projects.cfiIsEditable))}}",
+      "isCellVisible": true,
+      "isDerived": false,
+      "isDisabled": false,
+      "isDiscardVisible": true,
+      "isEditable": true,
+      "isSaveVisible": true,
+      "isVisible": true,
+      "label": "Materials Cost",
+      "notation": "standard",
+      "onSubmit": "{{projects.currentCfi.projectWork[table_projectWork.triggeredRowIndex].materialscost = table_projectWork.triggeredRow.materialscost}}",
+      "originalId": "materialscost",
+      "sticky": "",
+      "textSize": "0.875rem",
+      "thousandSeparator": true,
+      "validation": {
+        "isColumnEditableCellRequired": true
+      },
+      "verticalAlignment": "CENTER",
+      "width": 150
+    },
+    "projectworkid": {
+      "alias": "projectworkid",
+      "allowCellWrapping": false,
+      "allowSameOptionsInNewRow": true,
+      "cellBackground": "",
+      "columnType": "number",
+      "computedValue": "{{(() => { const tableData = table_projectWork.processedTableData || []; return tableData.length > 0 ? tableData.map((currentRow, currentIndex) => ( currentRow[\"projectworkid\"])) :  currentRow[\"projectworkid\"] })()}}",
+      "currencyCode": "USD",
+      "decimals": 0,
+      "enableFilter": true,
+      "enableSort": true,
+      "fontStyle": "",
+      "horizontalAlignment": "LEFT",
+      "id": "projectworkid",
+      "index": 11,
+      "isCellEditable": false,
+      "isCellVisible": true,
+      "isDerived": false,
+      "isDisabled": false,
+      "isDiscardVisible": true,
+      "isEditable": false,
+      "isSaveVisible": true,
+      "isVisible": false,
+      "label": "projectworkid",
+      "notation": "standard",
+      "originalId": "projectworkid",
+      "sticky": "",
+      "textColor": "",
+      "textSize": "0.875rem",
+      "thousandSeparator": true,
+      "validation": {},
+      "verticalAlignment": "CENTER",
+      "width": 150
+    },
+    "unspecifiedcost": {
+      "alias": "unspecifiedcost",
+      "allowCellWrapping": false,
+      "allowSameOptionsInNewRow": true,
+      "cellBackground": "",
+      "columnType": "currency",
+      "computedValue": "{{(() => { const tableData = table_projectWork.processedTableData || []; return tableData.length > 0 ? tableData.map((currentRow, currentIndex) => ( currentRow[\"unspecifiedcost\"])) :  currentRow[\"unspecifiedcost\"] })()}}",
+      "currencyCode": "GBP",
+      "decimals": 2,
+      "enableFilter": true,
+      "enableSort": true,
+      "fontStyle": "",
+      "horizontalAlignment": "LEFT",
+      "id": "unspecifiedcost",
+      "index": 10,
+      "isCellEditable": "{{table_projectWork.processedTableData.map((currentRow, currentIndex) => ( projects.cfiIsEditable))}}",
+      "isCellVisible": true,
+      "isDerived": false,
+      "isDisabled": false,
+      "isDiscardVisible": true,
+      "isEditable": false,
+      "isSaveVisible": true,
+      "isVisible": true,
+      "label": "Unspecified Cost",
+      "notation": "standard",
+      "originalId": "unspecifiedcost",
+      "sticky": "",
+      "textColor": "",
+      "textSize": "0.875rem",
+      "thousandSeparator": true,
+      "validation": {},
+      "verticalAlignment": "CENTER",
+      "width": 150
+    },
+    "workType": {
+      "alias": "workType",
+      "allowCellWrapping": false,
+      "allowSameOptionsInNewRow": true,
+      "columnType": "text",
+      "computedValue": "{{(() => { const tableData = table_projectWork.processedTableData || []; return tableData.length > 0 ? tableData.map((currentRow, currentIndex) => ( currentRow[\"workType\"])) :  currentRow[\"workType\"] })()}}",
+      "currencyCode": "USD",
+      "decimals": 0,
+      "enableFilter": true,
+      "enableSort": true,
+      "horizontalAlignment": "LEFT",
+      "id": "workType",
+      "index": 11,
+      "isCellEditable": false,
+      "isCellVisible": true,
+      "isDerived": false,
+      "isDisabled": false,
+      "isDiscardVisible": true,
+      "isEditable": false,
+      "isSaveVisible": true,
+      "isVisible": false,
+      "label": "workTypeDetail",
+      "notation": "standard",
+      "originalId": "workType",
+      "sticky": "",
+      "textSize": "0.875rem",
+      "thousandSeparator": true,
+      "validation": {},
+      "verticalAlignment": "CENTER",
+      "width": 150
+    },
+    "worktypeid": {
+      "alias": "worktypeid",
+      "allowCellWrapping": false,
+      "allowSameOptionsInNewRow": false,
+      "columnType": "select",
+      "computedValue": "{{(() => { const tableData = table_projectWork.processedTableData || []; return tableData.length > 0 ? tableData.map((currentRow, currentIndex) => ( currentRow[\"worktypeid\"])) :  currentRow[\"worktypeid\"] })()}}",
+      "currencyCode": "USD",
+      "decimals": 0,
+      "enableFilter": true,
+      "enableSort": true,
+      "horizontalAlignment": "LEFT",
+      "id": "worktypeid",
+      "index": 3,
+      "isCellEditable": "{{table_projectWork.processedTableData.map((currentRow, currentIndex) => ( projects.cfiIsEditable))}}",
+      "isCellVisible": true,
+      "isDerived": false,
+      "isDisabled": false,
+      "isDiscardVisible": true,
+      "isEditable": true,
+      "isFilterable": true,
+      "isSaveVisible": true,
+      "isVisible": true,
+      "label": "Work Type",
+      "newRowSelectOptions": "{{ getWorkType.data.map(row => ({\n  label: `${row.projecttypename} | ${row.worktypename} | ${row.worktypesource}${row.year ? ' - ' + row.year : ''}`,\n  value: +row.worktypeid\n})) }}\n",
+      "notation": "standard",
+      "onOptionChange": "{{projects.updateWorkTypeDetails(); \n/* reset costs and emission calculations on all affected project assessments because of changed persistance factor */projects.currentCfi.projectAssessments.entries().filter(([_, row]) => row.projectworkid === table_projectWork.triggeredRow.projectworkid).forEach(([index, row]) => {projects.resetEmissionsAndCosts(index, row);}) }}",
+      "originalId": "worktypeid",
+      "selectOptions": "{{table_projectWork.processedTableData.map((currentRow, currentIndex) => (  getWorkType.data.map(row => ({\n  label: `${row.projecttypename} | ${row.worktypename} | ${row.worktypesource}${row.year ? ' - ' + row.year : ''}`,\n  value: +row.worktypeid\n})) ))}}",
+      "sticky": "",
+      "textSize": "0.875rem",
+      "thousandSeparator": true,
+      "validation": {
+        "isColumnEditableCellRequired": true
+      },
+      "verticalAlignment": "CENTER",
+      "width": 150
+    }
+  },
+  "renderMode": "CANVAS",
+  "responsiveBehavior": "fill",
+  "rightColumn": 64,
+  "searchKey": "",
+  "serverSidePaginationEnabled": false,
+  "showInlineEditingOptionDropdown": true,
+  "tableData": "{{projects.currentCfi.projectWork}}",
+  "textSize": "0.875rem",
+  "topRow": 72,
+  "totalRecordsCount": 0,
+  "type": "TABLE_WIDGET_V2",
+  "version": 2,
+  "verticalAlignment": "CENTER",
+  "widgetId": "q9l3mon6dz",
+  "widgetName": "table_projectWork"
+}

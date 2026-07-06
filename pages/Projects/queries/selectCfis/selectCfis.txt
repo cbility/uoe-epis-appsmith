@@ -1,0 +1,12 @@
+SELECT
+  *
+FROM
+  projects.cfi
+WHERE
+projectid = {{appsmith.store.project.projectid}}
+ORDER BY
+  versionnumber
+LIMIT
+  {{table_cfis.pageSize}}
+OFFSET
+  {{table_cfis.pageOffset}}

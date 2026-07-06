@@ -1,0 +1,28 @@
+INSERT INTO projects."project_view" (
+	"project_id",
+	"project_code",
+	"internal_description",
+	"internal_work_scheme_name",
+	"inception_date",
+	"myproject_name",
+	"myproject_link",
+	"is_internal",
+	"is_legacy",
+	"additional_information",
+	"internal_details_id",
+	"internal_status_name"
+)
+VALUES (
+	'{{insert_form.formData.project_id}}',
+	'{{insert_form.formData.project_code}}',
+	'{{insert_form.formData.internal_description}}',
+	'{{insert_form.formData.internal_work_scheme_name}}',
+	'{{insert_form.formData.inception_date}}',
+	'{{insert_form.formData.myproject_name}}',
+	'{{insert_form.formData.myproject_link}}',
+	'{{insert_form.formData.is_internal}}',
+	'{{insert_form.formData.is_legacy}}',
+	'{{insert_form.formData.additional_information}}',
+	'{{insert_form.formData.internal_details_id}}',
+	'{{insert_form.formData.internal_status_name}}'
+);

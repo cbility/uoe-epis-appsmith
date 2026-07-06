@@ -1,0 +1,9 @@
+INSERT INTO projects.budgetcontribution (
+	projectworkid,
+	fundingsourceid,
+	fundingamount
+) VALUES {{projects.currentCfi.budgetContributions.map(contribution => `(
+	${contribution.projectworkid},
+	${contribution.fundingsourceid},
+	${contribution.fundingamount}
+)`).join(",\n")}}

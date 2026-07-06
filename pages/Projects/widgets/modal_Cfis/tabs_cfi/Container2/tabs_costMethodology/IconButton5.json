@@ -1,0 +1,38 @@
+{
+  "animateLoading": true,
+  "borderRadius": "{{appsmith.theme.borderRadius.appBorderRadius}}",
+  "bottomRow": 4,
+  "boxShadow": "none",
+  "buttonColor": "#041e42",
+  "buttonVariant": "TERTIARY",
+  "dynamicBindingPathList": [
+    {
+      "key": "borderRadius"
+    }
+  ],
+  "dynamicTriggerPathList": [],
+  "iconName": "help",
+  "isDisabled": false,
+  "isLoading": false,
+  "isVisible": true,
+  "key": "7j8l3fh9zx",
+  "leftColumn": 59,
+  "minWidth": 50,
+  "mobileBottomRow": 4,
+  "mobileLeftColumn": 22,
+  "mobileRightColumn": 26,
+  "mobileTopRow": 0,
+  "needsErrorInfo": false,
+  "parentColumnSpace": 7.899707031249999,
+  "parentId": "i2j9ja5gon",
+  "parentRowSpace": 10,
+  "renderMode": "CANVAS",
+  "responsiveBehavior": "hug",
+  "rightColumn": 63,
+  "tooltip": "This table displays the consumptions and costs associated with the project, from the projected completion date over the persistance factor. The net unit costs are taken from the stored figure for the specified emission source, at the specified campus (or, only if no value exists for the specified campus, the general value for an \"Unspecified\" campus) in the specified year. If there is no stored figure the unit cost is projected from the latest stored figure, using the projection rate specified for that emission source. The cost columns are calculated as the product of the relevant consumption and netUnitCost. The Baseline and Post-project LT Costs are calculated respectively as the sum of the baselineCost column and postProjectCost column.",
+  "topRow": 0,
+  "type": "ICON_BUTTON_WIDGET",
+  "version": 1,
+  "widgetId": "vsm2qd67fe",
+  "widgetName": "IconButton5"
+}

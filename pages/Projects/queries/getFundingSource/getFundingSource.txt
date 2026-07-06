@@ -1,0 +1,11 @@
+SELECT 
+    fs.*, 
+    string_agg(e.firstname || ' ' || e.lastname, ', ') AS budgetHolder
+FROM 
+    projects.fundingsource fs
+INNER JOIN 
+    projects.fundingsourceisheldbyemployee fshe ON fs.fundingsourceid = fshe.fundingsourceid
+INNER JOIN 
+    projects.employee e ON fshe.employeeid = e.employeeid
+GROUP BY 
+    fs.fundingsourceid;

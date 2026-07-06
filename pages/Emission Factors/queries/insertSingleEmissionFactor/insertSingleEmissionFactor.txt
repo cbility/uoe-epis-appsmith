@@ -1,0 +1,14 @@
+INSERT INTO projects.emissionfactor (
+	year, 
+	co2eemissionfactor, 
+	emissionfactordatasourceid, 
+	emissionsourceid, 
+	emissionfactortypeid
+) 
+VALUES (
+	{{ table_emissionFactorData.newRow.year }}, 
+	{{ table_emissionFactorData.newRow.co2eemissionfactor }}, 
+	{{ table_factorType.selectedRow.emissionfactordatasourceid }}, 
+	{{ table_factorType.selectedRow.emissionsourceid }}, 
+	{{ table_factorType.selectedRow.emissionfactortypeid }}
+);

@@ -1,0 +1,1 @@
+SELECT * FROM projects.internal_status ORDER BY internal_status_name;

@@ -1,0 +1,23 @@
+INSERT INTO projects.projectwork (
+	projectworkid,
+	descriptionofwork,
+	cfino,
+	worktypeid,
+	campusid,
+	consultancycost,
+	contingencycost,
+	equipmentcost,
+	labourcost,
+	materialscost
+) VALUES {{
+projects.currentCfi.projectWork.map(work => (
+	`(${
+	work.projectworkid >= 0 ? work.projectworkid + ", " : "DEFAULT, "
+	}${
+	work.descriptionofwork
+	? "'" + work.descriptionofwork.replace(/'/g, "''") + "'"
+	: "null"
+	}, ${work.cfino ?? "null"}, ${work.worktypeid ?? "null"}, ${+work.campusid ?? "null"}, ${work.consultancycost ?? "null"}, ${work.contingencycost ?? "null"}, ${work.equipmentcost ?? "null"}, ${work.labourcost ?? "null"}, ${work.materialscost ?? "null"})`
+)).join(", ")
+}}
+RETURNING projectworkid

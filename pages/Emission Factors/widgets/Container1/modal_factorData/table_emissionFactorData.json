@@ -1,0 +1,283 @@
+{
+  "accentColor": "{{appsmith.theme.colors.primaryColor}}",
+  "allowAddNewRow": true,
+  "animateLoading": true,
+  "borderColor": "#E0DEDE",
+  "borderRadius": "{{appsmith.theme.borderRadius.appBorderRadius}}",
+  "borderWidth": "1",
+  "bottomRow": 79,
+  "boxShadow": "{{appsmith.theme.boxShadow.appBoxShadow}}",
+  "canFreezeColumn": true,
+  "childStylesheet": {
+    "button": {
+      "borderRadius": "{{appsmith.theme.borderRadius.appBorderRadius}}",
+      "boxShadow": "none",
+      "buttonColor": "{{appsmith.theme.colors.primaryColor}}"
+    },
+    "editActions": {
+      "discardBorderRadius": "{{appsmith.theme.borderRadius.appBorderRadius}}",
+      "discardButtonColor": "{{appsmith.theme.colors.primaryColor}}",
+      "saveBorderRadius": "{{appsmith.theme.borderRadius.appBorderRadius}}",
+      "saveButtonColor": "{{appsmith.theme.colors.primaryColor}}"
+    },
+    "iconButton": {
+      "borderRadius": "{{appsmith.theme.borderRadius.appBorderRadius}}",
+      "boxShadow": "none",
+      "buttonColor": "{{appsmith.theme.colors.primaryColor}}"
+    },
+    "menuButton": {
+      "borderRadius": "{{appsmith.theme.borderRadius.appBorderRadius}}",
+      "boxShadow": "none",
+      "menuColor": "{{appsmith.theme.colors.primaryColor}}"
+    }
+  },
+  "columnOrder": [
+    "year",
+    "co2eemissionfactor",
+    "EditActions1"
+  ],
+  "columnUpdatedAt": 1741693068260,
+  "columnWidthMap": {
+    "year": 246
+  },
+  "customIsLoading": false,
+  "customIsLoadingValue": "",
+  "defaultPageSize": 0,
+  "defaultSelectedRowIndex": 0,
+  "defaultSelectedRowIndices": "",
+  "delimiter": ",",
+  "dynamicBindingPathList": [
+    {
+      "key": "accentColor"
+    },
+    {
+      "key": "borderRadius"
+    },
+    {
+      "key": "boxShadow"
+    },
+    {
+      "key": "tableData"
+    },
+    {
+      "key": "primaryColumns.year.computedValue"
+    },
+    {
+      "key": "primaryColumns.co2eemissionfactor.computedValue"
+    },
+    {
+      "key": "primaryColumns.EditActions1.saveButtonColor"
+    },
+    {
+      "key": "primaryColumns.EditActions1.saveBorderRadius"
+    },
+    {
+      "key": "primaryColumns.EditActions1.discardBorderRadius"
+    },
+    {
+      "key": "primaryColumns.EditActions1.isSaveDisabled"
+    },
+    {
+      "key": "primaryColumns.EditActions1.isDiscardDisabled"
+    },
+    {
+      "key": "primaryColumns.year.isCellEditable"
+    },
+    {
+      "key": "primaryColumns.co2eemissionfactor.isCellEditable"
+    },
+    {
+      "key": "primaryColumns.co2eemissionfactor.validation.isColumnEditableCellValid"
+    },
+    {
+      "key": "primaryColumns.year.validation.isColumnEditableCellValid"
+    }
+  ],
+  "dynamicPropertyPathList": [
+    {
+      "key": "tableData"
+    },
+    {
+      "key": "onRowSelected"
+    },
+    {
+      "key": "primaryColumns.EditActions1.isSaveDisabled"
+    },
+    {
+      "key": "primaryColumns.EditActions1.isDiscardDisabled"
+    },
+    {
+      "key": "primaryColumns.year.isCellEditable"
+    },
+    {
+      "key": "primaryColumns.co2eemissionfactor.isCellEditable"
+    },
+    {
+      "key": "onAddNewRowSave"
+    }
+  ],
+  "dynamicTriggerPathList": [
+    {
+      "key": "onRowSelected"
+    },
+    {
+      "key": "onAddNewRowSave"
+    }
+  ],
+  "enableClientSideSearch": true,
+  "flexVerticalAlignment": "start",
+  "horizontalAlignment": "LEFT",
+  "inlineEditingSaveOption": "ROW_LEVEL",
+  "isLoading": false,
+  "isSortable": true,
+  "isVisible": true,
+  "isVisibleDownload": false,
+  "isVisibleFilters": false,
+  "isVisiblePagination": false,
+  "isVisibleSearch": false,
+  "key": "0o5vv9rg0y",
+  "label": "Data",
+  "leftColumn": 0,
+  "minWidth": 450,
+  "mobileBottomRow": 42,
+  "mobileLeftColumn": 0,
+  "mobileRightColumn": 27,
+  "mobileTopRow": 14,
+  "multiRowSelection": true,
+  "needsErrorInfo": false,
+  "onAddNewRowSave": "{{insertSingleEmissionFactor.run({}).then(() => {\n  showAlert('Emission factor inserted', 'success');\n  getYears.run().then(() => {\n    selectEmissionFactors.run();\n  });\n}).catch(() => {\n  showAlert(insertSingleEmissionFactor.data, 'error');\n});}}",
+  "onRowSelected": "",
+  "originalBottomRow": 79,
+  "originalTopRow": 15,
+  "parentColumnSpace": 13.8125,
+  "parentId": "jkvcds8lp5",
+  "parentRowSpace": 10,
+  "primaryColumnId": "year",
+  "primaryColumns": {
+    "EditActions1": {
+      "alias": "EditActions1",
+      "allowCellWrapping": false,
+      "allowSameOptionsInNewRow": true,
+      "buttonStyle": "rgb(3, 179, 101)",
+      "columnType": "editActions",
+      "computedValue": "",
+      "currencyCode": "USD",
+      "decimals": 0,
+      "discardActionLabel": "Discard",
+      "discardBorderRadius": "{{table_emissionFactorData.processedTableData.map((currentRow, currentIndex) => ( (appsmith.theme.borderRadius.appBorderRadius)))}}",
+      "discardButtonColor": "#F22B2B",
+      "discardButtonVariant": "TERTIARY",
+      "discardIconAlign": "left",
+      "enableFilter": true,
+      "enableSort": true,
+      "id": "EditActions1",
+      "index": 2,
+      "isCellEditable": false,
+      "isCellVisible": true,
+      "isDerived": true,
+      "isDisabled": false,
+      "isDiscardDisabled": "{{table_emissionFactorData.processedTableData.map((currentRow, currentIndex) => ( !table_emissionFactorData.updatedRowIndices.includes(currentIndex)))}}",
+      "isDiscardVisible": true,
+      "isEditable": false,
+      "isSaveDisabled": "{{table_emissionFactorData.processedTableData.map((currentRow, currentIndex) => ( !table_emissionFactorData.updatedRowIndices.includes(currentIndex)))}}",
+      "isSaveVisible": true,
+      "isVisible": false,
+      "label": "Save / Discard",
+      "notation": "standard",
+      "originalId": "EditActions1",
+      "saveActionLabel": "Save",
+      "saveBorderRadius": "{{table_emissionFactorData.processedTableData.map((currentRow, currentIndex) => ( (appsmith.theme.borderRadius.appBorderRadius)))}}",
+      "saveButtonColor": "{{table_emissionFactorData.processedTableData.map((currentRow, currentIndex) => ( (appsmith.theme.colors.primaryColor)))}}",
+      "saveIconAlign": "left",
+      "sticky": "right",
+      "thousandSeparator": true,
+      "validation": {},
+      "width": 150
+    },
+    "co2eemissionfactor": {
+      "alias": "co2eemissionfactor",
+      "allowCellWrapping": false,
+      "allowSameOptionsInNewRow": true,
+      "columnType": "number",
+      "computedValue": "{{(() => { const tableData = table_emissionFactorData.processedTableData || []; return tableData.length > 0 ? tableData.map((currentRow, currentIndex) => ( currentRow[\"co2eemissionfactor\"])) :  currentRow[\"co2eemissionfactor\"] })()}}",
+      "currencyCode": "USD",
+      "decimals": 0,
+      "enableFilter": true,
+      "enableSort": true,
+      "horizontalAlignment": "LEFT",
+      "id": "co2eemissionfactor",
+      "index": 1,
+      "isCellEditable": "{{table_emissionFactorData.processedTableData.map((currentRow, currentIndex) => ( table_emissionFactorData.isAddRowInProgress))}}",
+      "isCellVisible": true,
+      "isDerived": false,
+      "isDisabled": false,
+      "isDiscardVisible": true,
+      "isEditable": true,
+      "isSaveVisible": true,
+      "isVisible": true,
+      "label": "co2eemissionfactor",
+      "notation": "standard",
+      "originalId": "co2eemissionfactor",
+      "sticky": "",
+      "textSize": "0.875rem",
+      "thousandSeparator": true,
+      "validation": {
+        "errorMessage": "Value must be a number",
+        "isColumnEditableCellRequired": true,
+        "isColumnEditableCellValid": "{{\n  (\n    (editedValue, currentRow, currentIndex, isNewRow) => (\n!isNaN(currentRow.co2eemissionfactor)\n    ))\n    (\n      (table_emissionFactorData.isAddRowInProgress ? table_emissionFactorData.newRow.co2eemissionfactor : table_emissionFactorData.columnEditableCellValue.co2eemissionfactor) || \"\",\n      table_emissionFactorData.isAddRowInProgress ? table_emissionFactorData.newRow : (table_emissionFactorData.processedTableData[table_emissionFactorData.editableCell.__originalIndex__] ||\n        Object.keys(table_emissionFactorData.processedTableData[0])\n          .filter(key => [\"__originalIndex__\", \"__primaryKey__\"].indexOf(key) === -1)\n          .reduce((prev, curr) => {\n            prev[curr] = \"\";\n            return prev;\n          }, {})),\n      table_emissionFactorData.isAddRowInProgress ? -1 : table_emissionFactorData.editableCell.index,\n      table_emissionFactorData.isAddRowInProgress\n    )\n  }}\n  "
+      },
+      "verticalAlignment": "CENTER",
+      "width": 150
+    },
+    "year": {
+      "alias": "year",
+      "allowCellWrapping": false,
+      "allowSameOptionsInNewRow": true,
+      "columnType": "number",
+      "computedValue": "{{(() => { const tableData = table_emissionFactorData.processedTableData || []; return tableData.length > 0 ? tableData.map((currentRow, currentIndex) => ( currentRow[\"year\"])) :  currentRow[\"year\"] })()}}",
+      "currencyCode": "USD",
+      "decimals": 0,
+      "enableFilter": true,
+      "enableSort": true,
+      "horizontalAlignment": "LEFT",
+      "id": "year",
+      "index": 0,
+      "isCellEditable": "{{table_emissionFactorData.processedTableData.map((currentRow, currentIndex) => ( table_emissionFactorData.isAddRowInProgress))}}",
+      "isCellVisible": true,
+      "isDerived": false,
+      "isDisabled": false,
+      "isDiscardVisible": true,
+      "isEditable": true,
+      "isSaveVisible": true,
+      "isVisible": true,
+      "label": "year",
+      "notation": "standard",
+      "originalId": "year",
+      "sticky": "",
+      "textSize": "0.875rem",
+      "thousandSeparator": true,
+      "validation": {
+        "errorMessage": "Value must be a number",
+        "isColumnEditableCellRequired": true,
+        "isColumnEditableCellValid": "{{\n  (\n    (editedValue, currentRow, currentIndex, isNewRow) => (\n!isNaN(currentRow.year)\n    ))\n    (\n      (table_emissionFactorData.isAddRowInProgress ? table_emissionFactorData.newRow.year : table_emissionFactorData.columnEditableCellValue.year) || \"\",\n      table_emissionFactorData.isAddRowInProgress ? table_emissionFactorData.newRow : (table_emissionFactorData.processedTableData[table_emissionFactorData.editableCell.__originalIndex__] ||\n        Object.keys(table_emissionFactorData.processedTableData[0])\n          .filter(key => [\"__originalIndex__\", \"__primaryKey__\"].indexOf(key) === -1)\n          .reduce((prev, curr) => {\n            prev[curr] = \"\";\n            return prev;\n          }, {})),\n      table_emissionFactorData.isAddRowInProgress ? -1 : table_emissionFactorData.editableCell.index,\n      table_emissionFactorData.isAddRowInProgress\n    )\n  }}\n  "
+      },
+      "verticalAlignment": "CENTER",
+      "width": 150
+    }
+  },
+  "renderMode": "CANVAS",
+  "responsiveBehavior": "fill",
+  "rightColumn": 64,
+  "searchKey": "",
+  "serverSidePaginationEnabled": true,
+  "showInlineEditingOptionDropdown": true,
+  "tableData": "{{selectEmissionFactors.data}}",
+  "textSize": "0.875rem",
+  "topRow": 15,
+  "totalRecordsCount": 0,
+  "type": "TABLE_WIDGET_V2",
+  "version": 2,
+  "verticalAlignment": "CENTER",
+  "widgetId": "6ltfmkp7pn",
+  "widgetName": "table_emissionFactorData"
+}

@@ -1,0 +1,1 @@
+SELECT * FROM projects.internal_risk_status ORDER BY internal_risk_status_name;

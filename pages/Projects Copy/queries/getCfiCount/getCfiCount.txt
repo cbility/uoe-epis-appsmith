@@ -1,0 +1,2 @@
+SELECT projectid, COUNT(1) FROM projects.cfi
+GROUP BY projectid;

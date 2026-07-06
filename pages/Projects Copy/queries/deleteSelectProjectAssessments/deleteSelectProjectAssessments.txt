@@ -1,0 +1,4 @@
+DELETE FROM projects.projectassessment a
+USING projects.projectwork w
+WHERE a.projectworkid = w.projectworkid
+  AND w.cfino = {{projects.currentCfi.cfino}};

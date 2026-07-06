@@ -1,0 +1,6 @@
+UPDATE projects.project SET
+		"internaldescription" = '{{table_projects.updatedRow.internaldescription}}',
+    "internalworkschemename" = '{{table_projects.updatedRow.internalworkschemename}}',
+		"inceptiondate" = '{{table_projects.updatedRow.inceptiondate}}',
+		"islegacy" = '{{table_projects.updatedRow.islegacy}}'
+WHERE "projectid" = {{table_projects.updatedRow.projectid}};

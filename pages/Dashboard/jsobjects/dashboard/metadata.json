@@ -1,0 +1,20 @@
+{
+  "gitSyncId": "67c03eeefc7f3f760ef8b27d_2932c881-c578-4f09-8c67-2aa09f788c81",
+  "id": "Dashboard_dashboard",
+  "unpublishedCollection": {
+    "name": "dashboard",
+    "pageId": "Dashboard",
+    "pluginId": "js-plugin",
+    "pluginType": "JS",
+    "variables": [
+      {
+        "name": "myVar1",
+        "value": "[]"
+      },
+      {
+        "name": "myVar2",
+        "value": "{}"
+      }
+    ]
+  }
+}

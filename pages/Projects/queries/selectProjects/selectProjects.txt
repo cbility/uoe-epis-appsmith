@@ -1,0 +1,2 @@
+SELECT * FROM projects."projects_view"
+ORDER BY projectid

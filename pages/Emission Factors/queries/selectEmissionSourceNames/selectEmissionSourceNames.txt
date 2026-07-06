@@ -1,0 +1,3 @@
+SELECT * FROM projects.emissionsource 
+{{select_sourceCategory.selectedOptionValue !== "" ? `WHERE emissionsourcecategory = '${select_sourceCategory.selectedOptionValue}'` : ""}}
+{{select_newSourceCategory.selectedOptionValue !== "" ? `WHERE emissionsourcecategory = '${select_newSourceCategory.selectedOptionValue}'` : ""}}

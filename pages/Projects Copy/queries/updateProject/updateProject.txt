@@ -1,0 +1,7 @@
+UPDATE projects.project SET
+		"internaldescription" = '{{form_projectUpdate.formData.internaldescription}}',
+    "internalworkschemename" = '{{form_projectUpdate.formData.internalworkschemename}}',
+		"inceptiondate" = '{{form_projectUpdate.formData.inceptiondate}}',
+		"islegacy" = '{{form_projectUpdate.formData.islegacy}}',
+		"additionalinformation" = '{{form_projectUpdate.formData.additionalinformation}}'
+WHERE "projectid" = {{form_projectUpdate.sourceData.projectid}};

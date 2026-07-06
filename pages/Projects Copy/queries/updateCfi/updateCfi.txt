@@ -1,0 +1,13 @@
+UPDATE projects.cfi SET 
+cfisubmissiondate = {{projects.currentCfi.cfisubmissiondate || null}},
+projectedcompletiondate = {{projects.currentCfi.projectedcompletiondate || null}},
+projectedstartdate = {{projects.currentCfi.projectedstartdate || null}},
+projectid = {{projects.currentCfi.projectid}},
+buildingname = {{projects.currentCfi.buildingname || null}},
+buildingnumber = {{projects.currentCfi.buildingnumber}},
+cfistatusname = {{projects.currentCfi.cfistatusname}},
+priorityname = {{projects.currentCfi.priorityname || null}},
+cfiapproveddate = {{projects.currentCfi.cfiapproveddate || null}},
+versionnumber = {{projects.currentCfi.versionnumber}},
+storagelocation = {{projects.currentCfi.storagelocation || null}}
+WHERE cfino = {{projects.currentCfi.cfino}}

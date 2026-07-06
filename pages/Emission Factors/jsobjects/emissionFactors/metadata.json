@@ -1,0 +1,36 @@
+{
+  "gitSyncId": "67c03eeefc7f3f760ef8b27d_e34917ab-28f4-4933-b830-c14223cd602a",
+  "id": "Emission Factors_emissionFactors",
+  "unpublishedCollection": {
+    "name": "emissionFactors",
+    "pageId": "Emission Factors",
+    "pluginId": "js-plugin",
+    "pluginType": "JS",
+    "variables": [
+      {
+        "name": "newEmissionFactorData",
+        "value": "{}"
+      },
+      {
+        "name": "newEmissionFactorRows",
+        "value": "[]"
+      },
+      {
+        "name": "insertedEmissionFactors",
+        "value": "[]"
+      },
+      {
+        "name": "newEmissionFactorFormIsNotValid",
+        "value": "select_newSourceCategory.selectedOptionLabel === \"\" && !input_newSourceCategory.isDisabled || select_newFactorType.selectedOptionLabel === \"\" && !input_newFactorType.isDisabled || select_newEmissionSource.selectedOptionLabel === \"\" && !input_newSource.isDisabled || select_newDataSource.selectedOptionLabel === \"\" && !input_newDataSource.isDisabled || !select_newScope.isValid"
+      },
+      {
+        "name": "newEmissionFactorInputs",
+        "value": "{\n  emissionSourceCategory: \"Select\",\n  emissionFactorType: \"Select\",\n  emissionSource: 'Select',\n  dataSource: 'Select'\n}"
+      },
+      {
+        "name": "addNewEmissionFactorTab",
+        "value": "\"Input\""
+      }
+    ]
+  }
+}

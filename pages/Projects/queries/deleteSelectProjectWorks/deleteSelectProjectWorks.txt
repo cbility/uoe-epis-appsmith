@@ -1,0 +1,2 @@
+DELETE FROM projects.projectwork
+WHERE cfino = {{projects.currentCfi.cfino}}

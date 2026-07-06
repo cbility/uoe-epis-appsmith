@@ -1,0 +1,27 @@
+INSERT INTO projects.cfi (
+  cfisubmissiondate,
+  projectedcompletiondate,
+  projectedstartdate,
+  projectid,
+  buildingname,
+  buildingnumber,
+  cfistatusname,
+  priorityname,
+  cfiapproveddate,
+  versionnumber,
+  storagelocation
+)
+VALUES (
+  {{projects.currentCfi.cfisubmissiondate}},
+  {{projects.currentCfi.projectedcompletiondate ? projects.currentCfi.projectedcompletiondate : null}},
+  {{projects.currentCfi.projectedstartdate ? projects.currentCfi.projectedstartdate : null}},
+  {{projects.currentCfi.projectid}},
+  {{projects.currentCfi.buildingname}},
+  {{projects.currentCfi.buildingnumber}},
+  {{projects.currentCfi.cfistatusname}},
+  {{projects.currentCfi.priorityname ? projects.currentCfi.priorityname : null}},
+  {{projects.currentCfi.cfiapproveddate}},
+  {{projects.currentCfi.versionnumber}},
+  {{projects.currentCfi.storagelocation}}
+)
+RETURNING cfino;

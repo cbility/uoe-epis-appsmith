@@ -1,0 +1,2 @@
+SELECT * FROM projects.emissionfactorgroup
+ORDER BY emissionfactorgroupname

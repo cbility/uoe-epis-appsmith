@@ -1,0 +1,57 @@
+{
+  "animateLoading": true,
+  "borderRadius": "{{appsmith.theme.borderRadius.appBorderRadius}}",
+  "bottomRow": 6,
+  "boxShadow": "none",
+  "buttonColor": "{{appsmith.theme.colors.primaryColor}}",
+  "buttonVariant": "TERTIARY",
+  "dynamicBindingPathList": [
+    {
+      "key": "buttonColor"
+    },
+    {
+      "key": "borderRadius"
+    },
+    {
+      "key": "isDisabled"
+    }
+  ],
+  "dynamicPropertyPathList": [
+    {
+      "key": "onClick"
+    },
+    {
+      "key": "isDisabled"
+    }
+  ],
+  "dynamicTriggerPathList": [
+    {
+      "key": "onClick"
+    }
+  ],
+  "iconName": "tick",
+  "isDisabled": "{{input_newSourceCategory.text\n === \"\" || !input_newSourceCategory.isValid || input_newSourceCategory.isDisabled}}",
+  "isLoading": false,
+  "isVisible": true,
+  "key": "qvc9mz5ojy",
+  "leftColumn": 50,
+  "minWidth": 50,
+  "mobileBottomRow": 7,
+  "mobileLeftColumn": 56,
+  "mobileRightColumn": 60,
+  "mobileTopRow": 3,
+  "needsErrorInfo": false,
+  "onClick": "{{input_newSourceCategory.setDisabled(true)}}",
+  "parentColumnSpace": 5.640625,
+  "parentId": "9f9jsg2p1s",
+  "parentRowSpace": 10,
+  "renderMode": "CANVAS",
+  "responsiveBehavior": "hug",
+  "rightColumn": 54,
+  "tooltip": "Add new value to database",
+  "topRow": 2,
+  "type": "ICON_BUTTON_WIDGET",
+  "version": 1,
+  "widgetId": "ujaip43yvq",
+  "widgetName": "IconButton2"
+}

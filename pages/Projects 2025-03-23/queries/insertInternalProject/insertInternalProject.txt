@@ -1,0 +1,12 @@
+INSERT INTO projects.project (
+	"internaldescription",
+	"internalworkschemename",
+	"inceptiondate",
+	"internaldetailsid",
+	"isinternal")
+VALUES (
+	'{{form_insertNewProject.formData.internaldescription}}',
+	'{{form_insertNewProject.formData.internalworkschemename}}',
+	'{{form_insertNewProject.formData.inceptiondate}}',
+	'{{this.params.internaldetailsid}}',
+	'{{form_insertNewProject.formData.isinternal}}');

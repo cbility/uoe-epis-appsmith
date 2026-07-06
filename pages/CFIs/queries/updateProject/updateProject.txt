@@ -1,0 +1,6 @@
+UPDATE projects.project SET
+		"internaldescription" = '{{table_cfis.updatedRow.internaldescription}}',
+    "internalworkschemename" = '{{table_cfis.updatedRow.internalworkschemename}}',
+		"inceptiondate" = '{{table_cfis.updatedRow.inceptiondate}}',
+		"islegacy" = '{{table_cfis.updatedRow.islegacy}}'
+WHERE "projectid" = {{table_cfis.updatedRow.projectid}};

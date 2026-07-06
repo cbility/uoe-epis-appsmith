@@ -1,0 +1,12 @@
+SELECT
+  *
+FROM
+  projects.cfi
+WHERE
+projectid = {{table_projects.triggeredRow.projectid}}
+ORDER BY
+  versionnumber
+LIMIT
+  {{table_cfis.pageSize}}
+OFFSET
+  {{table_cfis.pageOffset}}

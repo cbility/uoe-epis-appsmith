@@ -1,0 +1,11 @@
+INSERT INTO projects.internaldetails (
+	"internalprojectmanager",
+	"internalriskdescription",
+	"internalriskstatusname",
+	"internalstatusname"
+) VALUES (
+	'{{form_insertNewCFI.formData.internalprojectmanager}}',
+	'{{form_insertNewCFI.formData.internalriskdescription}}',
+	'{{form_insertNewCFI.formData.internalriskstatusname}}',
+	'{{form_insertNewCFI.formData.internalstatusname}}'
+) RETURNING internaldetailsid;

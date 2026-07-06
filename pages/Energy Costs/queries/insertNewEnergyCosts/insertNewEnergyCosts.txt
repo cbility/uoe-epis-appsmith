@@ -1,0 +1,26 @@
+WITH inserted_rows AS (
+    INSERT INTO projects.utilitycost (
+        campusid,
+        emissionsourceid,
+        year,
+        netunitcost
+    )
+    VALUES
+        {{energyCosts.newEnergyCostRows.map(
+            row => `(${row.join(',')})`
+        ).join(',')}}
+    RETURNING *
+)
+SELECT
+    ir.netunitcost,
+    ir.year,
+    es.emissionsourcename,
+    es.emissionsourcecategory,
+    c.campusname
+FROM
+    inserted_rows ir
+    JOIN projects.campus c
+        ON c.campusid = ir.campusid
+    JOIN projects.emissionsource es
+        ON es.emissionsourceid = ir.emissionsourceid
+ORDER BY c.campusid

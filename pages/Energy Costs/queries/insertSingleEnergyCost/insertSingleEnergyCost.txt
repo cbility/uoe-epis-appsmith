@@ -1,0 +1,12 @@
+INSERT INTO projects.utilitycost (
+    year, 
+    netunitcost, 
+    emissionsourceid, 
+    campusid
+) 
+VALUES (
+    {{ table_energyCostData.newRow.year }}, 
+    {{ table_energyCostData.newRow.netunitcost }}, 
+    {{ table_energyCostType.selectedRow.emissionsourceid }}, 
+    {{ table_energyCostType.selectedRow.campusid }}
+);

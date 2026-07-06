@@ -1,0 +1,8 @@
+SELECT DISTINCT year FROM projects.emissionfactor
+WHERE 
+	emissionfactordatasourceid = {{table_factorType.selectedRow.emissionfactordatasourceid}}
+	AND
+	emissionsourceid = {{table_factorType.selectedRow.emissionsourceid}}
+	AND
+	emissionfactortypeid = {{table_factorType.selectedRow.emissionfactortypeid}}
+ORDER BY year;

@@ -1,0 +1,14 @@
+INSERT INTO projects.project (
+	"internaldescription",
+	"internalworkschemename",
+	"inceptiondate",
+	"projectcode",
+	"myprojectid"
+	"isinternal")
+VALUES (
+	'{{form_insertNewCFI.formData.internaldescription}}',
+	'{{form_insertNewCFI.formData.internalworkschemename}}',
+	'{{form_insertNewCFI.formData.inceptiondate}}',
+	'{{form_insertNewCFI.formData.projectcode}}',
+	'{{form_insertNewCFI.formData.myprojectid}}',
+	'{{form_insertNewCFI.formData.isinternal}}');

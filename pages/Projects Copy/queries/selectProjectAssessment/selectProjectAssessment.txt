@@ -1,0 +1,2 @@
+SELECT * FROM projects.projectassessment
+WHERE projectworkid = {{this.params.projectWorkId}}

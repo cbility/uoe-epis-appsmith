@@ -1,0 +1,64 @@
+{
+  "animateLoading": true,
+  "borderRadius": "{{appsmith.theme.borderRadius.appBorderRadius}}",
+  "bottomRow": 4,
+  "boxShadow": "none",
+  "buttonColor": "rgb(213, 0, 50)",
+  "buttonVariant": "PRIMARY",
+  "disabledWhenInvalid": true,
+  "dynamicBindingPathList": [
+    {
+      "key": "tooltip"
+    },
+    {
+      "key": "isDisabled"
+    },
+    {
+      "key": "borderRadius"
+    }
+  ],
+  "dynamicPropertyPathList": [
+    {
+      "key": "onClick"
+    },
+    {
+      "key": "isDisabled"
+    }
+  ],
+  "dynamicTriggerPathList": [
+    {
+      "key": "onClick"
+    }
+  ],
+  "iconAlign": "left",
+  "iconName": "floppy-disk",
+  "isDefaultClickDisabled": true,
+  "isDisabled": "{{!projects.cfiIsEditable && input_storageLocation.text === projects.currentCfi.storagelocation}}",
+  "isLoading": false,
+  "isVisible": true,
+  "key": "z4xznmlbcs",
+  "leftColumn": 54,
+  "minWidth": 120,
+  "mobileBottomRow": 4,
+  "mobileLeftColumn": 47,
+  "mobileRightColumn": 63,
+  "mobileTopRow": 0,
+  "needsErrorInfo": false,
+  "onClick": "{{await projects.submitCfiForm()\n}}",
+  "parentColumnSpace": 21.77421875,
+  "parentId": "g7yxb9zp5u",
+  "parentRowSpace": 10,
+  "placement": "CENTER",
+  "recaptchaType": "V3",
+  "renderMode": "CANVAS",
+  "resetFormOnClick": false,
+  "responsiveBehavior": "hug",
+  "rightColumn": 62,
+  "text": "Save Changes",
+  "tooltip": "{{!projects.cfiIsEditable && input_storageLocation.text === projects.currentCfi.storagelocation ?  \"Submitted CFIs cannot be edited (except for file location)\" : \"Save changes to CFI, project works, budget contributions and project assessments. Disabled for incomplete CFIs.\"}}",
+  "topRow": 0,
+  "type": "BUTTON_WIDGET",
+  "version": 1,
+  "widgetId": "49fanbwfg9",
+  "widgetName": "button_save"
+}

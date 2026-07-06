@@ -1,0 +1,7 @@
+DELETE FROM projects.utilitycost 
+WHERE 
+	emissionsourceid = {{table_energyCostType.selectedRow.emissionsourceid}}
+	AND
+	campusid = {{table_energyCostType.selectedRow.campusid}}
+	AND
+	year = ANY({{table_energyCostData.selectedRows.map(row => row.year)}})
