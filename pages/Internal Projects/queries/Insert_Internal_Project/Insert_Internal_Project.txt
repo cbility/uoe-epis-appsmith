@@ -1,0 +1,15 @@
+INSERT INTO projects.project (
+	project_code,
+	internal_work_scheme_name,
+	inception_date,
+	additional_information,
+	internal_status
+)
+VALUES (
+	{{null}}, -- no project code as internal - there is an internal project code
+	'{{Insert_Form.formData.work_scheme}}',
+	'{{Insert_Form.formData.inception_date}}',
+	'{{Insert_Form.formData.additional_information}}',
+	'{{Insert_Form.formData.energy_status}}'
+)
+RETURNING project_id;

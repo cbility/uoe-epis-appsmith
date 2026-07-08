@@ -9,15 +9,15 @@
     "variables": [
       {
         "name": "internalProjectStatus",
-        "value": "InternalStatusSelect.data.map(row => ({\n  label: row.internal_status_name,\n  value: row.internal_status_name\n}))"
+        "value": "Options_InternalStatus.data?.map(row => ({\n  label: row.internal_status_name,\n  value: row.internal_status_name\n}))"
       },
       {
         "name": "internalProjectRiskStatus",
-        "value": "InternalRiskStatusSelect.data.map(row => ({\n  label: row.internal_risk_status_name,\n  value: row.internal_risk_status_name\n}))"
+        "value": "Options_InternalRiskStatus.data?.map(row => ({\n  label: row.internal_risk_status_name,\n  value: row.internal_risk_status_name\n}))"
       },
       {
         "name": "internalWorkScheme",
-        "value": "InternalWorkSchemeSelect.data.map(row => ({\n  label: row.internal_work_scheme_name,\n  value: row.internal_work_scheme_name\n}))"
+        "value": "Options_InternalWorkScheme.data?.map(row => ({\n  label: row.internal_work_scheme_name,\n  value: row.internal_work_scheme_name\n}))"
       }
     ]
   }

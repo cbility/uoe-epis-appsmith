@@ -1,0 +1,2 @@
+DELETE FROM projects.internal_details
+WHERE project_id = {{data_table.selectedRow.internal_details_id}};

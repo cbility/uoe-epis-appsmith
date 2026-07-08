@@ -1,0 +1,16 @@
+INSERT INTO projects.internal_details (
+	internal_project_manager,
+	internal_risk_description,
+	internal_risk_status_name,
+	project_id,
+	internal_project_code,
+	internal_project_name
+)
+VALUES (
+	'{{Insert_Form.formData.energy_project_manager}}',
+	'{{Insert_Form.formData.energy_risk_description}}',
+	'{{Insert_Form.formData.energy_risk_status}}',
+	{{this.params.projectId}},
+	'{{Insert_Form.formData.project_code}}',
+	'{{Insert_Form.formData.energy_project_name}}'
+);

@@ -25,7 +25,7 @@
   "isVisible": "true",
   "labelTextSize": "0.875rem",
   "leftColumn": 46,
-  "onClick": "{{ProjectDeleteQuery.run(() => InternalProjectSelectQuery.run(() => closeModal('Delete_Modal')), () => {})}}",
+  "onClick": "{{Delete_Project.run(() => Select_InternalProject.run(() => closeModal('Delete_Modal')), () => {})}}",
   "parentId": "zi8fjakv8o",
   "recaptchaType": "V3",
   "rightColumn": 64,

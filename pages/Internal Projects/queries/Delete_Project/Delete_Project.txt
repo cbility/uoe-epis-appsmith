@@ -1,0 +1,2 @@
+DELETE FROM projects.project
+WHERE project_id = {{data_table.selectedRow.project_id}};

@@ -1,0 +1,6 @@
+UPDATE projects.internal_details SET
+		internal_project_manager = '{{update_form.formData.energy_project_manager}}',
+		internal_risk_description = '{{update_form.formData.energy_risk_description}}',
+		internal_risk_status_name = '{{update_form.formData.energy_risk_status}}',
+		internal_project_name = '{{update_form.formData.energy_project_name}}'
+	WHERE internal_details_id = {{data_table.selectedRow.internal_details_id}};

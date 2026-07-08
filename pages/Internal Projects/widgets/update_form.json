@@ -5,7 +5,7 @@
   "borderColor": "#fff",
   "borderRadius": "{{appsmith.theme.borderRadius.appBorderRadius}}",
   "borderWidth": "0",
-  "bottomRow": 86,
+  "bottomRow": 84,
   "boxShadow": "{{appsmith.theme.boxShadow.appBoxShadow}}",
   "childStylesheet": {
     "ARRAY": {
@@ -272,6 +272,33 @@
     },
     {
       "key": "schema.__root_schema__.children.work_scheme.options"
+    },
+    {
+      "key": "schema.__root_schema__.children.work_scheme.tooltip"
+    },
+    {
+      "key": "schema.__root_schema__.children.inception_date.tooltip"
+    },
+    {
+      "key": "schema.__root_schema__.children.energy_status.tooltip"
+    },
+    {
+      "key": "schema.__root_schema__.children.energy_project_name.tooltip"
+    },
+    {
+      "key": "schema.__root_schema__.children.is_legacy.tooltip"
+    },
+    {
+      "key": "schema.__root_schema__.children.energy_risk_status.tooltip"
+    },
+    {
+      "key": "schema.__root_schema__.children.energy_risk_description.tooltip"
+    },
+    {
+      "key": "schema.__root_schema__.children.energy_risk_status.isRequired"
+    },
+    {
+      "key": "schema.__root_schema__.children.energy_project_manager.tooltip"
     }
   ],
   "dynamicHeight": "FIXED",
@@ -284,9 +311,6 @@
     },
     {
       "key": "borderRadius"
-    },
-    {
-      "key": "onSubmit"
     },
     {
       "key": "schema.__root_schema__.children.is_internal.defaultValue"
@@ -302,6 +326,12 @@
     },
     {
       "key": "schema.__root_schema__.children.inception_date.maxDate"
+    },
+    {
+      "key": "schema.__root_schema__.children.energy_risk_status.isRequired"
+    },
+    {
+      "key": "onSubmit"
     }
   ],
   "dynamicTriggerPathList": [
@@ -317,10 +347,10 @@
   "isVisible": "{{!!data_table.selectedRow.project_id}}",
   "key": "h9l9ozr8op",
   "labelTextSize": "0.875rem",
-  "leftColumn": 39,
+  "leftColumn": 41,
   "maxDynamicHeight": 9000,
   "minDynamicHeight": 4,
-  "onSubmit": "{{ProjectUpdateQuery.run(() => InternalProjectSelectQuery.run(), (error) => showAlert(`Error while updating resource!\\n ${error}`,'error'))}}",
+  "onSubmit": "{{\nops.updateProject().then(() => Select_InternalProject.run() );\n}}\n",
   "originalBottomRow": 91,
   "originalTopRow": 11,
   "parentColumnSpace": 16.3125,
@@ -384,7 +414,8 @@
           "label": "Energy Project Manager",
           "labelTextSize": "0.875rem",
           "originalIdentifier": "energy_project_manager",
-          "position": 14
+          "position": 14,
+          "tooltip": "{{((sourceData, formData, fieldState) => (descriptions.projects_view.energy_project_manager))(update_form.sourceData, update_form.formData, update_form.fieldState)}}"
         },
         "energy_project_name": {
           "accentColor": "{{((sourceData, formData, fieldState) => ((appsmith.theme.colors.primaryColor)))(update_form.sourceData, update_form.formData, update_form.fieldState)}}",
@@ -399,14 +430,15 @@
           "identifier": "energy_project_name",
           "isCustomField": false,
           "isDisabled": false,
-          "isRequired": false,
+          "isRequired": true,
           "isSpellCheck": false,
           "isVisible": true,
           "label": "Project Name",
           "labelTextSize": "0.875rem",
           "originalIdentifier": "energy_project_name",
           "position": 4,
-          "sourceData": "Easter Bush Campus Utilities Networks Expansion Phase 1A"
+          "sourceData": "Easter Bush Campus Utilities Networks Expansion Phase 1A",
+          "tooltip": "{{((sourceData, formData, fieldState) => (descriptions.projects_view.energy_project_name))(update_form.sourceData, update_form.formData, update_form.fieldState)}}"
         },
         "energy_risk_description": {
           "accentColor": "{{((sourceData, formData, fieldState) => ((appsmith.theme.colors.primaryColor)))(update_form.sourceData, update_form.formData, update_form.fieldState)}}",
@@ -428,7 +460,7 @@
           "labelTextSize": "0.875rem",
           "originalIdentifier": "energy_risk_description",
           "position": 13,
-          "tooltip": "Justification for the risk status assigned to the project"
+          "tooltip": "{{((sourceData, formData, fieldState) => (descriptions.projects_view.energy_risk_status))(update_form.sourceData, update_form.formData, update_form.fieldState)}}"
         },
         "energy_risk_status": {
           "accentColor": "{{((sourceData, formData, fieldState) => ((appsmith.theme.colors.primaryColor)))(update_form.sourceData, update_form.formData, update_form.fieldState)}}",
@@ -443,14 +475,15 @@
           "isCustomField": false,
           "isDisabled": false,
           "isFilterable": false,
-          "isRequired": true,
+          "isRequired": "{{((sourceData, formData, fieldState) => (!formData.is_legacy))(update_form.sourceData, update_form.formData, update_form.fieldState)}}",
           "isVisible": true,
           "label": "Energy Risk Status",
           "labelTextSize": "0.875rem",
           "options": "{{options.internalProjectRiskStatus}}",
           "originalIdentifier": "energy_risk_status",
           "position": 12,
-          "serverSideFiltering": false
+          "serverSideFiltering": false,
+          "tooltip": "{{((sourceData, formData, fieldState) => (descriptions.projects_view.energy_risk_status))(update_form.sourceData, update_form.formData, update_form.fieldState)}}"
         },
         "energy_status": {
           "accentColor": "{{((sourceData, formData, fieldState) => ((appsmith.theme.colors.primaryColor)))(update_form.sourceData, update_form.formData, update_form.fieldState)}}",
@@ -473,7 +506,7 @@
           "originalIdentifier": "energy_status",
           "position": 11,
           "serverSideFiltering": false,
-          "tooltip": ""
+          "tooltip": "{{((sourceData, formData, fieldState) => (descriptions.projects_view.energy_status))(update_form.sourceData, update_form.formData, update_form.fieldState)}}"
         },
         "inception_date": {
           "accentColor": "{{((sourceData, formData, fieldState) => ((appsmith.theme.colors.primaryColor)))(update_form.sourceData, update_form.formData, update_form.fieldState)}}",
@@ -500,7 +533,7 @@
           "position": 5,
           "shortcuts": false,
           "timePrecision": "None",
-          "tooltip": "Date of the idea for the project. Required for non-legacy projects."
+          "tooltip": "{{((sourceData, formData, fieldState) => (descriptions.projects_view.inception_date))(update_form.sourceData, update_form.formData, update_form.fieldState)}}"
         },
         "internal_details_id": {
           "accentColor": "{{((sourceData, formData, fieldState) => ((appsmith.theme.colors.primaryColor)))(update_form.sourceData, update_form.formData, update_form.fieldState)}}",
@@ -561,7 +594,8 @@
           "labelTextSize": "0.875rem",
           "originalIdentifier": "is_legacy",
           "position": 1,
-          "sourceData": true
+          "sourceData": true,
+          "tooltip": "{{((sourceData, formData, fieldState) => (descriptions.projects_view.is_legacy))(update_form.sourceData, update_form.formData, update_form.fieldState)}}"
         },
         "myproject_link": {
           "accentColor": "{{((sourceData, formData, fieldState) => ((appsmith.theme.colors.primaryColor)))(update_form.sourceData, update_form.formData, update_form.fieldState)}}",
@@ -670,10 +704,11 @@
           "labelTextSize": "0.875rem",
           "options": "{{options.internalWorkScheme}}",
           "originalIdentifier": "work_scheme",
+          "placeholderText": "",
           "position": 6,
           "serverSideFiltering": false,
           "sourceData": "No Scheme",
-          "tooltip": "If this project is associated with a programme of works then select the programme here. If there is no programme, select \"No Programme\""
+          "tooltip": "{{((sourceData, formData, fieldState) => (descriptions.projects_view.work_scheme))(update_form.sourceData, update_form.formData, update_form.fieldState)}}"
         }
       },
       "dataType": "object",
@@ -706,8 +741,8 @@
     "buttonColor": "{{appsmith.theme.colors.primaryColor}}",
     "buttonVariant": "PRIMARY"
   },
-  "title": "Update Internal Project {{data_table.selectedRow.project_id}}",
-  "topRow": 6,
+  "title": "Update Internal Project {{data_table.selectedRow.project_code}}",
+  "topRow": 4,
   "type": "JSON_FORM_WIDGET",
   "version": 1,
   "widgetId": "y5cjzuxnb3",

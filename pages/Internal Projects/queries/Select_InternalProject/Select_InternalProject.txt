@@ -1,0 +1,3 @@
+SELECT * FROM projects."project_view"
+WHERE is_internal
+ORDER BY project_id DESC;

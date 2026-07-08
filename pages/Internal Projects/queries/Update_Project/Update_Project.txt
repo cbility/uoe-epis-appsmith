@@ -1,0 +1,6 @@
+UPDATE projects.project SET
+		internal_work_scheme_name = '{{update_form.formData.work_scheme}}',
+		inception_date = '{{update_form.formData.inception_date}}',
+		additional_information = '{{update_form.formData.additional_information}}',
+		internal_status = '{{update_form.formData.energy_status}}'
+	WHERE project_id = {{data_table.selectedRow.project_id}};

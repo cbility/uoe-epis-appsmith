@@ -22,9 +22,10 @@
     }
   },
   "columnOrder": [
-    "inception_date",
-    "energy_project_name",
     "project_code",
+    "energy_project_name",
+    "energy_status",
+    "inception_date",
     "myproject_link",
     "myproject_project_name",
     "internal_details_id",
@@ -32,7 +33,6 @@
     "work_scheme",
     "is_internal",
     "is_legacy",
-    "energy_status",
     "energy_risk_status",
     "energy_risk_description",
     "additional_information",
@@ -43,16 +43,17 @@
     "step": 62,
     "task": 245
   },
-  "columnUpdatedAt": 1783071058955,
+  "columnUpdatedAt": 1783430646357,
   "columnWidthMap": {
-    "energy_project_name": 449.9375,
-    "inception_date": 158,
+    "energy_project_name": 377.9375,
+    "energy_status": 160,
+    "inception_date": 147.125,
     "myproject_link": 145,
     "myproject_project_name": 275,
-    "project_code": 147
+    "project_code": 125
   },
   "defaultPageSize": 0,
-  "defaultSelectedRowIndex": "0",
+  "defaultSelectedRowIndex": "{{appsmith.URL.queryParams.project_id ? Select_InternalProject.data.findIndex(row => row.project_id == appsmith.URL.queryParams.project_id) : 0}}",
   "delimiter": ",",
   "derivedColumns": {
     "customColumn1": {
@@ -140,6 +141,9 @@
     },
     {
       "key": "primaryColumns.energy_project_manager.computedValue"
+    },
+    {
+      "key": "defaultSelectedRowIndex"
     }
   ],
   "dynamicPropertyPathList": [
@@ -174,9 +178,9 @@
   "label": "Data",
   "labelTextSize": "0.875rem",
   "leftColumn": 0,
-  "onPageChange": "{{InternalProjectSelectQuery.run()}}",
+  "onPageChange": "{{Select_InternalProject.run()}}",
   "onSearchTextChanged": "",
-  "onSort": "{{InternalProjectSelectQuery.run()}}",
+  "onSort": "",
   "parentColumnSpace": 16.3125,
   "parentId": "59rw5mx0bq",
   "parentRowSpace": 10,
@@ -613,7 +617,7 @@
       "isDiscardVisible": true,
       "isEditable": false,
       "isSaveVisible": true,
-      "isVisible": false,
+      "isVisible": true,
       "label": "Project Code",
       "notation": "standard",
       "originalId": "project_code",
@@ -698,7 +702,7 @@
   "rightColumn": 64,
   "searchKey": "",
   "serverSidePaginationEnabled": true,
-  "tableData": "{{InternalProjectSelectQuery.data}}",
+  "tableData": "{{Select_InternalProject.data}}",
   "textSize": "0.875rem",
   "topRow": 6,
   "totalRecordsCount": 0,
