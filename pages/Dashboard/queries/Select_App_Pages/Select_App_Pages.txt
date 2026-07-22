@@ -1,1 +1,1 @@
-SELECT * FROM public.app_pages ORDER BY page_order;
+SELECT page_name FROM public.app_pages ORDER BY page_order;
