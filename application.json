@@ -72,6 +72,10 @@
     {
       "id": "Internal Projects",
       "isDefault": false
+    },
+    {
+      "id": "Not Implemented",
+      "isDefault": false
     }
   ],
   "unpublishedAppLayout": {

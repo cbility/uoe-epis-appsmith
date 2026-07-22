@@ -38,5 +38,25 @@ export default {
 			await ROLLBACK.run();
 			throw err; //rethrow so promise rejects
 		}
+	},
+	
+		async deleteProject () {
+		// begin transaction
+		await BEGIN.run();
+		try {
+			// delete internal details
+			await Delete_InternalDetails.run(); // gets id directly from table
+			// delete project
+			await Delete_Project.run(); // gets id directly from table
+			// commit
+			await COMMIT.run();
+			// display success message
+			showAlert("Deleted project " + data_table.selectedRow.project_code, "success")
+		} catch (err) {
+			// display error message
+			showAlert(err.message + ' Rolling back changes...', "error");
+			await ROLLBACK.run();
+			throw err; //rethrow so promise rejects
+		}
 	}
 }

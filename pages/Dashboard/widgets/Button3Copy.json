@@ -33,7 +33,7 @@
   "mobileRightColumn": 32,
   "mobileTopRow": 20,
   "needsErrorInfo": false,
-  "onClick": "{{navigateTo('Energy Costs', {}, 'SAME_WINDOW');}}",
+  "onClick": "{{navigateTo('Not Implemented', {}, 'SAME_WINDOW');}}",
   "parentColumnSpace": 23.390625,
   "parentId": "0",
   "parentRowSpace": 10,

@@ -1,9 +1,9 @@
 {
   "animateLoading": true,
   "borderRadius": "{{appsmith.theme.borderRadius.appBorderRadius}}",
-  "bottomRow": 39,
+  "bottomRow": 46,
   "boxShadow": "none",
-  "defaultImage": "https://s3.us-east-2.amazonaws.com/template.appsmith.com/listplus.svg",
+  "defaultImage": "https://s3.us-east-2.amazonaws.com/template.appsmith.com/group-4394.svg",
   "displayName": "Image",
   "dynamicBindingPathList": [
     {
@@ -24,16 +24,16 @@
   "leftColumn": 4,
   "maxZoomLevel": 1,
   "objectFit": "contain",
-  "originalBottomRow": 39,
-  "originalTopRow": 35,
+  "originalBottomRow": 46,
+  "originalTopRow": 42,
   "parentColumnSpace": 4.021484375,
-  "parentId": "95acg6i429",
+  "parentId": "col9v1xtdb",
   "parentRowSpace": 10,
   "renderMode": "CANVAS",
   "rightColumn": 13,
-  "topRow": 35,
+  "topRow": 42,
   "type": "IMAGE_WIDGET",
   "version": 1,
-  "widgetId": "gasbkb77z4",
-  "widgetName": "Image2Copy3"
+  "widgetId": "miffkhwh20",
+  "widgetName": "Image2Copy2"
 }

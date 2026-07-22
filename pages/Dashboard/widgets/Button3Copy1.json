@@ -1,7 +1,7 @@
 {
   "animateLoading": true,
   "borderRadius": "{{appsmith.theme.borderRadius.appBorderRadius}}",
-  "bottomRow": 48,
+  "bottomRow": 29,
   "boxShadow": "none",
   "buttonColor": "{{appsmith.theme.colors.primaryColor}}",
   "buttonVariant": "PRIMARY",
@@ -12,6 +12,11 @@
     },
     {
       "key": "borderRadius"
+    }
+  ],
+  "dynamicPropertyPathList": [
+    {
+      "key": "onClick"
     }
   ],
   "dynamicTriggerPathList": [
@@ -34,8 +39,8 @@
   "mobileTopRow": 20,
   "needsErrorInfo": false,
   "onClick": "{{navigateTo('Internal Projects', {}, 'SAME_WINDOW');}}",
-  "originalBottomRow": 48,
-  "originalTopRow": 41,
+  "originalBottomRow": 29,
+  "originalTopRow": 22,
   "parentColumnSpace": 23.390625,
   "parentId": "0",
   "parentRowSpace": 10,
@@ -45,8 +50,8 @@
   "resetFormOnClick": false,
   "responsiveBehavior": "hug",
   "rightColumn": 35,
-  "text": "Projects",
-  "topRow": 41,
+  "text": "Internal Projects",
+  "topRow": 22,
   "type": "BUTTON_WIDGET",
   "version": 1,
   "widgetId": "mln3ir2zh7",

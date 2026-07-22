@@ -5,7 +5,7 @@
   "borderColor": "#fff",
   "borderRadius": "{{appsmith.theme.borderRadius.appBorderRadius}}",
   "borderWidth": "0",
-  "bottomRow": 84,
+  "bottomRow": 85,
   "boxShadow": "{{appsmith.theme.boxShadow.appBoxShadow}}",
   "childStylesheet": {
     "ARRAY": {
@@ -299,6 +299,12 @@
     },
     {
       "key": "schema.__root_schema__.children.energy_project_manager.tooltip"
+    },
+    {
+      "key": "schema.__root_schema__.children.project_code.tooltip"
+    },
+    {
+      "key": "schema.__root_schema__.children.project_code.isDisabled"
     }
   ],
   "dynamicHeight": "FIXED",
@@ -332,6 +338,9 @@
     },
     {
       "key": "onSubmit"
+    },
+    {
+      "key": "schema.__root_schema__.children.project_code.isDisabled"
     }
   ],
   "dynamicTriggerPathList": [
@@ -653,15 +662,16 @@
           "iconAlign": "left",
           "identifier": "project_code",
           "isCustomField": false,
-          "isDisabled": true,
+          "isDisabled": "{{((sourceData, formData, fieldState) => (update_form.sourceData.project_code !== null))(update_form.sourceData, update_form.formData, update_form.fieldState)}}",
           "isRequired": "{{((sourceData, formData, fieldState) => (formData.is_internal))(update_form.sourceData, update_form.formData, update_form.fieldState)}}",
           "isSpellCheck": false,
-          "isVisible": false,
-          "label": "Project Code",
+          "isVisible": true,
+          "label": "Internal Project Code",
           "labelTextSize": "0.875rem",
           "originalIdentifier": "project_code",
           "position": 3,
-          "sourceData": "0700C6"
+          "sourceData": "0700C6",
+          "tooltip": "{{((sourceData, formData, fieldState) => (descriptions.projects_view.project_code))(update_form.sourceData, update_form.formData, update_form.fieldState)}}"
         },
         "project_id": {
           "accentColor": "{{((sourceData, formData, fieldState) => ((appsmith.theme.colors.primaryColor)))(update_form.sourceData, update_form.formData, update_form.fieldState)}}",
@@ -741,8 +751,8 @@
     "buttonColor": "{{appsmith.theme.colors.primaryColor}}",
     "buttonVariant": "PRIMARY"
   },
-  "title": "Update Internal Project {{data_table.selectedRow.project_code}}",
-  "topRow": 4,
+  "title": "Update Internal Project {{data_table.selectedRow.project_code ?? \"\"}}",
+  "topRow": 6,
   "type": "JSON_FORM_WIDGET",
   "version": 1,
   "widgetId": "y5cjzuxnb3",
