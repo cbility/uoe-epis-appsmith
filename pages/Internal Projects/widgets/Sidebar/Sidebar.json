@@ -4,13 +4,13 @@
   "borderColor": "#E0DEDE",
   "borderRadius": "0px",
   "borderWidth": "1",
-  "bottomRow": 101,
+  "bottomRow": 90,
   "boxShadow": "none",
   "children": [
     {
       "accentColor": "{{appsmith.theme.colors.primaryColor}}",
       "borderRadius": "{{appsmith.theme.borderRadius.appBorderRadius}}",
-      "bottomRow": 1010,
+      "bottomRow": 900,
       "boxShadow": "none",
       "canExtend": false,
       "containerStyle": "none",
@@ -32,14 +32,14 @@
       "leftColumn": 0,
       "minHeight": 980,
       "parentColumnSpace": 1,
-      "parentId": "ha8te099i9",
+      "parentId": "szariysi0l",
       "parentRowSpace": 1,
       "renderMode": "CANVAS",
       "rightColumn": 475.5,
       "topRow": 0,
       "type": "CANVAS_WIDGET",
       "version": 1,
-      "widgetId": "b3657y64bd",
+      "widgetId": "wpssmd1wpw",
       "widgetName": "Canvas1Copy2"
     }
   ],
@@ -56,8 +56,8 @@
   "isVisible": true,
   "key": "7jawjh2cqc",
   "leftColumn": 0,
-  "maxDynamicHeight": 9000,
-  "minDynamicHeight": 4,
+  "maxDynamicHeight": 102,
+  "minDynamicHeight": 97,
   "parentColumnSpace": 19.8125,
   "parentId": "0",
   "parentRowSpace": 10,
@@ -68,9 +68,10 @@
     "parent",
     "group"
   ],
+  "shouldScrollContents": true,
   "topRow": 0,
   "type": "CONTAINER_WIDGET",
   "version": 1,
-  "widgetId": "ha8te099i9",
+  "widgetId": "szariysi0l",
   "widgetName": "Sidebar"
 }

@@ -1,7 +1,7 @@
 {
   "animateLoading": true,
   "borderRadius": "{{appsmith.theme.borderRadius.appBorderRadius}}",
-  "bottomRow": 12,
+  "bottomRow": 14,
   "dynamicBindingPathList": [
     {
       "key": "truncateButtonColor"
@@ -34,7 +34,7 @@
   "originalTopRow": 1,
   "overflow": "NONE",
   "parentColumnSpace": 4.0732421875,
-  "parentId": "b3657y64bd",
+  "parentId": "wpssmd1wpw",
   "parentRowSpace": 10,
   "renderMode": "CANVAS",
   "responsiveBehavior": "fill",
@@ -47,6 +47,6 @@
   "truncateButtonColor": "{{appsmith.theme.colors.primaryColor}}",
   "type": "TEXT_WIDGET",
   "version": 1,
-  "widgetId": "15bggdi737",
+  "widgetId": "bnrwlv9nzu",
   "widgetName": "Title"
 }
