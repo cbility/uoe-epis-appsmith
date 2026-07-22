@@ -2,7 +2,7 @@
   "accentColor": "{{appsmith.theme.colors.primaryColor}}",
   "animateLoading": true,
   "borderRadius": "{{appsmith.theme.borderRadius.appBorderRadius}}",
-  "bottomRow": 77,
+  "bottomRow": 78,
   "boxShadow": "{{appsmith.theme.boxShadow.appBoxShadow}}",
   "childStylesheet": {
     "button": {
@@ -45,12 +45,13 @@
     "step": 62,
     "task": 245
   },
-  "columnUpdatedAt": 1784714835696,
+  "columnUpdatedAt": 1784733229584,
   "columnWidthMap": {
-    "customColumn1": 119,
-    "energy_project_name": 377.9375,
+    "cfi_count": 95,
+    "customColumn1": 84,
+    "energy_project_name": 437.9375,
     "energy_status": 160,
-    "inception_date": 147.125,
+    "inception_date": 156.125,
     "myproject_link": 145,
     "myproject_project_name": 275,
     "project_code": 125
@@ -804,7 +805,7 @@
   "serverSidePaginationEnabled": true,
   "tableData": "{{Select_InternalProject.data}}",
   "textSize": "0.875rem",
-  "topRow": 6,
+  "topRow": 7,
   "totalRecordsCount": 0,
   "type": "TABLE_WIDGET_V2",
   "version": 3,

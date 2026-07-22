@@ -1,7 +1,7 @@
 {
   "animateLoading": true,
   "borderRadius": "{{appsmith.theme.borderRadius.appBorderRadius}}",
-  "bottomRow": 37,
+  "bottomRow": 34,
   "dynamicBindingPathList": [
     {
       "key": "truncateButtonColor"
@@ -30,7 +30,7 @@
   "mobileRightColumn": 32,
   "mobileTopRow": 28,
   "needsErrorInfo": false,
-  "originalBottomRow": 35,
+  "originalBottomRow": 39,
   "originalTopRow": 30,
   "overflow": "NONE",
   "parentColumnSpace": 23.390625,
@@ -40,7 +40,7 @@
   "responsiveBehavior": "fill",
   "rightColumn": 57,
   "shouldTruncate": false,
-  "text": "View, add and delete unit costs for calculating costs from energy and water use.",
+  "text": "View, create and submit Cases for Investment",
   "textAlign": "CENTER",
   "textColor": "#231F20",
   "topRow": 30,

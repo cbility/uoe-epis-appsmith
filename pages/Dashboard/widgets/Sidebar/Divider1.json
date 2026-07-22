@@ -23,15 +23,15 @@
   "isLoading": false,
   "isVisible": true,
   "key": "c3xzqeinqm",
-  "leftColumn": 0,
+  "leftColumn": 1,
   "orientation": "horizontal",
-  "originalBottomRow": 21,
-  "originalTopRow": 17,
+  "originalBottomRow": 20,
+  "originalTopRow": 16,
   "parentColumnSpace": 3.7119140625,
-  "parentId": "95acg6i429",
+  "parentId": "ywhd3ucgqg",
   "parentRowSpace": 10,
   "renderMode": "CANVAS",
-  "rightColumn": 59,
+  "rightColumn": 60,
   "searchTags": [
     "line"
   ],
@@ -40,6 +40,6 @@
   "topRow": 16,
   "type": "DIVIDER_WIDGET",
   "version": 1,
-  "widgetId": "hg7n6btqce",
+  "widgetId": "ws4sbm2zx1",
   "widgetName": "Divider1"
 }

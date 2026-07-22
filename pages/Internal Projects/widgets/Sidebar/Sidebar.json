@@ -32,14 +32,14 @@
       "leftColumn": 0,
       "minHeight": 980,
       "parentColumnSpace": 1,
-      "parentId": "d8inxo67p8",
+      "parentId": "ha8te099i9",
       "parentRowSpace": 1,
       "renderMode": "CANVAS",
       "rightColumn": 475.5,
       "topRow": 0,
       "type": "CANVAS_WIDGET",
       "version": 1,
-      "widgetId": "95acg6i429",
+      "widgetId": "b3657y64bd",
       "widgetName": "Canvas1Copy2"
     }
   ],
@@ -62,7 +62,7 @@
   "parentId": "0",
   "parentRowSpace": 10,
   "renderMode": "CANVAS",
-  "rightColumn": 12,
+  "rightColumn": 7,
   "searchTags": [
     "div",
     "parent",
@@ -71,6 +71,6 @@
   "topRow": 0,
   "type": "CONTAINER_WIDGET",
   "version": 1,
-  "widgetId": "d8inxo67p8",
-  "widgetName": "Container1Copy2"
+  "widgetId": "ha8te099i9",
+  "widgetName": "Sidebar"
 }

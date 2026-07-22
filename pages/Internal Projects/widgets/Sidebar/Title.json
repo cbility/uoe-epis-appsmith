@@ -1,7 +1,7 @@
 {
   "animateLoading": true,
   "borderRadius": "{{appsmith.theme.borderRadius.appBorderRadius}}",
-  "bottomRow": 15,
+  "bottomRow": 14,
   "dynamicBindingPathList": [
     {
       "key": "truncateButtonColor"
@@ -21,7 +21,7 @@
   "isLoading": false,
   "isVisible": true,
   "key": "u88fvcf65k",
-  "leftColumn": 6,
+  "leftColumn": 0,
   "maxDynamicHeight": 9000,
   "minDynamicHeight": 4,
   "minWidth": 450,
@@ -30,23 +30,23 @@
   "mobileRightColumn": 34,
   "mobileTopRow": 4,
   "needsErrorInfo": false,
-  "originalBottomRow": 15,
-  "originalTopRow": 4,
+  "originalBottomRow": 14,
+  "originalTopRow": 1,
   "overflow": "NONE",
   "parentColumnSpace": 4.0732421875,
-  "parentId": "95acg6i429",
+  "parentId": "b3657y64bd",
   "parentRowSpace": 10,
   "renderMode": "CANVAS",
   "responsiveBehavior": "fill",
   "rightColumn": 55,
   "shouldTruncate": false,
-  "text": "Energy Projects Information System",
+  "text": "Energy\nProjects\nInformation\nSystem",
   "textAlign": "LEFT",
   "textColor": "{{appsmith.theme.colors.backgroundColor}}",
-  "topRow": 4,
+  "topRow": 1,
   "truncateButtonColor": "{{appsmith.theme.colors.primaryColor}}",
   "type": "TEXT_WIDGET",
   "version": 1,
-  "widgetId": "xaxgdhmrf3",
+  "widgetId": "15bggdi737",
   "widgetName": "Title"
 }
