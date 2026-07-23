@@ -29,7 +29,7 @@
     ],
     "name": "Select_CFIs",
     "pageId": "CFIs",
-    "runBehaviour": "ON_PAGE_LOAD",
+    "runBehaviour": "AUTOMATIC",
     "userSetOnLoad": true
   }
 }

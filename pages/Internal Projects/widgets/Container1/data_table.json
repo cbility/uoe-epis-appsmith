@@ -46,7 +46,7 @@
     "step": 62,
     "task": 245
   },
-  "columnUpdatedAt": 1784804590033,
+  "columnUpdatedAt": 1784810686403,
   "columnWidthMap": {
     "cfi_count": 95,
     "customColumn1": 84,
@@ -168,6 +168,18 @@
     },
     {
       "key": "primaryColumns.project_name.computedValue"
+    },
+    {
+      "key": "primaryColumns.cfi_count.boxShadow"
+    },
+    {
+      "key": "primaryColumns.cfi_count.borderRadius"
+    },
+    {
+      "key": "primaryColumns.cfi_count.buttonColor"
+    },
+    {
+      "key": "primaryColumns.cfi_count.buttonLabel"
     }
   ],
   "dynamicPropertyPathList": [
@@ -190,6 +202,9 @@
     },
     {
       "key": "primaryColumns.customColumn1.onClick"
+    },
+    {
+      "key": "primaryColumns.cfi_count.onClick"
     }
   ],
   "enableClientSideSearch": true,
@@ -254,10 +269,15 @@
       "alias": "cfi_count",
       "allowCellWrapping": false,
       "allowSameOptionsInNewRow": true,
+      "borderRadius": "{{data_table.processedTableData.map((currentRow, currentIndex) => ( (appsmith.theme.borderRadius.appBorderRadius)))}}",
+      "boxShadow": "{{data_table.processedTableData.map((currentRow, currentIndex) => ( \"none\"))}}",
+      "buttonColor": "{{data_table.processedTableData.map((currentRow, currentIndex) => ( (appsmith.theme.colors.primaryColor)))}}",
+      "buttonLabel": "{{(() => { const tableData = data_table.processedTableData || []; return tableData.length > 0 ? tableData.map((currentRow, currentIndex) => (currentRow.cfi_count)) : currentRow.cfi_count })()}}",
       "cellBackground": "",
-      "columnType": "number",
+      "columnType": "button",
       "computedValue": "{{(() => { const tableData = data_table.processedTableData || []; return tableData.length > 0 ? tableData.map((currentRow, currentIndex) => (currentRow[\"cfi_count\"])) : cfi_count })()}}",
       "currencyCode": "USD",
+      "customAlias": "",
       "decimals": 0,
       "enableFilter": true,
       "enableSort": true,
@@ -272,9 +292,10 @@
       "isDiscardVisible": true,
       "isEditable": false,
       "isSaveVisible": true,
-      "isVisible": false,
-      "label": "cfi_count",
+      "isVisible": true,
+      "label": "CFIs",
       "notation": "standard",
+      "onClick": "{{navigateTo('CFIs', {\n  projectIds: `[${currentRow.project_id}]`\n}, 'SAME_WINDOW');}}",
       "originalId": "cfi_count",
       "sticky": "",
       "textColor": "",
@@ -790,7 +811,7 @@
       "isDiscardVisible": true,
       "isEditable": false,
       "isSaveVisible": true,
-      "isVisible": true,
+      "isVisible": false,
       "label": "project_name",
       "notation": "standard",
       "originalId": "project_name",

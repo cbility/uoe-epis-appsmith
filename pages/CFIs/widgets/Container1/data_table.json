@@ -44,7 +44,7 @@
     "step": 62,
     "task": 245
   },
-  "columnUpdatedAt": 1784805264332,
+  "columnUpdatedAt": 1784805509149,
   "columnWidthMap": {
     "cfi_count": 95,
     "customColumn1": 84,
@@ -366,7 +366,7 @@
       "isDiscardVisible": true,
       "isEditable": false,
       "isSaveVisible": true,
-      "isVisible": true,
+      "isVisible": false,
       "label": "cfi_no",
       "notation": "standard",
       "originalId": "cfi_no",
@@ -713,7 +713,7 @@
       "isDiscardVisible": true,
       "isEditable": false,
       "isSaveVisible": true,
-      "isVisible": true,
+      "isVisible": false,
       "label": "projected_completion_date",
       "notation": "standard",
       "originalId": "projected_completion_date",
