@@ -54,7 +54,7 @@
       "isDefault": false
     },
     {
-      "id": "CFIs",
+      "id": "CFIs (old)",
       "isDefault": false
     },
     {
@@ -75,6 +75,10 @@
     },
     {
       "id": "Not Implemented",
+      "isDefault": false
+    },
+    {
+      "id": "CFIs",
       "isDefault": false
     }
   ],

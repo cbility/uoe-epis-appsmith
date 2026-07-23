@@ -230,7 +230,7 @@
   "responsiveBehavior": "fill",
   "rightColumn": 63,
   "searchKey": "",
-  "tableData": "{{Select_App_Pages.data}}",
+  "tableData": "{{Select_AppPages.data}}",
   "textColor": "{{appsmith.theme.colors.backgroundColor}}",
   "textSize": "0.875rem",
   "topRow": 22,

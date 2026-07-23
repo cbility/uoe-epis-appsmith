@@ -1,0 +1,16 @@
+{
+  "gitSyncId": "6a60d6b58645f77de1f5ec75_88fd71e2-7c5f-4d48-bf42-9057efbe5195",
+  "id": "CFIs_options",
+  "unpublishedCollection": {
+    "name": "options",
+    "pageId": "CFIs",
+    "pluginId": "js-plugin",
+    "pluginType": "JS",
+    "variables": [
+      {
+        "name": "projects",
+        "value": "Options_Projects.data?.map(row => ({\n  label: `${row.project_code}: ${row.project_name}`,\n  value: row.project_id\n}))"
+      }
+    ]
+  }
+}
