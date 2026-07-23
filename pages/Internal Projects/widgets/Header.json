@@ -31,7 +31,7 @@
   "mobileTopRow": 18,
   "needsErrorInfo": false,
   "objectFit": "contain",
-  "onClick": "{{navigateTo('Dashboard', {}, 'SAME_WINDOW');}}",
+  "onClick": "",
   "parentColumnSpace": 23.390518188476562,
   "parentId": "0",
   "parentRowSpace": 10,
