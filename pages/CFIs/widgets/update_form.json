@@ -143,169 +143,205 @@
       "key": "schema.__root_schema__.children.project_code.accentColor"
     },
     {
-      "key": "schema.__root_schema__.children.energy_project_name.defaultValue"
-    },
-    {
-      "key": "schema.__root_schema__.children.energy_project_name.borderRadius"
-    },
-    {
-      "key": "schema.__root_schema__.children.energy_project_name.accentColor"
-    },
-    {
-      "key": "schema.__root_schema__.children.work_scheme.defaultValue"
-    },
-    {
-      "key": "schema.__root_schema__.children.work_scheme.borderRadius"
-    },
-    {
-      "key": "schema.__root_schema__.children.work_scheme.accentColor"
-    },
-    {
-      "key": "schema.__root_schema__.children.inception_date.defaultValue"
-    },
-    {
-      "key": "schema.__root_schema__.children.inception_date.borderRadius"
-    },
-    {
-      "key": "schema.__root_schema__.children.inception_date.accentColor"
-    },
-    {
-      "key": "schema.__root_schema__.children.myproject_project_name.defaultValue"
-    },
-    {
-      "key": "schema.__root_schema__.children.myproject_project_name.borderRadius"
-    },
-    {
-      "key": "schema.__root_schema__.children.myproject_project_name.accentColor"
-    },
-    {
-      "key": "schema.__root_schema__.children.myproject_link.defaultValue"
-    },
-    {
-      "key": "schema.__root_schema__.children.myproject_link.borderRadius"
-    },
-    {
-      "key": "schema.__root_schema__.children.myproject_link.accentColor"
-    },
-    {
-      "key": "schema.__root_schema__.children.is_internal.defaultValue"
-    },
-    {
-      "key": "schema.__root_schema__.children.is_internal.accentColor"
-    },
-    {
-      "key": "schema.__root_schema__.children.is_legacy.defaultValue"
-    },
-    {
-      "key": "schema.__root_schema__.children.is_legacy.accentColor"
-    },
-    {
-      "key": "schema.__root_schema__.children.additional_information.defaultValue"
-    },
-    {
-      "key": "schema.__root_schema__.children.additional_information.borderRadius"
-    },
-    {
-      "key": "schema.__root_schema__.children.additional_information.accentColor"
-    },
-    {
-      "key": "schema.__root_schema__.children.internal_details_id.defaultValue"
-    },
-    {
-      "key": "schema.__root_schema__.children.internal_details_id.borderRadius"
-    },
-    {
-      "key": "schema.__root_schema__.children.internal_details_id.accentColor"
-    },
-    {
-      "key": "schema.__root_schema__.children.energy_status.defaultValue"
-    },
-    {
-      "key": "schema.__root_schema__.children.energy_status.borderRadius"
-    },
-    {
-      "key": "schema.__root_schema__.children.energy_status.accentColor"
-    },
-    {
-      "key": "schema.__root_schema__.children.energy_risk_status.defaultValue"
-    },
-    {
-      "key": "schema.__root_schema__.children.energy_risk_status.borderRadius"
-    },
-    {
-      "key": "schema.__root_schema__.children.energy_risk_status.accentColor"
-    },
-    {
-      "key": "schema.__root_schema__.children.energy_risk_description.defaultValue"
-    },
-    {
-      "key": "schema.__root_schema__.children.energy_risk_description.borderRadius"
-    },
-    {
-      "key": "schema.__root_schema__.children.energy_risk_description.accentColor"
-    },
-    {
-      "key": "schema.__root_schema__.children.energy_project_manager.defaultValue"
-    },
-    {
-      "key": "schema.__root_schema__.children.energy_project_manager.borderRadius"
-    },
-    {
-      "key": "schema.__root_schema__.children.energy_project_manager.accentColor"
-    },
-    {
       "key": "schema.__root_schema__.children.project_code.isRequired"
-    },
-    {
-      "key": "schema.__root_schema__.children.inception_date.isRequired"
-    },
-    {
-      "key": "schema.__root_schema__.children.energy_status.options"
-    },
-    {
-      "key": "schema.__root_schema__.children.energy_risk_status.options"
-    },
-    {
-      "key": "schema.__root_schema__.children.is_legacy.borderRadius"
-    },
-    {
-      "key": "schema.__root_schema__.children.inception_date.maxDate"
-    },
-    {
-      "key": "schema.__root_schema__.children.work_scheme.options"
-    },
-    {
-      "key": "schema.__root_schema__.children.work_scheme.tooltip"
-    },
-    {
-      "key": "schema.__root_schema__.children.inception_date.tooltip"
-    },
-    {
-      "key": "schema.__root_schema__.children.energy_status.tooltip"
-    },
-    {
-      "key": "schema.__root_schema__.children.energy_project_name.tooltip"
-    },
-    {
-      "key": "schema.__root_schema__.children.is_legacy.tooltip"
-    },
-    {
-      "key": "schema.__root_schema__.children.energy_risk_status.tooltip"
-    },
-    {
-      "key": "schema.__root_schema__.children.energy_risk_description.tooltip"
-    },
-    {
-      "key": "schema.__root_schema__.children.energy_risk_status.isRequired"
-    },
-    {
-      "key": "schema.__root_schema__.children.energy_project_manager.tooltip"
     },
     {
       "key": "schema.__root_schema__.children.project_code.tooltip"
     },
     {
       "key": "schema.__root_schema__.children.project_code.isDisabled"
+    },
+    {
+      "key": "schema.__root_schema__.children.cfi_no.defaultValue"
+    },
+    {
+      "key": "schema.__root_schema__.children.cfi_no.borderRadius"
+    },
+    {
+      "key": "schema.__root_schema__.children.cfi_no.accentColor"
+    },
+    {
+      "key": "schema.__root_schema__.children.cfi_submission_date.defaultValue"
+    },
+    {
+      "key": "schema.__root_schema__.children.cfi_submission_date.borderRadius"
+    },
+    {
+      "key": "schema.__root_schema__.children.cfi_submission_date.accentColor"
+    },
+    {
+      "key": "schema.__root_schema__.children.projected_completion_date.defaultValue"
+    },
+    {
+      "key": "schema.__root_schema__.children.projected_completion_date.borderRadius"
+    },
+    {
+      "key": "schema.__root_schema__.children.projected_completion_date.accentColor"
+    },
+    {
+      "key": "schema.__root_schema__.children.building_name.defaultValue"
+    },
+    {
+      "key": "schema.__root_schema__.children.building_name.borderRadius"
+    },
+    {
+      "key": "schema.__root_schema__.children.building_name.accentColor"
+    },
+    {
+      "key": "schema.__root_schema__.children.building_number.defaultValue"
+    },
+    {
+      "key": "schema.__root_schema__.children.building_number.borderRadius"
+    },
+    {
+      "key": "schema.__root_schema__.children.building_number.accentColor"
+    },
+    {
+      "key": "schema.__root_schema__.children.cfi_status_name.defaultValue"
+    },
+    {
+      "key": "schema.__root_schema__.children.cfi_status_name.borderRadius"
+    },
+    {
+      "key": "schema.__root_schema__.children.cfi_status_name.accentColor"
+    },
+    {
+      "key": "schema.__root_schema__.children.priority_name.defaultValue"
+    },
+    {
+      "key": "schema.__root_schema__.children.priority_name.borderRadius"
+    },
+    {
+      "key": "schema.__root_schema__.children.priority_name.accentColor"
+    },
+    {
+      "key": "schema.__root_schema__.children.cfi_approved_date.defaultValue"
+    },
+    {
+      "key": "schema.__root_schema__.children.cfi_approved_date.borderRadius"
+    },
+    {
+      "key": "schema.__root_schema__.children.cfi_approved_date.accentColor"
+    },
+    {
+      "key": "schema.__root_schema__.children.cfi_version_number.defaultValue"
+    },
+    {
+      "key": "schema.__root_schema__.children.cfi_version_number.borderRadius"
+    },
+    {
+      "key": "schema.__root_schema__.children.cfi_version_number.accentColor"
+    },
+    {
+      "key": "schema.__root_schema__.children.approver_employee_id.defaultValue"
+    },
+    {
+      "key": "schema.__root_schema__.children.approver_employee_id.borderRadius"
+    },
+    {
+      "key": "schema.__root_schema__.children.approver_employee_id.accentColor"
+    },
+    {
+      "key": "schema.__root_schema__.children.cfi_storage_location.defaultValue"
+    },
+    {
+      "key": "schema.__root_schema__.children.cfi_storage_location.borderRadius"
+    },
+    {
+      "key": "schema.__root_schema__.children.cfi_storage_location.accentColor"
+    },
+    {
+      "key": "schema.__root_schema__.children.key_risks.defaultValue"
+    },
+    {
+      "key": "schema.__root_schema__.children.key_risks.borderRadius"
+    },
+    {
+      "key": "schema.__root_schema__.children.key_risks.accentColor"
+    },
+    {
+      "key": "schema.__root_schema__.children.risk_status.defaultValue"
+    },
+    {
+      "key": "schema.__root_schema__.children.risk_status.borderRadius"
+    },
+    {
+      "key": "schema.__root_schema__.children.risk_status.accentColor"
+    },
+    {
+      "key": "schema.__root_schema__.children.explain_cost_differs_funding.defaultValue"
+    },
+    {
+      "key": "schema.__root_schema__.children.explain_cost_differs_funding.borderRadius"
+    },
+    {
+      "key": "schema.__root_schema__.children.explain_cost_differs_funding.accentColor"
+    },
+    {
+      "key": "schema.__root_schema__.children.project_name.defaultValue"
+    },
+    {
+      "key": "schema.__root_schema__.children.project_name.borderRadius"
+    },
+    {
+      "key": "schema.__root_schema__.children.project_name.accentColor"
+    },
+    {
+      "key": "schema.__root_schema__.children.Project.defaultValue"
+    },
+    {
+      "key": "schema.__root_schema__.children.Project.borderRadius"
+    },
+    {
+      "key": "schema.__root_schema__.children.Project.accentColor"
+    },
+    {
+      "key": "schema.__root_schema__.children.cfi_version_number.tooltip"
+    },
+    {
+      "key": "schema.__root_schema__.children.cfi_submission_date.tooltip"
+    },
+    {
+      "key": "schema.__root_schema__.children.projected_completion_date.tooltip"
+    },
+    {
+      "key": "schema.__root_schema__.children.projected_completion_date.isDisabled"
+    },
+    {
+      "key": "schema.__root_schema__.children.customField1.borderRadius"
+    },
+    {
+      "key": "schema.__root_schema__.children.customField1.accentColor"
+    },
+    {
+      "key": "schema.__root_schema__.children.customField1.defaultValue"
+    },
+    {
+      "key": "schema.__root_schema__.children.Project.validation"
+    },
+    {
+      "key": "schema.__root_schema__.children.priority_name.options"
+    },
+    {
+      "key": "schema.__root_schema__.children.priority_name.tooltip"
+    },
+    {
+      "key": "schema.__root_schema__.children.cfi_approved_date.tooltip"
+    },
+    {
+      "key": "schema.__root_schema__.children.customField2.accentColor"
+    },
+    {
+      "key": "schema.__root_schema__.children.customField2.isDisabled"
+    },
+    {
+      "key": "schema.__root_schema__.children.explain_cost_differs_funding.isDisabled"
+    },
+    {
+      "key": "schema.__root_schema__.children.explain_cost_differs_funding.validation"
+    },
+    {
+      "key": "schema.__root_schema__.children.customField2.tooltip"
     }
   ],
   "dynamicHeight": "FIXED",
@@ -342,6 +378,18 @@
     },
     {
       "key": "schema.__root_schema__.children.project_code.isDisabled"
+    },
+    {
+      "key": "sourceData"
+    },
+    {
+      "key": "schema.__root_schema__.children.projected_completion_date.isDisabled"
+    },
+    {
+      "key": "schema.__root_schema__.children.customField2.isDisabled"
+    },
+    {
+      "key": "schema.__root_schema__.children.explain_cost_differs_funding.isDisabled"
     }
   ],
   "dynamicTriggerPathList": [
@@ -378,278 +426,340 @@
   "schema": {
     "__root_schema__": {
       "accessor": "__root_schema__",
-      "borderRadius": "{{appsmith.theme.borderRadius.appBorderRadius}}",
+      "borderRadius": "{{((sourceData, formData, fieldState) => ((appsmith.theme.borderRadius.appBorderRadius)))(update_form.sourceData, update_form.formData, update_form.fieldState)}}",
       "boxShadow": "none",
-      "cellBorderRadius": "{{appsmith.theme.borderRadius.appBorderRadius}}",
+      "cellBorderRadius": "{{((sourceData, formData, fieldState) => ((appsmith.theme.borderRadius.appBorderRadius)))(update_form.sourceData, update_form.formData, update_form.fieldState)}}",
       "cellBoxShadow": "none",
       "children": {
-        "additional_information": {
+        "Project": {
           "accentColor": "{{((sourceData, formData, fieldState) => ((appsmith.theme.colors.primaryColor)))(update_form.sourceData, update_form.formData, update_form.fieldState)}}",
-          "accessor": "additional_information",
+          "accessor": "Project",
           "borderRadius": "{{((sourceData, formData, fieldState) => ((appsmith.theme.borderRadius.appBorderRadius)))(update_form.sourceData, update_form.formData, update_form.fieldState)}}",
           "boxShadow": "none",
           "children": {},
           "dataType": "string",
-          "defaultValue": "{{((sourceData, formData, fieldState) => (sourceData.additional_information))(update_form.sourceData, update_form.formData, update_form.fieldState)}}",
+          "defaultValue": "{{((sourceData, formData, fieldState) => (sourceData.Project))(update_form.sourceData, update_form.formData, update_form.fieldState)}}",
           "fieldType": "Multiline Text Input",
           "iconAlign": "left",
-          "identifier": "additional_information",
+          "identifier": "Project",
+          "isCustomField": false,
+          "isDisabled": true,
+          "isRequired": false,
+          "isSpellCheck": false,
+          "isVisible": true,
+          "label": "Project",
+          "labelTextSize": "0.875rem",
+          "originalIdentifier": "Project",
+          "position": 0,
+          "sourceData": "March Building lighting upgrades",
+          "validation": "{{((sourceData, formData, fieldState) => (sourceData.cfi_editable))(update_form.sourceData, update_form.formData, update_form.fieldState)}}"
+        },
+        "approver_employee_id": {
+          "accentColor": "{{((sourceData, formData, fieldState) => ((appsmith.theme.colors.primaryColor)))(update_form.sourceData, update_form.formData, update_form.fieldState)}}",
+          "accessor": "approver_employee_id",
+          "borderRadius": "{{((sourceData, formData, fieldState) => ((appsmith.theme.borderRadius.appBorderRadius)))(update_form.sourceData, update_form.formData, update_form.fieldState)}}",
+          "boxShadow": "none",
+          "children": {},
+          "dataType": "null",
+          "defaultValue": "{{((sourceData, formData, fieldState) => (sourceData.approver_employee_id))(update_form.sourceData, update_form.formData, update_form.fieldState)}}",
+          "fieldType": "Text Input",
+          "iconAlign": "left",
+          "identifier": "approver_employee_id",
           "isCustomField": false,
           "isDisabled": false,
           "isRequired": false,
           "isSpellCheck": false,
           "isVisible": true,
-          "label": "Additional Information",
+          "label": "Approver Employee Id",
           "labelTextSize": "0.875rem",
-          "originalIdentifier": "additional_information",
-          "position": 9,
+          "originalIdentifier": "approver_employee_id",
+          "position": 16
+        },
+        "building_name": {
+          "accentColor": "{{((sourceData, formData, fieldState) => ((appsmith.theme.colors.primaryColor)))(update_form.sourceData, update_form.formData, update_form.fieldState)}}",
+          "accessor": "building_name",
+          "borderRadius": "{{((sourceData, formData, fieldState) => ((appsmith.theme.borderRadius.appBorderRadius)))(update_form.sourceData, update_form.formData, update_form.fieldState)}}",
+          "boxShadow": "none",
+          "children": {},
+          "dataType": "string",
+          "defaultValue": "{{((sourceData, formData, fieldState) => (sourceData.building_name))(update_form.sourceData, update_form.formData, update_form.fieldState)}}",
+          "fieldType": "Text Input",
+          "iconAlign": "left",
+          "identifier": "building_name",
+          "isCustomField": false,
+          "isDisabled": false,
+          "isRequired": false,
+          "isSpellCheck": false,
+          "isVisible": false,
+          "label": "Building Name",
+          "labelTextSize": "0.875rem",
+          "originalIdentifier": "building_name",
+          "position": 5,
+          "sourceData": "MARCH BUILDING"
+        },
+        "building_number": {
+          "accentColor": "{{((sourceData, formData, fieldState) => ((appsmith.theme.colors.primaryColor)))(update_form.sourceData, update_form.formData, update_form.fieldState)}}",
+          "accessor": "building_number",
+          "borderRadius": "{{((sourceData, formData, fieldState) => ((appsmith.theme.borderRadius.appBorderRadius)))(update_form.sourceData, update_form.formData, update_form.fieldState)}}",
+          "boxShadow": "none",
+          "children": {},
+          "dataType": "number",
+          "defaultValue": "{{((sourceData, formData, fieldState) => (sourceData.building_number))(update_form.sourceData, update_form.formData, update_form.fieldState)}}",
+          "fieldType": "Number Input",
+          "iconAlign": "left",
+          "identifier": "building_number",
+          "isCustomField": false,
+          "isDisabled": false,
+          "isRequired": false,
+          "isSpellCheck": false,
+          "isVisible": false,
+          "label": "Building Number",
+          "labelTextSize": "0.875rem",
+          "originalIdentifier": "building_number",
+          "position": 6,
+          "sourceData": 647
+        },
+        "cfi_approved_date": {
+          "accentColor": "{{((sourceData, formData, fieldState) => ((appsmith.theme.colors.primaryColor)))(update_form.sourceData, update_form.formData, update_form.fieldState)}}",
+          "accessor": "cfi_approved_date",
+          "borderRadius": "{{((sourceData, formData, fieldState) => ((appsmith.theme.borderRadius.appBorderRadius)))(update_form.sourceData, update_form.formData, update_form.fieldState)}}",
+          "boxShadow": "none",
+          "children": {},
+          "dataType": "null",
+          "defaultValue": "{{((sourceData, formData, fieldState) => (sourceData.cfi_approved_date))(update_form.sourceData, update_form.formData, update_form.fieldState)}}",
+          "fieldType": "Text Input",
+          "iconAlign": "left",
+          "identifier": "cfi_approved_date",
+          "isCustomField": false,
+          "isDisabled": true,
+          "isRequired": false,
+          "isSpellCheck": false,
+          "isVisible": true,
+          "label": "Approval Date",
+          "labelTextSize": "0.875rem",
+          "originalIdentifier": "cfi_approved_date",
+          "position": 15,
+          "tooltip": "{{((sourceData, formData, fieldState) => (descriptions.cfi.cfi_approved_date))(update_form.sourceData, update_form.formData, update_form.fieldState)}}"
+        },
+        "cfi_no": {
+          "accentColor": "{{((sourceData, formData, fieldState) => ((appsmith.theme.colors.primaryColor)))(update_form.sourceData, update_form.formData, update_form.fieldState)}}",
+          "accessor": "cfi_no",
+          "borderRadius": "{{((sourceData, formData, fieldState) => ((appsmith.theme.borderRadius.appBorderRadius)))(update_form.sourceData, update_form.formData, update_form.fieldState)}}",
+          "boxShadow": "none",
+          "children": {},
+          "dataType": "number",
+          "defaultValue": "{{((sourceData, formData, fieldState) => (sourceData.cfi_no))(update_form.sourceData, update_form.formData, update_form.fieldState)}}",
+          "fieldType": "Number Input",
+          "iconAlign": "left",
+          "identifier": "cfi_no",
+          "isCustomField": false,
+          "isDisabled": false,
+          "isRequired": false,
+          "isSpellCheck": false,
+          "isVisible": false,
+          "label": "Cfi No",
+          "labelTextSize": "0.875rem",
+          "originalIdentifier": "cfi_no",
+          "position": 4,
+          "sourceData": 1
+        },
+        "cfi_status_name": {
+          "accentColor": "{{((sourceData, formData, fieldState) => ((appsmith.theme.colors.primaryColor)))(update_form.sourceData, update_form.formData, update_form.fieldState)}}",
+          "accessor": "cfi_status_name",
+          "borderRadius": "{{((sourceData, formData, fieldState) => ((appsmith.theme.borderRadius.appBorderRadius)))(update_form.sourceData, update_form.formData, update_form.fieldState)}}",
+          "boxShadow": "none",
+          "children": {},
+          "dataType": "string",
+          "defaultValue": "{{((sourceData, formData, fieldState) => (sourceData.cfi_status_name))(update_form.sourceData, update_form.formData, update_form.fieldState)}}",
+          "fieldType": "Text Input",
+          "iconAlign": "left",
+          "identifier": "cfi_status_name",
+          "isCustomField": false,
+          "isDisabled": true,
+          "isRequired": false,
+          "isSpellCheck": false,
+          "isVisible": true,
+          "label": "CFI Status",
+          "labelTextSize": "0.875rem",
+          "originalIdentifier": "cfi_status_name",
+          "position": 8,
+          "sourceData": "In Progress"
+        },
+        "cfi_storage_location": {
+          "accentColor": "{{((sourceData, formData, fieldState) => ((appsmith.theme.colors.primaryColor)))(update_form.sourceData, update_form.formData, update_form.fieldState)}}",
+          "accessor": "cfi_storage_location",
+          "borderRadius": "{{((sourceData, formData, fieldState) => ((appsmith.theme.borderRadius.appBorderRadius)))(update_form.sourceData, update_form.formData, update_form.fieldState)}}",
+          "boxShadow": "none",
+          "children": {},
+          "dataType": "null",
+          "defaultValue": "{{((sourceData, formData, fieldState) => (sourceData.cfi_storage_location))(update_form.sourceData, update_form.formData, update_form.fieldState)}}",
+          "fieldType": "Text Input",
+          "iconAlign": "left",
+          "identifier": "cfi_storage_location",
+          "isCustomField": false,
+          "isDisabled": false,
+          "isRequired": false,
+          "isSpellCheck": false,
+          "isVisible": true,
+          "label": "Storage Location",
+          "labelTextSize": "0.875rem",
+          "originalIdentifier": "cfi_storage_location",
+          "position": 13
+        },
+        "cfi_submission_date": {
+          "accentColor": "{{((sourceData, formData, fieldState) => ((appsmith.theme.colors.primaryColor)))(update_form.sourceData, update_form.formData, update_form.fieldState)}}",
+          "accessor": "cfi_submission_date",
+          "borderRadius": "{{((sourceData, formData, fieldState) => ((appsmith.theme.borderRadius.appBorderRadius)))(update_form.sourceData, update_form.formData, update_form.fieldState)}}",
+          "boxShadow": "none",
+          "children": {},
+          "dataType": "null",
+          "defaultValue": "{{((sourceData, formData, fieldState) => (sourceData.cfi_submission_date.split(\"T\")[0]))(update_form.sourceData, update_form.formData, update_form.fieldState)}}",
+          "fieldType": "Text Input",
+          "iconAlign": "left",
+          "identifier": "cfi_submission_date",
+          "isCustomField": false,
+          "isDisabled": true,
+          "isRequired": false,
+          "isSpellCheck": false,
+          "isVisible": true,
+          "label": "Submission Date",
+          "labelTextSize": "0.875rem",
+          "originalIdentifier": "cfi_submission_date",
+          "position": 14,
+          "tooltip": "{{((sourceData, formData, fieldState) => (descriptions.cfi.cfi_submission_date))(update_form.sourceData, update_form.formData, update_form.fieldState)}}"
+        },
+        "cfi_version_number": {
+          "accentColor": "{{((sourceData, formData, fieldState) => ((appsmith.theme.colors.primaryColor)))(update_form.sourceData, update_form.formData, update_form.fieldState)}}",
+          "accessor": "cfi_version_number",
+          "borderRadius": "{{((sourceData, formData, fieldState) => ((appsmith.theme.borderRadius.appBorderRadius)))(update_form.sourceData, update_form.formData, update_form.fieldState)}}",
+          "boxShadow": "none",
+          "children": {},
+          "dataType": "number",
+          "defaultValue": "{{((sourceData, formData, fieldState) => (sourceData.cfi_version_number))(update_form.sourceData, update_form.formData, update_form.fieldState)}}",
+          "fieldType": "Number Input",
+          "iconAlign": "left",
+          "identifier": "cfi_version_number",
+          "isCustomField": false,
+          "isDisabled": true,
+          "isRequired": false,
+          "isSpellCheck": false,
+          "isVisible": true,
+          "label": "CFI Version Number",
+          "labelTextSize": "0.875rem",
+          "originalIdentifier": "cfi_version_number",
+          "position": 1,
+          "sourceData": 1,
+          "tooltip": "{{((sourceData, formData, fieldState) => (descriptions.cfi.cfi_version_number))(update_form.sourceData, update_form.formData, update_form.fieldState)}}"
+        },
+        "customField1": {
+          "accentColor": "{{((sourceData, formData, fieldState) => ((appsmith.theme.colors.primaryColor)))(update_form.sourceData, update_form.formData, update_form.fieldState)}}",
+          "accessor": "building",
+          "borderRadius": "{{((sourceData, formData, fieldState) => ((appsmith.theme.borderRadius.appBorderRadius)))(update_form.sourceData, update_form.formData, update_form.fieldState)}}",
+          "boxShadow": "none",
+          "children": {},
+          "dataType": "string",
+          "defaultValue": "{{((sourceData, formData, fieldState) => (sourceData.building))(update_form.sourceData, update_form.formData, update_form.fieldState)}}",
+          "fieldType": "Text Input",
+          "iconAlign": "left",
+          "identifier": "customField1",
+          "isCustomField": true,
+          "isDisabled": true,
+          "isRequired": false,
+          "isSpellCheck": false,
+          "isVisible": true,
+          "label": "Building",
+          "labelTextSize": "0.875rem",
+          "originalIdentifier": "customField1",
+          "position": 7,
           "sourceData": ""
         },
-        "energy_project_manager": {
+        "customField2": {
           "accentColor": "{{((sourceData, formData, fieldState) => ((appsmith.theme.colors.primaryColor)))(update_form.sourceData, update_form.formData, update_form.fieldState)}}",
-          "accessor": "energy_project_manager",
-          "borderRadius": "{{((sourceData, formData, fieldState) => ((appsmith.theme.borderRadius.appBorderRadius)))(update_form.sourceData, update_form.formData, update_form.fieldState)}}",
-          "boxShadow": "none",
-          "children": {},
-          "dataType": "null",
-          "defaultValue": "{{((sourceData, formData, fieldState) => (sourceData.energy_project_manager))(update_form.sourceData, update_form.formData, update_form.fieldState)}}",
-          "fieldType": "Text Input",
-          "iconAlign": "left",
-          "identifier": "energy_project_manager",
-          "isCustomField": false,
-          "isDisabled": false,
-          "isRequired": false,
-          "isSpellCheck": false,
-          "isVisible": true,
-          "label": "Energy Project Manager",
-          "labelTextSize": "0.875rem",
-          "originalIdentifier": "energy_project_manager",
-          "position": 14,
-          "tooltip": "{{((sourceData, formData, fieldState) => (descriptions.projects_view.energy_project_manager))(update_form.sourceData, update_form.formData, update_form.fieldState)}}"
-        },
-        "energy_project_name": {
-          "accentColor": "{{((sourceData, formData, fieldState) => ((appsmith.theme.colors.primaryColor)))(update_form.sourceData, update_form.formData, update_form.fieldState)}}",
-          "accessor": "energy_project_name",
-          "borderRadius": "{{((sourceData, formData, fieldState) => ((appsmith.theme.borderRadius.appBorderRadius)))(update_form.sourceData, update_form.formData, update_form.fieldState)}}",
-          "boxShadow": "none",
-          "children": {},
-          "dataType": "string",
-          "defaultValue": "{{((sourceData, formData, fieldState) => (sourceData.energy_project_name))(update_form.sourceData, update_form.formData, update_form.fieldState)}}",
-          "fieldType": "Multiline Text Input",
-          "iconAlign": "left",
-          "identifier": "energy_project_name",
-          "isCustomField": false,
-          "isDisabled": false,
-          "isRequired": true,
-          "isSpellCheck": false,
-          "isVisible": true,
-          "label": "Project Name",
-          "labelTextSize": "0.875rem",
-          "originalIdentifier": "energy_project_name",
-          "position": 4,
-          "sourceData": "Easter Bush Campus Utilities Networks Expansion Phase 1A",
-          "tooltip": "{{((sourceData, formData, fieldState) => (descriptions.projects_view.energy_project_name))(update_form.sourceData, update_form.formData, update_form.fieldState)}}"
-        },
-        "energy_risk_description": {
-          "accentColor": "{{((sourceData, formData, fieldState) => ((appsmith.theme.colors.primaryColor)))(update_form.sourceData, update_form.formData, update_form.fieldState)}}",
-          "accessor": "energy_risk_description",
-          "borderRadius": "{{((sourceData, formData, fieldState) => ((appsmith.theme.borderRadius.appBorderRadius)))(update_form.sourceData, update_form.formData, update_form.fieldState)}}",
-          "boxShadow": "none",
-          "children": {},
-          "dataType": "null",
-          "defaultValue": "{{((sourceData, formData, fieldState) => (sourceData.energy_risk_description))(update_form.sourceData, update_form.formData, update_form.fieldState)}}",
-          "fieldType": "Text Input",
-          "iconAlign": "left",
-          "identifier": "energy_risk_description",
-          "isCustomField": false,
-          "isDisabled": false,
-          "isRequired": false,
-          "isSpellCheck": false,
-          "isVisible": true,
-          "label": "Energy Risk Description",
-          "labelTextSize": "0.875rem",
-          "originalIdentifier": "energy_risk_description",
-          "position": 13,
-          "tooltip": "{{((sourceData, formData, fieldState) => (descriptions.projects_view.energy_risk_status))(update_form.sourceData, update_form.formData, update_form.fieldState)}}"
-        },
-        "energy_risk_status": {
-          "accentColor": "{{((sourceData, formData, fieldState) => ((appsmith.theme.colors.primaryColor)))(update_form.sourceData, update_form.formData, update_form.fieldState)}}",
-          "accessor": "energy_risk_status",
-          "borderRadius": "{{((sourceData, formData, fieldState) => ((appsmith.theme.borderRadius.appBorderRadius)))(update_form.sourceData, update_form.formData, update_form.fieldState)}}",
-          "boxShadow": "none",
-          "children": {},
-          "dataType": "null",
-          "defaultValue": "{{((sourceData, formData, fieldState) => (sourceData.energy_risk_status))(update_form.sourceData, update_form.formData, update_form.fieldState)}}",
-          "fieldType": "Select",
-          "identifier": "energy_risk_status",
-          "isCustomField": false,
-          "isDisabled": false,
-          "isFilterable": false,
-          "isRequired": "{{((sourceData, formData, fieldState) => (!formData.is_legacy))(update_form.sourceData, update_form.formData, update_form.fieldState)}}",
-          "isVisible": true,
-          "label": "Energy Risk Status",
-          "labelTextSize": "0.875rem",
-          "options": "{{options.internalProjectRiskStatus}}",
-          "originalIdentifier": "energy_risk_status",
-          "position": 12,
-          "serverSideFiltering": false,
-          "tooltip": "{{((sourceData, formData, fieldState) => (descriptions.projects_view.energy_risk_status))(update_form.sourceData, update_form.formData, update_form.fieldState)}}"
-        },
-        "energy_status": {
-          "accentColor": "{{((sourceData, formData, fieldState) => ((appsmith.theme.colors.primaryColor)))(update_form.sourceData, update_form.formData, update_form.fieldState)}}",
-          "accessor": "energy_status",
-          "borderRadius": "{{((sourceData, formData, fieldState) => ((appsmith.theme.borderRadius.appBorderRadius)))(update_form.sourceData, update_form.formData, update_form.fieldState)}}",
-          "boxShadow": "none",
-          "children": {},
-          "dataType": "null",
-          "defaultValue": "{{((sourceData, formData, fieldState) => (sourceData.energy_status))(update_form.sourceData, update_form.formData, update_form.fieldState)}}",
-          "fieldType": "Select",
-          "identifier": "energy_status",
-          "isCustomField": false,
-          "isDisabled": false,
-          "isFilterable": false,
-          "isRequired": true,
-          "isVisible": true,
-          "label": "Energy Status",
-          "labelTextSize": "0.875rem",
-          "options": "{{options.internalProjectStatus }}",
-          "originalIdentifier": "energy_status",
-          "position": 11,
-          "serverSideFiltering": false,
-          "tooltip": "{{((sourceData, formData, fieldState) => (descriptions.projects_view.energy_status))(update_form.sourceData, update_form.formData, update_form.fieldState)}}"
-        },
-        "inception_date": {
-          "accentColor": "{{((sourceData, formData, fieldState) => ((appsmith.theme.colors.primaryColor)))(update_form.sourceData, update_form.formData, update_form.fieldState)}}",
-          "accessor": "inception_date",
-          "borderRadius": "{{((sourceData, formData, fieldState) => ((appsmith.theme.borderRadius.appBorderRadius)))(update_form.sourceData, update_form.formData, update_form.fieldState)}}",
-          "boxShadow": "none",
-          "children": {},
-          "closeOnSelection": false,
-          "convertToISO": false,
-          "dataType": "null",
-          "dateFormat": "YYYY-MM-DD",
-          "defaultValue": "{{((sourceData, formData, fieldState) => (sourceData.inception_date))(update_form.sourceData, update_form.formData, update_form.fieldState)}}",
-          "fieldType": "Datepicker",
-          "identifier": "inception_date",
-          "isCustomField": false,
-          "isDisabled": false,
-          "isRequired": "{{((sourceData, formData, fieldState) => (!formData.is_legacy))(update_form.sourceData, update_form.formData, update_form.fieldState)}}",
-          "isVisible": true,
-          "label": "Inception Date",
-          "labelTextSize": "0.875rem",
-          "maxDate": "{{((sourceData, formData, fieldState) => (new Date()))(update_form.sourceData, update_form.formData, update_form.fieldState)}}",
-          "minDate": "2015-12-31T18:30:00.000+00:00",
-          "originalIdentifier": "inception_date",
-          "position": 5,
-          "shortcuts": false,
-          "timePrecision": "None",
-          "tooltip": "{{((sourceData, formData, fieldState) => (descriptions.projects_view.inception_date))(update_form.sourceData, update_form.formData, update_form.fieldState)}}"
-        },
-        "internal_details_id": {
-          "accentColor": "{{((sourceData, formData, fieldState) => ((appsmith.theme.colors.primaryColor)))(update_form.sourceData, update_form.formData, update_form.fieldState)}}",
-          "accessor": "internal_details_id",
-          "borderRadius": "{{((sourceData, formData, fieldState) => ((appsmith.theme.borderRadius.appBorderRadius)))(update_form.sourceData, update_form.formData, update_form.fieldState)}}",
-          "boxShadow": "none",
-          "children": {},
-          "dataType": "null",
-          "defaultValue": "{{((sourceData, formData, fieldState) => (sourceData.internal_details_id))(update_form.sourceData, update_form.formData, update_form.fieldState)}}",
-          "fieldType": "Text Input",
-          "iconAlign": "left",
-          "identifier": "internal_details_id",
-          "isCustomField": false,
-          "isDisabled": false,
-          "isRequired": false,
-          "isSpellCheck": false,
-          "isVisible": false,
-          "label": "Internal Details Id",
-          "labelTextSize": "0.875rem",
-          "originalIdentifier": "internal_details_id",
-          "position": 10
-        },
-        "is_internal": {
-          "accentColor": "{{((sourceData, formData, fieldState) => ((appsmith.theme.colors.primaryColor)))(update_form.sourceData, update_form.formData, update_form.fieldState)}}",
-          "accessor": "is_internal",
+          "accessor": "customField2",
           "alignWidget": "LEFT",
           "boxShadow": "none",
           "children": {},
           "dataType": "boolean",
-          "defaultValue": "{{((sourceData, formData, fieldState) => (sourceData.is_internal))(update_form.sourceData, update_form.formData, update_form.fieldState)}}",
+          "defaultValue": true,
           "fieldType": "Switch",
-          "identifier": "is_internal",
-          "isCustomField": false,
-          "isDisabled": false,
-          "isRequired": false,
-          "isVisible": false,
-          "label": "Is Internal",
-          "labelTextSize": "0.875rem",
-          "originalIdentifier": "is_internal",
-          "position": 2,
-          "sourceData": true
-        },
-        "is_legacy": {
-          "accentColor": "{{((sourceData, formData, fieldState) => ((appsmith.theme.colors.primaryColor)))(update_form.sourceData, update_form.formData, update_form.fieldState)}}",
-          "accessor": "is_legacy",
-          "alignWidget": "LEFT",
-          "borderRadius": "{{((sourceData, formData, fieldState) => ((appsmith.theme.borderRadius.appBorderRadius)))(update_form.sourceData, update_form.formData, update_form.fieldState)}}",
-          "children": {},
-          "dataType": "boolean",
-          "defaultValue": "{{((sourceData, formData, fieldState) => (sourceData.is_legacy))(update_form.sourceData, update_form.formData, update_form.fieldState)}}",
-          "fieldType": "Checkbox",
-          "identifier": "is_legacy",
-          "isCustomField": false,
-          "isDisabled": true,
+          "identifier": "customField2",
+          "isCustomField": true,
+          "isDisabled": "{{((sourceData, formData, fieldState) => (!!formData.explain_cost_differs_funding))(update_form.sourceData, update_form.formData, update_form.fieldState)}}",
           "isRequired": false,
           "isVisible": true,
-          "label": "Legacy",
+          "label": "Costs Differ from Funding",
           "labelTextSize": "0.875rem",
-          "originalIdentifier": "is_legacy",
-          "position": 1,
+          "originalIdentifier": "customField2",
+          "position": 17,
           "sourceData": true,
-          "tooltip": "{{((sourceData, formData, fieldState) => (descriptions.projects_view.is_legacy))(update_form.sourceData, update_form.formData, update_form.fieldState)}}"
+          "tooltip": "{{((sourceData, formData, fieldState) => (descriptions.cfi.cost_differs_funding))(update_form.sourceData, update_form.formData, update_form.fieldState)}}"
         },
-        "myproject_link": {
+        "explain_cost_differs_funding": {
           "accentColor": "{{((sourceData, formData, fieldState) => ((appsmith.theme.colors.primaryColor)))(update_form.sourceData, update_form.formData, update_form.fieldState)}}",
-          "accessor": "myproject_link",
+          "accessor": "explain_cost_differs_funding",
+          "borderRadius": "{{((sourceData, formData, fieldState) => ((appsmith.theme.borderRadius.appBorderRadius)))(update_form.sourceData, update_form.formData, update_form.fieldState)}}",
+          "boxShadow": "none",
+          "children": {},
+          "dataType": "null",
+          "defaultValue": "{{((sourceData, formData, fieldState) => (sourceData.explain_cost_differs_funding))(update_form.sourceData, update_form.formData, update_form.fieldState)}}",
+          "fieldType": "Text Input",
+          "iconAlign": "left",
+          "identifier": "explain_cost_differs_funding",
+          "isCustomField": false,
+          "isDisabled": "{{((sourceData, formData, fieldState) => (!formData.customField2))(update_form.sourceData, update_form.formData, update_form.fieldState)}}",
+          "isRequired": false,
+          "isSpellCheck": false,
+          "isVisible": true,
+          "label": "Explain Cost Differs Funding",
+          "labelTextSize": "0.875rem",
+          "originalIdentifier": "explain_cost_differs_funding",
+          "position": 18,
+          "validation": "{{((sourceData, formData, fieldState) => (descriptions.cfi.explain_cost_differs_funding))(update_form.sourceData, update_form.formData, update_form.fieldState)}}"
+        },
+        "key_risks": {
+          "accentColor": "{{((sourceData, formData, fieldState) => ((appsmith.theme.colors.primaryColor)))(update_form.sourceData, update_form.formData, update_form.fieldState)}}",
+          "accessor": "key_risks",
           "borderRadius": "{{((sourceData, formData, fieldState) => ((appsmith.theme.borderRadius.appBorderRadius)))(update_form.sourceData, update_form.formData, update_form.fieldState)}}",
           "boxShadow": "none",
           "children": {},
           "dataType": "string",
-          "defaultValue": "{{((sourceData, formData, fieldState) => (sourceData.myproject_link))(update_form.sourceData, update_form.formData, update_form.fieldState)}}",
+          "defaultValue": "{{((sourceData, formData, fieldState) => (sourceData.key_risks))(update_form.sourceData, update_form.formData, update_form.fieldState)}}",
           "fieldType": "Text Input",
           "iconAlign": "left",
-          "identifier": "myproject_link",
+          "identifier": "key_risks",
           "isCustomField": false,
           "isDisabled": false,
           "isRequired": false,
           "isSpellCheck": false,
-          "isVisible": false,
-          "label": "myProject Link",
+          "isVisible": true,
+          "label": "Key Risks",
           "labelTextSize": "0.875rem",
-          "originalIdentifier": "myproject_link",
-          "position": 8,
-          "sourceData": "https://myproject.ppmanywhere.com/#DASH/projectoverview?PROJECT_ID=971"
+          "originalIdentifier": "key_risks",
+          "position": 12,
+          "sourceData": ""
         },
-        "myproject_project_name": {
+        "priority_name": {
           "accentColor": "{{((sourceData, formData, fieldState) => ((appsmith.theme.colors.primaryColor)))(update_form.sourceData, update_form.formData, update_form.fieldState)}}",
-          "accessor": "myproject_project_name",
+          "accessor": "priority_name",
           "borderRadius": "{{((sourceData, formData, fieldState) => ((appsmith.theme.borderRadius.appBorderRadius)))(update_form.sourceData, update_form.formData, update_form.fieldState)}}",
           "boxShadow": "none",
           "children": {},
-          "dataType": "string",
-          "defaultValue": "{{((sourceData, formData, fieldState) => (sourceData.myproject_project_name))(update_form.sourceData, update_form.formData, update_form.fieldState)}}",
-          "fieldType": "Text Input",
-          "iconAlign": "left",
-          "identifier": "myproject_project_name",
+          "dataType": "null",
+          "defaultValue": "{{((sourceData, formData, fieldState) => (sourceData.priority_name))(update_form.sourceData, update_form.formData, update_form.fieldState)}}",
+          "fieldType": "Select",
+          "identifier": "priority_name",
           "isCustomField": false,
-          "isDisabled": true,
-          "isRequired": false,
-          "isSpellCheck": false,
-          "isVisible": false,
-          "label": "Myproject Project Name",
+          "isDisabled": false,
+          "isFilterable": false,
+          "isRequired": true,
+          "isVisible": true,
+          "label": "Project Priority",
           "labelTextSize": "0.875rem",
-          "originalIdentifier": "myproject_project_name",
-          "position": 7,
-          "sourceData": "Easter Bush Infrastructure Project Extension to HV and DH Phase 1"
+          "options": "{{options.priority}}",
+          "originalIdentifier": "priority_name",
+          "position": 10,
+          "serverSideFiltering": false,
+          "tooltip": "{{((sourceData, formData, fieldState) => (descriptions.cfi.priority_name))(update_form.sourceData, update_form.formData, update_form.fieldState)}}"
         },
         "project_code": {
           "accentColor": "{{((sourceData, formData, fieldState) => ((appsmith.theme.colors.primaryColor)))(update_form.sourceData, update_form.formData, update_form.fieldState)}}",
@@ -666,12 +776,11 @@
           "isDisabled": "{{((sourceData, formData, fieldState) => (update_form.sourceData.project_code !== null))(update_form.sourceData, update_form.formData, update_form.fieldState)}}",
           "isRequired": "{{((sourceData, formData, fieldState) => (formData.is_internal))(update_form.sourceData, update_form.formData, update_form.fieldState)}}",
           "isSpellCheck": false,
-          "isVisible": true,
+          "isVisible": false,
           "label": "Internal Project Code",
           "labelTextSize": "0.875rem",
           "originalIdentifier": "project_code",
           "position": 3,
-          "sourceData": "0700C6",
           "tooltip": "{{((sourceData, formData, fieldState) => (descriptions.projects_view.project_code))(update_form.sourceData, update_form.formData, update_form.fieldState)}}"
         },
         "project_id": {
@@ -693,33 +802,78 @@
           "label": "Project Id",
           "labelTextSize": "0.875rem",
           "originalIdentifier": "project_id",
-          "position": 0,
+          "position": 2,
           "sourceData": 1
         },
-        "work_scheme": {
+        "project_name": {
           "accentColor": "{{((sourceData, formData, fieldState) => ((appsmith.theme.colors.primaryColor)))(update_form.sourceData, update_form.formData, update_form.fieldState)}}",
-          "accessor": "work_scheme",
+          "accessor": "project_name",
           "borderRadius": "{{((sourceData, formData, fieldState) => ((appsmith.theme.borderRadius.appBorderRadius)))(update_form.sourceData, update_form.formData, update_form.fieldState)}}",
           "boxShadow": "none",
           "children": {},
           "dataType": "string",
-          "defaultValue": "{{((sourceData, formData, fieldState) => (sourceData.work_scheme))(update_form.sourceData, update_form.formData, update_form.fieldState)}}",
-          "fieldType": "Select",
-          "identifier": "work_scheme",
+          "defaultValue": "{{((sourceData, formData, fieldState) => (sourceData.project_name))(update_form.sourceData, update_form.formData, update_form.fieldState)}}",
+          "fieldType": "Text Input",
+          "iconAlign": "left",
+          "identifier": "project_name",
           "isCustomField": false,
           "isDisabled": false,
-          "isFilterable": false,
+          "isRequired": false,
+          "isSpellCheck": false,
+          "isVisible": false,
+          "label": "Project Name",
+          "labelTextSize": "0.875rem",
+          "originalIdentifier": "project_name",
+          "position": 19,
+          "sourceData": "March Building lighting upgrades"
+        },
+        "projected_completion_date": {
+          "accentColor": "{{((sourceData, formData, fieldState) => ((appsmith.theme.colors.primaryColor)))(update_form.sourceData, update_form.formData, update_form.fieldState)}}",
+          "accessor": "projected_completion_date",
+          "borderRadius": "{{((sourceData, formData, fieldState) => ((appsmith.theme.borderRadius.appBorderRadius)))(update_form.sourceData, update_form.formData, update_form.fieldState)}}",
+          "boxShadow": "none",
+          "children": {},
+          "closeOnSelection": false,
+          "convertToISO": false,
+          "dataType": "null",
+          "dateFormat": "YYYY-MM-DD",
+          "defaultValue": "{{((sourceData, formData, fieldState) => (sourceData.projected_completion_date))(update_form.sourceData, update_form.formData, update_form.fieldState)}}",
+          "fieldType": "Datepicker",
+          "identifier": "projected_completion_date",
+          "isCustomField": false,
+          "isDisabled": "{{((sourceData, formData, fieldState) => (!sourceData.cfi_editable))(update_form.sourceData, update_form.formData, update_form.fieldState)}}",
           "isRequired": true,
           "isVisible": true,
-          "label": "Work Programme",
+          "label": "Projected Completion Date",
           "labelTextSize": "0.875rem",
-          "options": "{{options.internalWorkScheme}}",
-          "originalIdentifier": "work_scheme",
-          "placeholderText": "",
-          "position": 6,
-          "serverSideFiltering": false,
-          "sourceData": "No Scheme",
-          "tooltip": "{{((sourceData, formData, fieldState) => (descriptions.projects_view.work_scheme))(update_form.sourceData, update_form.formData, update_form.fieldState)}}"
+          "maxDate": "2121-12-31T18:29:00.000Z",
+          "minDate": "2017-01-01T18:30:00.000+00:00",
+          "originalIdentifier": "projected_completion_date",
+          "position": 9,
+          "shortcuts": false,
+          "timePrecision": "None",
+          "tooltip": "{{((sourceData, formData, fieldState) => (descriptions.cfi.projected_completion_date))(update_form.sourceData, update_form.formData, update_form.fieldState)}}"
+        },
+        "risk_status": {
+          "accentColor": "{{((sourceData, formData, fieldState) => ((appsmith.theme.colors.primaryColor)))(update_form.sourceData, update_form.formData, update_form.fieldState)}}",
+          "accessor": "risk_status",
+          "borderRadius": "{{((sourceData, formData, fieldState) => ((appsmith.theme.borderRadius.appBorderRadius)))(update_form.sourceData, update_form.formData, update_form.fieldState)}}",
+          "boxShadow": "none",
+          "children": {},
+          "dataType": "null",
+          "defaultValue": "{{((sourceData, formData, fieldState) => (sourceData.risk_status))(update_form.sourceData, update_form.formData, update_form.fieldState)}}",
+          "fieldType": "Text Input",
+          "iconAlign": "left",
+          "identifier": "risk_status",
+          "isCustomField": false,
+          "isDisabled": false,
+          "isRequired": false,
+          "isSpellCheck": false,
+          "isVisible": true,
+          "label": "Risk Status",
+          "labelTextSize": "0.875rem",
+          "originalIdentifier": "risk_status",
+          "position": 11
         }
       },
       "dataType": "object",
@@ -735,16 +889,21 @@
       "originalIdentifier": "__root_schema__",
       "position": -1,
       "sourceData": {
-        "col1": 5,
-        "col2": "skill B",
-        "col3": 9,
-        "col4": true
+        "Project": "March Building lighting upgrades",
+        "building_name": "MARCH BUILDING",
+        "building_number": 647,
+        "cfi_no": 1,
+        "cfi_status_name": "In Progress",
+        "cfi_version_number": 1,
+        "key_risks": "",
+        "project_id": 1,
+        "project_name": "March Building lighting upgrades"
       }
     }
   },
   "scrollContents": true,
   "showReset": true,
-  "sourceData": "{{_.omit(data_table.selectedRow, \"customColumn1\", \"__originalIndex__\", \"__primaryKey__\")}}",
+  "sourceData": "{{data_table.selectedRow}}",
   "submitButtonLabel": "Update",
   "submitButtonStyles": {
     "borderRadius": "{{appsmith.theme.borderRadius.appBorderRadius}}",

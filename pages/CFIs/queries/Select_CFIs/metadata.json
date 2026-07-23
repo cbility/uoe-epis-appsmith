@@ -5,7 +5,7 @@
   "pluginType": "DB",
   "unpublishedAction": {
     "actionConfiguration": {
-      "body": "SELECT * FROM projects.cfi\nWHERE {{\n  MultiSelectProject.selectedOptionValues.length === 0 ? \"1=1\" : \"project_id IN (\" + MultiSelectProject.selectedOptionValues.join(\",\") + \")\"\n}}\n",
+      "body": "SELECT * FROM projects.cfi_view cfi\nWHERE {{\n  MultiSelectProject.selectedOptionValues.length === 0 ? \"1=1\" : \"project_id IN (\" + MultiSelectProject.selectedOptionValues.join(\",\") + \")\"\n}}",
       "encodeParamsToggle": true,
       "paginationType": "NONE",
       "pluginSpecifiedTemplates": [

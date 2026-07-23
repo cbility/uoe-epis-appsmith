@@ -12,6 +12,6 @@ LEFT JOIN pg_catalog.pg_description pgd
     AND pgd.objsubid = c.ordinal_position
 WHERE
     c.table_schema = 'projects'
-    AND c.table_name = 'project_view'
+    AND c.table_name = 'cfi'
 ORDER BY
     c.ordinal_position;

@@ -1,11 +1,11 @@
 {
   "gitSyncId": "6a60d6b58645f77de1f5ec75_6efd04e6-7e21-4182-ba3a-a90b253e0d09",
-  "id": "CFIs_Descriptions_ProjectsView",
+  "id": "CFIs_Descriptions_CFI",
   "pluginId": "postgres-plugin",
   "pluginType": "DB",
   "unpublishedAction": {
     "actionConfiguration": {
-      "body": "SELECT\n    c.column_name,\n    pgd.description AS comment\nFROM information_schema.columns c\nLEFT JOIN pg_catalog.pg_class cls\n    ON cls.relname = c.table_name\nLEFT JOIN pg_catalog.pg_namespace ns\n    ON ns.oid = cls.relnamespace\n    AND ns.nspname = c.table_schema\nLEFT JOIN pg_catalog.pg_description pgd\n    ON pgd.objoid = cls.oid\n    AND pgd.objsubid = c.ordinal_position\nWHERE\n    c.table_schema = 'projects'\n    AND c.table_name = 'project_view'\nORDER BY\n    c.ordinal_position;\n",
+      "body": "SELECT\n    c.column_name,\n    pgd.description AS comment\nFROM information_schema.columns c\nLEFT JOIN pg_catalog.pg_class cls\n    ON cls.relname = c.table_name\nLEFT JOIN pg_catalog.pg_namespace ns\n    ON ns.oid = cls.relnamespace\n    AND ns.nspname = c.table_schema\nLEFT JOIN pg_catalog.pg_description pgd\n    ON pgd.objoid = cls.oid\n    AND pgd.objsubid = c.ordinal_position\nWHERE\n    c.table_schema = 'projects'\n    AND c.table_name = 'cfi'\nORDER BY\n    c.ordinal_position;\n",
       "encodeParamsToggle": true,
       "paginationType": "NONE",
       "pluginSpecifiedTemplates": [
@@ -23,7 +23,7 @@
       "pluginId": "postgres-plugin"
     },
     "dynamicBindingPathList": [],
-    "name": "Descriptions_ProjectsView",
+    "name": "Descriptions_CFI",
     "pageId": "CFIs",
     "runBehaviour": "AUTOMATIC",
     "userSetOnLoad": true
