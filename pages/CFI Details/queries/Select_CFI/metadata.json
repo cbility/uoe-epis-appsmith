@@ -1,16 +1,16 @@
 {
-  "gitSyncId": "6a60d6b58645f77de1f5ec75_c10773b9-9c3a-4bc8-9bd5-360d59f8da49",
-  "id": "CFI Details_Select_CFIs",
+  "gitSyncId": "6a60d6b58645f77de1f5ec75_e6a66620-dd33-4cc1-95c2-677279a53e0c",
+  "id": "CFI Details_Select_CFI",
   "pluginId": "postgres-plugin",
   "pluginType": "DB",
   "unpublishedAction": {
     "actionConfiguration": {
-      "body": "SELECT * FROM projects.cfi_view cfi\nWHERE {{\n  MultiSelectProject.selectedOptionValues.length === 0 ? \"1=1\" : \"project_id IN (\" + MultiSelectProject.selectedOptionValues.join(\",\") + \")\"\n}}",
+      "body": "SELECT * FROM projects.cfi\nWHERE cfi_no = {{appsmith.store.cfi.cfi_no}}",
       "encodeParamsToggle": true,
       "paginationType": "NONE",
       "pluginSpecifiedTemplates": [
         {
-          "value": false
+          "value": true
         }
       ],
       "timeoutInMillisecond": 10000
@@ -27,9 +27,9 @@
         "key": "body"
       }
     ],
-    "name": "Select_CFIs",
+    "name": "Select_CFI",
     "pageId": "CFI Details",
     "runBehaviour": "AUTOMATIC",
-    "userSetOnLoad": true
+    "userSetOnLoad": false
   }
 }
