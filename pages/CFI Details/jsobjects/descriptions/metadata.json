@@ -1,0 +1,20 @@
+{
+  "gitSyncId": "6a60d6b58645f77de1f5ec75_c2d4ec31-bfe4-4923-a3bd-6c430e7da61f",
+  "id": "CFI Details_descriptions",
+  "unpublishedCollection": {
+    "name": "descriptions",
+    "pageId": "CFI Details",
+    "pluginId": "js-plugin",
+    "pluginType": "JS",
+    "variables": [
+      {
+        "name": "cfi",
+        "value": "_.zipObject(Descriptions_CFI.data?.map(row => row.column_name), Descriptions_CFI.data.map(row => row.comment))"
+      },
+      {
+        "name": "projects",
+        "value": "_.zipObject(Descriptions_ProjectsView.data?.map(row => row.column_name), Descriptions_ProjectsView.data.map(row => row.comment))"
+      }
+    ]
+  }
+}

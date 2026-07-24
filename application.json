@@ -50,7 +50,7 @@
       "isDefault": false
     },
     {
-      "id": "Projects",
+      "id": "Projects (old)",
       "isDefault": false
     },
     {
@@ -79,6 +79,10 @@
     },
     {
       "id": "CFIs",
+      "isDefault": false
+    },
+    {
+      "id": "CFI Details",
       "isDefault": false
     }
   ],

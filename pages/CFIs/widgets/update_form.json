@@ -342,6 +342,24 @@
     },
     {
       "key": "schema.__root_schema__.children.customField2.tooltip"
+    },
+    {
+      "key": "schema.__root_schema__.children.customField3.borderRadius"
+    },
+    {
+      "key": "schema.__root_schema__.children.customField3.accentColor"
+    },
+    {
+      "key": "schema.__root_schema__.children.customField3.defaultValue"
+    },
+    {
+      "key": "schema.__root_schema__.children.customField1.tooltip"
+    },
+    {
+      "key": "schema.__root_schema__.children.customField3.tooltip"
+    },
+    {
+      "key": "schema.__root_schema__.children.risk_status.tooltip"
     }
   ],
   "dynamicHeight": "FIXED",
@@ -390,6 +408,9 @@
     },
     {
       "key": "schema.__root_schema__.children.explain_cost_differs_funding.isDisabled"
+    },
+    {
+      "key": "schema.__root_schema__.children.customField3.defaultValue"
     }
   ],
   "dynamicTriggerPathList": [
@@ -438,7 +459,7 @@
           "boxShadow": "none",
           "children": {},
           "dataType": "string",
-          "defaultValue": "{{((sourceData, formData, fieldState) => (sourceData.Project))(update_form.sourceData, update_form.formData, update_form.fieldState)}}",
+          "defaultValue": "{{((sourceData, formData, fieldState) => (data_table.selectedRow.project_text))(update_form.sourceData, update_form.formData, update_form.fieldState)}}",
           "fieldType": "Multiline Text Input",
           "iconAlign": "left",
           "identifier": "Project",
@@ -450,7 +471,7 @@
           "label": "Project",
           "labelTextSize": "0.875rem",
           "originalIdentifier": "Project",
-          "position": 0,
+          "position": 1,
           "sourceData": "March Building lighting upgrades",
           "validation": "{{((sourceData, formData, fieldState) => (sourceData.cfi_editable))(update_form.sourceData, update_form.formData, update_form.fieldState)}}"
         },
@@ -473,7 +494,7 @@
           "label": "Approver Employee Id",
           "labelTextSize": "0.875rem",
           "originalIdentifier": "approver_employee_id",
-          "position": 16
+          "position": 17
         },
         "building_name": {
           "accentColor": "{{((sourceData, formData, fieldState) => ((appsmith.theme.colors.primaryColor)))(update_form.sourceData, update_form.formData, update_form.fieldState)}}",
@@ -494,7 +515,7 @@
           "label": "Building Name",
           "labelTextSize": "0.875rem",
           "originalIdentifier": "building_name",
-          "position": 5,
+          "position": 6,
           "sourceData": "MARCH BUILDING"
         },
         "building_number": {
@@ -516,7 +537,7 @@
           "label": "Building Number",
           "labelTextSize": "0.875rem",
           "originalIdentifier": "building_number",
-          "position": 6,
+          "position": 7,
           "sourceData": 647
         },
         "cfi_approved_date": {
@@ -538,7 +559,7 @@
           "label": "Approval Date",
           "labelTextSize": "0.875rem",
           "originalIdentifier": "cfi_approved_date",
-          "position": 15,
+          "position": 16,
           "tooltip": "{{((sourceData, formData, fieldState) => (descriptions.cfi.cfi_approved_date))(update_form.sourceData, update_form.formData, update_form.fieldState)}}"
         },
         "cfi_no": {
@@ -560,7 +581,7 @@
           "label": "Cfi No",
           "labelTextSize": "0.875rem",
           "originalIdentifier": "cfi_no",
-          "position": 4,
+          "position": 5,
           "sourceData": 1
         },
         "cfi_status_name": {
@@ -582,7 +603,7 @@
           "label": "CFI Status",
           "labelTextSize": "0.875rem",
           "originalIdentifier": "cfi_status_name",
-          "position": 8,
+          "position": 9,
           "sourceData": "In Progress"
         },
         "cfi_storage_location": {
@@ -604,7 +625,7 @@
           "label": "Storage Location",
           "labelTextSize": "0.875rem",
           "originalIdentifier": "cfi_storage_location",
-          "position": 13
+          "position": 14
         },
         "cfi_submission_date": {
           "accentColor": "{{((sourceData, formData, fieldState) => ((appsmith.theme.colors.primaryColor)))(update_form.sourceData, update_form.formData, update_form.fieldState)}}",
@@ -625,7 +646,7 @@
           "label": "Submission Date",
           "labelTextSize": "0.875rem",
           "originalIdentifier": "cfi_submission_date",
-          "position": 14,
+          "position": 15,
           "tooltip": "{{((sourceData, formData, fieldState) => (descriptions.cfi.cfi_submission_date))(update_form.sourceData, update_form.formData, update_form.fieldState)}}"
         },
         "cfi_version_number": {
@@ -647,7 +668,7 @@
           "label": "CFI Version Number",
           "labelTextSize": "0.875rem",
           "originalIdentifier": "cfi_version_number",
-          "position": 1,
+          "position": 2,
           "sourceData": 1,
           "tooltip": "{{((sourceData, formData, fieldState) => (descriptions.cfi.cfi_version_number))(update_form.sourceData, update_form.formData, update_form.fieldState)}}"
         },
@@ -670,8 +691,9 @@
           "label": "Building",
           "labelTextSize": "0.875rem",
           "originalIdentifier": "customField1",
-          "position": 7,
-          "sourceData": ""
+          "position": 8,
+          "sourceData": "",
+          "tooltip": "{{((sourceData, formData, fieldState) => (descriptions.cfi.building_name))(update_form.sourceData, update_form.formData, update_form.fieldState)}}"
         },
         "customField2": {
           "accentColor": "{{((sourceData, formData, fieldState) => ((appsmith.theme.colors.primaryColor)))(update_form.sourceData, update_form.formData, update_form.fieldState)}}",
@@ -690,9 +712,30 @@
           "label": "Costs Differ from Funding",
           "labelTextSize": "0.875rem",
           "originalIdentifier": "customField2",
-          "position": 17,
+          "position": 18,
           "sourceData": true,
           "tooltip": "{{((sourceData, formData, fieldState) => (descriptions.cfi.cost_differs_funding))(update_form.sourceData, update_form.formData, update_form.fieldState)}}"
+        },
+        "customField3": {
+          "accentColor": "{{((sourceData, formData, fieldState) => ((appsmith.theme.colors.primaryColor)))(update_form.sourceData, update_form.formData, update_form.fieldState)}}",
+          "accessor": "is_legacy",
+          "alignWidget": "LEFT",
+          "borderRadius": "{{((sourceData, formData, fieldState) => ((appsmith.theme.borderRadius.appBorderRadius)))(update_form.sourceData, update_form.formData, update_form.fieldState)}}",
+          "children": {},
+          "dataType": "boolean",
+          "defaultValue": "{{((sourceData, formData, fieldState) => (sourceData.is_legacy))(update_form.sourceData, update_form.formData, update_form.fieldState)}}",
+          "fieldType": "Checkbox",
+          "identifier": "customField3",
+          "isCustomField": true,
+          "isDisabled": true,
+          "isRequired": false,
+          "isVisible": true,
+          "label": "Legacy Project",
+          "labelTextSize": "0.875rem",
+          "originalIdentifier": "customField3",
+          "position": 0,
+          "sourceData": true,
+          "tooltip": "{{((sourceData, formData, fieldState) => (descriptions.projects.is_legacy))(update_form.sourceData, update_form.formData, update_form.fieldState)}}"
         },
         "explain_cost_differs_funding": {
           "accentColor": "{{((sourceData, formData, fieldState) => ((appsmith.theme.colors.primaryColor)))(update_form.sourceData, update_form.formData, update_form.fieldState)}}",
@@ -713,7 +756,7 @@
           "label": "Explain Cost Differs Funding",
           "labelTextSize": "0.875rem",
           "originalIdentifier": "explain_cost_differs_funding",
-          "position": 18,
+          "position": 19,
           "validation": "{{((sourceData, formData, fieldState) => (descriptions.cfi.explain_cost_differs_funding))(update_form.sourceData, update_form.formData, update_form.fieldState)}}"
         },
         "key_risks": {
@@ -735,7 +778,7 @@
           "label": "Key Risks",
           "labelTextSize": "0.875rem",
           "originalIdentifier": "key_risks",
-          "position": 12,
+          "position": 13,
           "sourceData": ""
         },
         "priority_name": {
@@ -757,7 +800,7 @@
           "labelTextSize": "0.875rem",
           "options": "{{options.priority}}",
           "originalIdentifier": "priority_name",
-          "position": 10,
+          "position": 11,
           "serverSideFiltering": false,
           "tooltip": "{{((sourceData, formData, fieldState) => (descriptions.cfi.priority_name))(update_form.sourceData, update_form.formData, update_form.fieldState)}}"
         },
@@ -780,7 +823,7 @@
           "label": "Internal Project Code",
           "labelTextSize": "0.875rem",
           "originalIdentifier": "project_code",
-          "position": 3,
+          "position": 4,
           "tooltip": "{{((sourceData, formData, fieldState) => (descriptions.projects_view.project_code))(update_form.sourceData, update_form.formData, update_form.fieldState)}}"
         },
         "project_id": {
@@ -802,7 +845,7 @@
           "label": "Project Id",
           "labelTextSize": "0.875rem",
           "originalIdentifier": "project_id",
-          "position": 2,
+          "position": 3,
           "sourceData": 1
         },
         "project_name": {
@@ -824,7 +867,7 @@
           "label": "Project Name",
           "labelTextSize": "0.875rem",
           "originalIdentifier": "project_name",
-          "position": 19,
+          "position": 20,
           "sourceData": "March Building lighting upgrades"
         },
         "projected_completion_date": {
@@ -849,7 +892,7 @@
           "maxDate": "2121-12-31T18:29:00.000Z",
           "minDate": "2017-01-01T18:30:00.000+00:00",
           "originalIdentifier": "projected_completion_date",
-          "position": 9,
+          "position": 10,
           "shortcuts": false,
           "timePrecision": "None",
           "tooltip": "{{((sourceData, formData, fieldState) => (descriptions.cfi.projected_completion_date))(update_form.sourceData, update_form.formData, update_form.fieldState)}}"
@@ -867,13 +910,14 @@
           "identifier": "risk_status",
           "isCustomField": false,
           "isDisabled": false,
-          "isRequired": false,
+          "isRequired": true,
           "isSpellCheck": false,
           "isVisible": true,
           "label": "Risk Status",
           "labelTextSize": "0.875rem",
           "originalIdentifier": "risk_status",
-          "position": 11
+          "position": 12,
+          "tooltip": "{{((sourceData, formData, fieldState) => (descriptions.cfi.risk_status))(update_form.sourceData, update_form.formData, update_form.fieldState)}}"
         }
       },
       "dataType": "object",
