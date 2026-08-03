@@ -14,6 +14,10 @@
       {
         "name": "buildings",
         "value": "Options_Buildings.data?.map(row => ({\n  label: row[\"bl.name\"],\n  value: +row[\"bl.bl_id\"]\n}))"
+      },
+      {
+        "name": "risk_status",
+        "value": "Options_RiskStatus.data?.map(row => ({\n  label: row.internal_risk_status_name,\n  value: row.internal_risk_status_name\n}))"
       }
     ]
   }
