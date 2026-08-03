@@ -27,7 +27,7 @@
   "iconAlign": "left",
   "iconName": "tick-circle",
   "isDefaultClickDisabled": true,
-  "isDisabled": "{{!update_form.isValid ||!update_form.formData.readyToSubmit}}",
+  "isDisabled": "{{!update_form.isValid}}",
   "isLoading": false,
   "isVisible": true,
   "key": "z9u10ednte",

@@ -5,7 +5,7 @@
   "borderColor": "#fff",
   "borderRadius": "{{appsmith.theme.borderRadius.appBorderRadius}}",
   "borderWidth": "0",
-  "bottomRow": 58,
+  "bottomRow": 83,
   "bottomRowBeforeCollapse": 90,
   "boxShadow": "{{appsmith.theme.boxShadow.appBoxShadow}}",
   "childStylesheet": {
@@ -85,7 +85,7 @@
       "boxShadow": "none"
     }
   },
-  "disabledWhenInvalid": true,
+  "disabledWhenInvalid": false,
   "displayName": "JSON Form",
   "dynamicBindingPathList": [
     {
@@ -299,28 +299,13 @@
       "key": "schema.__root_schema__.children.key_risks.tooltip"
     },
     {
-      "key": "schema.__root_schema__.children.customField1.accentColor"
-    },
-    {
-      "key": "schema.__root_schema__.children.project_summary.isRequired"
-    },
-    {
-      "key": "schema.__root_schema__.children.projected_completion_date.isRequired"
-    },
-    {
-      "key": "schema.__root_schema__.children.priority_name.isRequired"
-    },
-    {
-      "key": "schema.__root_schema__.children.cfi_storage_location.isRequired"
-    },
-    {
-      "key": "schema.__root_schema__.children.risk_status.isRequired"
-    },
-    {
       "key": "schema.__root_schema__.children.explain_cost_differs_funding.tooltip"
     },
     {
       "key": "schema.__root_schema__.children.explain_cost_differs_funding.isRequired"
+    },
+    {
+      "key": "schema.__root_schema__.children.cost_differs_funding.isDisabled"
     }
   ],
   "dynamicHeight": "FIXED",
@@ -371,9 +356,6 @@
       "key": "schema.__root_schema__.children.cost_differs_funding.defaultValue"
     },
     {
-      "key": "schema.__root_schema__.children.project_summary.isRequired"
-    },
-    {
       "key": "schema.__root_schema__.children.projected_completion_date.isRequired"
     },
     {
@@ -387,6 +369,12 @@
     },
     {
       "key": "schema.__root_schema__.children.explain_cost_differs_funding.isRequired"
+    },
+    {
+      "key": "schema.__root_schema__.children.project_summary.isRequired"
+    },
+    {
+      "key": "schema.__root_schema__.children.cost_differs_funding.isDisabled"
     }
   ],
   "dynamicTriggerPathList": [
@@ -572,7 +560,7 @@
           "identifier": "cfi_storage_location",
           "isCustomField": false,
           "isDisabled": false,
-          "isRequired": "{{((sourceData, formData, fieldState) => (formData.readyToSubmit))(update_form.sourceData, update_form.formData, update_form.fieldState)}}",
+          "isRequired": "true",
           "isSpellCheck": false,
           "isVisible": true,
           "label": "File Storage Location",
@@ -636,7 +624,7 @@
           "fieldType": "Switch",
           "identifier": "cost_differs_funding",
           "isCustomField": false,
-          "isDisabled": false,
+          "isDisabled": "{{((sourceData, formData, fieldState) => (formData.explain_cost_differs_funding))(update_form.sourceData, update_form.formData, update_form.fieldState)}}",
           "isRequired": false,
           "isVisible": true,
           "label": "Cost Differs Funding",
@@ -644,27 +632,6 @@
           "originalIdentifier": "cost_differs_funding",
           "position": 15,
           "sourceData": false
-        },
-        "customField1": {
-          "accentColor": "{{((sourceData, formData, fieldState) => ((appsmith.theme.colors.primaryColor)))(update_form.sourceData, update_form.formData, update_form.fieldState)}}",
-          "accessor": "readyToSubmit",
-          "alignWidget": "LEFT",
-          "boxShadow": "none",
-          "children": {},
-          "dataType": "boolean",
-          "defaultValue": false,
-          "fieldType": "Switch",
-          "identifier": "customField1",
-          "isCustomField": true,
-          "isDisabled": false,
-          "isRequired": false,
-          "isVisible": true,
-          "label": "Ready to Submit",
-          "labelTextSize": "0.875rem",
-          "originalIdentifier": "customField1",
-          "position": 17,
-          "sourceData": true,
-          "tooltip": "Check this field to allow submitting the CFI."
         },
         "explain_cost_differs_funding": {
           "accentColor": "{{((sourceData, formData, fieldState) => ((appsmith.theme.colors.primaryColor)))(update_form.sourceData, update_form.formData, update_form.fieldState)}}",
@@ -679,7 +646,7 @@
           "identifier": "explain_cost_differs_funding",
           "isCustomField": false,
           "isDisabled": "{{((sourceData, formData, fieldState) => (!formData.cost_differs_funding))(update_form.sourceData, update_form.formData, update_form.fieldState)}}",
-          "isRequired": "{{((sourceData, formData, fieldState) => (formData.cost_differs_funding ? formData.readyToSubmit : false))(update_form.sourceData, update_form.formData, update_form.fieldState)}}",
+          "isRequired": "{{((sourceData, formData, fieldState) => (formData.cost_differs_funding))(update_form.sourceData, update_form.formData, update_form.fieldState)}}",
           "isSpellCheck": false,
           "isVisible": true,
           "label": "Explain Cost Differs Funding",
@@ -725,7 +692,7 @@
           "isCustomField": false,
           "isDisabled": false,
           "isFilterable": false,
-          "isRequired": "{{((sourceData, formData, fieldState) => (formData.readyToSubmit))(update_form.sourceData, update_form.formData, update_form.fieldState)}}",
+          "isRequired": "true",
           "isVisible": true,
           "label": "Project Priority",
           "labelTextSize": "0.875rem",
@@ -770,7 +737,7 @@
           "identifier": "project_summary",
           "isCustomField": false,
           "isDisabled": false,
-          "isRequired": "{{((sourceData, formData, fieldState) => (formData.readyToSubmit))(update_form.sourceData, update_form.formData, update_form.fieldState)}}",
+          "isRequired": "true",
           "isSpellCheck": false,
           "isVisible": true,
           "label": "Project Summary",
@@ -794,7 +761,7 @@
           "identifier": "projected_completion_date",
           "isCustomField": false,
           "isDisabled": "{{((sourceData, formData, fieldState) => (!sourceData.cfi_editable))(update_form.sourceData, update_form.formData, update_form.fieldState)}}",
-          "isRequired": "{{((sourceData, formData, fieldState) => (formData.readyToSubmit))(update_form.sourceData, update_form.formData, update_form.fieldState)}}",
+          "isRequired": "true",
           "isVisible": true,
           "label": "Projected Completion Date",
           "labelTextSize": "0.875rem",
@@ -819,7 +786,7 @@
           "isCustomField": false,
           "isDisabled": false,
           "isFilterable": false,
-          "isRequired": "{{((sourceData, formData, fieldState) => (formData.readyToSubmit))(update_form.sourceData, update_form.formData, update_form.fieldState)}}",
+          "isRequired": "true",
           "isVisible": true,
           "label": "Risk Status",
           "labelTextSize": "0.875rem",
