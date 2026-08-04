@@ -1,4 +1,17 @@
 export default {
+	checkFormNotUpdated () {
+		const formData = update_form.formData;
+		const sourceData = update_form.sourceData;
+		for (const key of Object.keys(formData)) {
+			if (sourceData[key] === formData[key]) {
+				continue;
+			} else {
+				const err = `CFI form has been updated - ${key} no longer matches. Please either save or reset the form.`;
+				showAlert(err, "error");
+				throw new Error(err);
+			}
+		}
+	},
 	async updateProject () {
 		// begin transaction
 		await BEGIN.run();

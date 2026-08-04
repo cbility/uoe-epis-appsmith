@@ -306,6 +306,18 @@
     },
     {
       "key": "schema.__root_schema__.children.cost_differs_funding.isDisabled"
+    },
+    {
+      "key": "schema.__root_schema__.children.cfi_storage_location.tooltip"
+    },
+    {
+      "key": "schema.__root_schema__.children.cost_differs_funding.tooltip"
+    },
+    {
+      "key": "schema.__root_schema__.children.customField1.accentColor"
+    },
+    {
+      "key": "schema.__root_schema__.children.customField1.defaultValue"
     }
   ],
   "dynamicHeight": "FIXED",
@@ -356,13 +368,7 @@
       "key": "schema.__root_schema__.children.cost_differs_funding.defaultValue"
     },
     {
-      "key": "schema.__root_schema__.children.projected_completion_date.isRequired"
-    },
-    {
       "key": "schema.__root_schema__.children.priority_name.isRequired"
-    },
-    {
-      "key": "schema.__root_schema__.children.cfi_storage_location.isRequired"
     },
     {
       "key": "schema.__root_schema__.children.risk_status.isRequired"
@@ -375,6 +381,9 @@
     },
     {
       "key": "schema.__root_schema__.children.cost_differs_funding.isDisabled"
+    },
+    {
+      "key": "schema.__root_schema__.children.customField1.defaultValue"
     }
   ],
   "dynamicTriggerPathList": [
@@ -560,13 +569,14 @@
           "identifier": "cfi_storage_location",
           "isCustomField": false,
           "isDisabled": false,
-          "isRequired": "true",
+          "isRequired": true,
           "isSpellCheck": false,
           "isVisible": true,
           "label": "File Storage Location",
           "labelTextSize": "0.875rem",
           "originalIdentifier": "cfi_storage_location",
-          "position": 11
+          "position": 11,
+          "tooltip": "{{((sourceData, formData, fieldState) => (descriptions.cfi.cfi_storage_location))(update_form.sourceData, update_form.formData, update_form.fieldState)}}"
         },
         "cfi_submission_date": {
           "accentColor": "{{((sourceData, formData, fieldState) => ((appsmith.theme.colors.primaryColor)))(update_form.sourceData, update_form.formData, update_form.fieldState)}}",
@@ -631,7 +641,28 @@
           "labelTextSize": "0.875rem",
           "originalIdentifier": "cost_differs_funding",
           "position": 15,
-          "sourceData": false
+          "sourceData": false,
+          "tooltip": "{{((sourceData, formData, fieldState) => (descriptions.cfi.cost_differs_funding))(update_form.sourceData, update_form.formData, update_form.fieldState)}}"
+        },
+        "customField1": {
+          "accentColor": "{{((sourceData, formData, fieldState) => ((appsmith.theme.colors.primaryColor)))(update_form.sourceData, update_form.formData, update_form.fieldState)}}",
+          "accessor": "form_updated",
+          "alignWidget": "LEFT",
+          "boxShadow": "none",
+          "children": {},
+          "dataType": "boolean",
+          "defaultValue": "{{((sourceData, formData, fieldState) => (Object.keys(formData).every(key => formData[key] === sourceData[key])))(update_form.sourceData, update_form.formData, update_form.fieldState)}}",
+          "fieldType": "Switch",
+          "identifier": "customField1",
+          "isCustomField": true,
+          "isDisabled": true,
+          "isRequired": false,
+          "isVisible": true,
+          "label": "form_updated",
+          "labelTextSize": "0.875rem",
+          "originalIdentifier": "customField1",
+          "position": 17,
+          "sourceData": true
         },
         "explain_cost_differs_funding": {
           "accentColor": "{{((sourceData, formData, fieldState) => ((appsmith.theme.colors.primaryColor)))(update_form.sourceData, update_form.formData, update_form.fieldState)}}",
@@ -756,12 +787,12 @@
           "convertToISO": false,
           "dataType": "null",
           "dateFormat": "YYYY-MM-DD",
-          "defaultValue": "{{((sourceData, formData, fieldState) => (sourceData.projected_completion_date))(update_form.sourceData, update_form.formData, update_form.fieldState)}}",
+          "defaultValue": "{{((sourceData, formData, fieldState) => (update_form.sourceData.projected_completion_date ?? \"2026-01-01\"))(update_form.sourceData, update_form.formData, update_form.fieldState)}}",
           "fieldType": "Datepicker",
           "identifier": "projected_completion_date",
           "isCustomField": false,
           "isDisabled": "{{((sourceData, formData, fieldState) => (!sourceData.cfi_editable))(update_form.sourceData, update_form.formData, update_form.fieldState)}}",
-          "isRequired": "true",
+          "isRequired": true,
           "isVisible": true,
           "label": "Projected Completion Date",
           "labelTextSize": "0.875rem",
