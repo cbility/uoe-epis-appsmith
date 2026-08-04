@@ -1,12 +1,8 @@
 SELECT * FROM projects.project_view
 WHERE {{
-  MultiSelectProject.selectedOptionValues.length === 0 ? 
-		(
-			appsmith.URL.queryParams.projectIds === null ?
-			"1=1" : 
-			"project_id IN (" + JSON.parse(appsmith.URL.queryParams.projectIds).join(",") + ")"
-		) :
-	"project_id IN (" + MultiSelectProject.selectedOptionValues.join(",") + ")"
+  MultiSelectProject.selectedOptionValues.length !== 0 ? 
+	"project_id IN (" + MultiSelectProject.selectedOptionValues.join(",") + ")" 
+	: "1=1"
 }}
 ORDER BY project_id DESC;
 

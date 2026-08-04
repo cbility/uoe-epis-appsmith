@@ -1,0 +1,3 @@
+SELECT * FROM projects.project_assessment a join projects.project_work w using (project_work_id)
+WHERE w.cfi_no = {{appsmith.store.cfi.cfi_no}}
+order by w.project_work_id, emission_source_id;

@@ -1,5 +1,7 @@
 export default {
 	priority: Options_Priority.data?.map(row => ({label: row.priority_name , value: row.priority_name})),
+	network_area: Options_NetworkArea.data?.map(row => ({label: row.network_area_name , value: row.network_area_id})),
+	work_type: Options_WorkType.data?.map(row => ({label: row.work_type_name , value: row.work_type_id})),
 	buildings: Options_Buildings.data?.map(row => ({label: row["bl.name"] , value: +row["bl.bl_id"]})),
 	risk_status: Options_RiskStatus.data?.map(row => ({label: row.internal_risk_status_name , value: row.internal_risk_status_name}))
 	};

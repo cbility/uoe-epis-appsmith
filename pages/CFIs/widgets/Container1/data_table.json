@@ -789,7 +789,7 @@
       "labelColor": "#FFFFFF",
       "menuColor": "{{data_table.processedTableData.map((currentRow, currentIndex) => ( (appsmith.theme.colors.primaryColor)))}}",
       "notation": "standard",
-      "onClick": "{{storeValue('cfi', currentRow).then(() => {\n  navigateTo('Edit CFI', {}, 'SAME_WINDOW');\n});}}",
+      "onClick": "{{storeValue('cfi', currentRow).then(() => {\n  navigateTo('CFI Details', {}, 'SAME_WINDOW');\n});}}",
       "originalId": "customColumn3",
       "sticky": "right",
       "textSize": "0.875rem",

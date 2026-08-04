@@ -2,11 +2,16 @@ export default {
 	checkFormNotUpdated () {
 		const formData = update_form.formData;
 		const sourceData = update_form.sourceData;
+		console.log(formData);
 		for (const key of Object.keys(formData)) {
-			if (sourceData[key] === formData[key]) {
+			if (key === "projected_completion_date" && ((sourceData[key] ?? "") === formData[key])) {
+				// for some reason appsmith coalesces null timestamps to empty strings in date fields
+				continue;
+			}
+			if (sourceData[key] === formData[key] || formData[key] === undefined) {
 				continue;
 			} else {
-				const err = `CFI form has been updated - ${key} no longer matches. Please either save or reset the form.`;
+				const err = `CFI form has been updated - ${key} is different to the saved version. Please either save or reset the form.`;
 				showAlert(err, "error");
 				throw new Error(err);
 			}

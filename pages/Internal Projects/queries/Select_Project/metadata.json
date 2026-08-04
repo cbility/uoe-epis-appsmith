@@ -5,7 +5,7 @@
   "pluginType": "DB",
   "unpublishedAction": {
     "actionConfiguration": {
-      "body": "SELECT * FROM projects.project_view\nWHERE {{\n  MultiSelectProject.selectedOptionValues.length === 0 ? \n\t\t(\n\t\t\tappsmith.URL.queryParams.projectIds === null ?\n\t\t\t\"1=1\" : \n\t\t\t\"project_id IN (\" + JSON.parse(appsmith.URL.queryParams.projectIds).join(\",\") + \")\"\n\t\t) :\n\t\"project_id IN (\" + MultiSelectProject.selectedOptionValues.join(\",\") + \")\"\n}}\nORDER BY project_id DESC;\n\n",
+      "body": "SELECT * FROM projects.project_view\nWHERE {{\n  MultiSelectProject.selectedOptionValues.length !== 0 ? \n\t\"project_id IN (\" + MultiSelectProject.selectedOptionValues.join(\",\") + \")\" \n\t: \"1=1\"\n}}\nORDER BY project_id DESC;\n\n",
       "encodeParamsToggle": true,
       "paginationType": "NONE",
       "pluginSpecifiedTemplates": [

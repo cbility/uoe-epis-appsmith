@@ -1,0 +1,753 @@
+{
+  "animateLoading": true,
+  "autoGenerateForm": true,
+  "backgroundColor": "#fff",
+  "borderColor": "#E0DEDE",
+  "borderRadius": "{{appsmith.theme.borderRadius.appBorderRadius}}",
+  "borderWidth": "1",
+  "bottomRow": 335,
+  "boxShadow": "{{appsmith.theme.boxShadow.appBoxShadow}}",
+  "childStylesheet": {
+    "ARRAY": {
+      "accentColor": "{{appsmith.theme.colors.primaryColor}}",
+      "borderRadius": "{{appsmith.theme.borderRadius.appBorderRadius}}",
+      "boxShadow": "none",
+      "cellBorderRadius": "{{appsmith.theme.borderRadius.appBorderRadius}}",
+      "cellBoxShadow": "none"
+    },
+    "CHECKBOX": {
+      "accentColor": "{{appsmith.theme.colors.primaryColor}}",
+      "borderRadius": "{{appsmith.theme.borderRadius.appBorderRadius}}"
+    },
+    "CURRENCY_INPUT": {
+      "accentColor": "{{appsmith.theme.colors.primaryColor}}",
+      "borderRadius": "{{appsmith.theme.borderRadius.appBorderRadius}}",
+      "boxShadow": "none"
+    },
+    "DATEPICKER": {
+      "accentColor": "{{appsmith.theme.colors.primaryColor}}",
+      "borderRadius": "{{appsmith.theme.borderRadius.appBorderRadius}}",
+      "boxShadow": "none"
+    },
+    "EMAIL_INPUT": {
+      "accentColor": "{{appsmith.theme.colors.primaryColor}}",
+      "borderRadius": "{{appsmith.theme.borderRadius.appBorderRadius}}",
+      "boxShadow": "none"
+    },
+    "MULTILINE_TEXT_INPUT": {
+      "accentColor": "{{appsmith.theme.colors.primaryColor}}",
+      "borderRadius": "{{appsmith.theme.borderRadius.appBorderRadius}}",
+      "boxShadow": "none"
+    },
+    "MULTISELECT": {
+      "accentColor": "{{appsmith.theme.colors.primaryColor}}",
+      "borderRadius": "{{appsmith.theme.borderRadius.appBorderRadius}}",
+      "boxShadow": "none"
+    },
+    "NUMBER_INPUT": {
+      "accentColor": "{{appsmith.theme.colors.primaryColor}}",
+      "borderRadius": "{{appsmith.theme.borderRadius.appBorderRadius}}",
+      "boxShadow": "none"
+    },
+    "OBJECT": {
+      "borderRadius": "{{appsmith.theme.borderRadius.appBorderRadius}}",
+      "boxShadow": "none",
+      "cellBorderRadius": "{{appsmith.theme.borderRadius.appBorderRadius}}",
+      "cellBoxShadow": "none"
+    },
+    "PASSWORD_INPUT": {
+      "accentColor": "{{appsmith.theme.colors.primaryColor}}",
+      "borderRadius": "{{appsmith.theme.borderRadius.appBorderRadius}}",
+      "boxShadow": "none"
+    },
+    "PHONE_NUMBER_INPUT": {
+      "accentColor": "{{appsmith.theme.colors.primaryColor}}",
+      "borderRadius": "{{appsmith.theme.borderRadius.appBorderRadius}}",
+      "boxShadow": "none"
+    },
+    "RADIO_GROUP": {
+      "accentColor": "{{appsmith.theme.colors.primaryColor}}",
+      "boxShadow": "none"
+    },
+    "SELECT": {
+      "accentColor": "{{appsmith.theme.colors.primaryColor}}",
+      "borderRadius": "{{appsmith.theme.borderRadius.appBorderRadius}}",
+      "boxShadow": "none"
+    },
+    "SWITCH": {
+      "accentColor": "{{appsmith.theme.colors.primaryColor}}",
+      "boxShadow": "none"
+    },
+    "TEXT_INPUT": {
+      "accentColor": "{{appsmith.theme.colors.primaryColor}}",
+      "borderRadius": "{{appsmith.theme.borderRadius.appBorderRadius}}",
+      "boxShadow": "none"
+    }
+  },
+  "disabledWhenInvalid": true,
+  "dynamicBindingPathList": [
+    {
+      "key": "borderRadius"
+    },
+    {
+      "key": "boxShadow"
+    },
+    {
+      "key": "submitButtonStyles.buttonColor"
+    },
+    {
+      "key": "submitButtonStyles.borderRadius"
+    },
+    {
+      "key": "resetButtonStyles.buttonColor"
+    },
+    {
+      "key": "resetButtonStyles.borderRadius"
+    },
+    {
+      "key": "sourceData"
+    },
+    {
+      "key": "schema.__root_schema__.children.cfi_no.defaultValue"
+    },
+    {
+      "key": "schema.__root_schema__.children.cfi_no.accentColor"
+    },
+    {
+      "key": "schema.__root_schema__.children.cfi_no.borderRadius"
+    },
+    {
+      "key": "schema.__root_schema__.children.cfi_submission_date.defaultValue"
+    },
+    {
+      "key": "schema.__root_schema__.children.cfi_submission_date.accentColor"
+    },
+    {
+      "key": "schema.__root_schema__.children.cfi_submission_date.borderRadius"
+    },
+    {
+      "key": "schema.__root_schema__.children.projected_completion_date.defaultValue"
+    },
+    {
+      "key": "schema.__root_schema__.children.projected_completion_date.accentColor"
+    },
+    {
+      "key": "schema.__root_schema__.children.projected_completion_date.borderRadius"
+    },
+    {
+      "key": "schema.__root_schema__.children.project_id.defaultValue"
+    },
+    {
+      "key": "schema.__root_schema__.children.project_id.accentColor"
+    },
+    {
+      "key": "schema.__root_schema__.children.project_id.borderRadius"
+    },
+    {
+      "key": "schema.__root_schema__.children.building_name.defaultValue"
+    },
+    {
+      "key": "schema.__root_schema__.children.building_name.accentColor"
+    },
+    {
+      "key": "schema.__root_schema__.children.building_name.borderRadius"
+    },
+    {
+      "key": "schema.__root_schema__.children.building_number.defaultValue"
+    },
+    {
+      "key": "schema.__root_schema__.children.building_number.accentColor"
+    },
+    {
+      "key": "schema.__root_schema__.children.building_number.borderRadius"
+    },
+    {
+      "key": "schema.__root_schema__.children.cfi_status_name.defaultValue"
+    },
+    {
+      "key": "schema.__root_schema__.children.cfi_status_name.accentColor"
+    },
+    {
+      "key": "schema.__root_schema__.children.cfi_status_name.borderRadius"
+    },
+    {
+      "key": "schema.__root_schema__.children.priority_name.defaultValue"
+    },
+    {
+      "key": "schema.__root_schema__.children.priority_name.accentColor"
+    },
+    {
+      "key": "schema.__root_schema__.children.priority_name.borderRadius"
+    },
+    {
+      "key": "schema.__root_schema__.children.cfi_approved_date.defaultValue"
+    },
+    {
+      "key": "schema.__root_schema__.children.cfi_approved_date.accentColor"
+    },
+    {
+      "key": "schema.__root_schema__.children.cfi_approved_date.borderRadius"
+    },
+    {
+      "key": "schema.__root_schema__.children.cfi_version_number.defaultValue"
+    },
+    {
+      "key": "schema.__root_schema__.children.cfi_version_number.accentColor"
+    },
+    {
+      "key": "schema.__root_schema__.children.cfi_version_number.borderRadius"
+    },
+    {
+      "key": "schema.__root_schema__.children.approver_employee_id.defaultValue"
+    },
+    {
+      "key": "schema.__root_schema__.children.approver_employee_id.accentColor"
+    },
+    {
+      "key": "schema.__root_schema__.children.approver_employee_id.borderRadius"
+    },
+    {
+      "key": "schema.__root_schema__.children.cfi_storage_location.defaultValue"
+    },
+    {
+      "key": "schema.__root_schema__.children.cfi_storage_location.accentColor"
+    },
+    {
+      "key": "schema.__root_schema__.children.cfi_storage_location.borderRadius"
+    },
+    {
+      "key": "schema.__root_schema__.children.key_risks.defaultValue"
+    },
+    {
+      "key": "schema.__root_schema__.children.key_risks.accentColor"
+    },
+    {
+      "key": "schema.__root_schema__.children.key_risks.borderRadius"
+    },
+    {
+      "key": "schema.__root_schema__.children.risk_status.defaultValue"
+    },
+    {
+      "key": "schema.__root_schema__.children.risk_status.accentColor"
+    },
+    {
+      "key": "schema.__root_schema__.children.risk_status.borderRadius"
+    },
+    {
+      "key": "schema.__root_schema__.children.explain_cost_differs_funding.defaultValue"
+    },
+    {
+      "key": "schema.__root_schema__.children.explain_cost_differs_funding.accentColor"
+    },
+    {
+      "key": "schema.__root_schema__.children.explain_cost_differs_funding.borderRadius"
+    },
+    {
+      "key": "schema.__root_schema__.children.cost_differs_funding.defaultValue"
+    },
+    {
+      "key": "schema.__root_schema__.children.cost_differs_funding.accentColor"
+    },
+    {
+      "key": "schema.__root_schema__.children.project_summary.defaultValue"
+    },
+    {
+      "key": "schema.__root_schema__.children.project_summary.accentColor"
+    },
+    {
+      "key": "schema.__root_schema__.children.project_summary.borderRadius"
+    },
+    {
+      "key": "schema.__root_schema__.defaultValue"
+    },
+    {
+      "key": "schema.__root_schema__.borderRadius"
+    },
+    {
+      "key": "schema.__root_schema__.cellBorderRadius"
+    },
+    {
+      "key": "schema.__root_schema__.children.notes.defaultValue"
+    },
+    {
+      "key": "schema.__root_schema__.children.notes.accentColor"
+    },
+    {
+      "key": "schema.__root_schema__.children.notes.borderRadius"
+    }
+  ],
+  "dynamicHeight": "AUTO_HEIGHT",
+  "dynamicPropertyPathList": [
+    {
+      "key": "sourceData"
+    },
+    {
+      "key": "schema.__root_schema__.children.cost_differs_funding.defaultValue"
+    }
+  ],
+  "dynamicTriggerPathList": [],
+  "fieldLimitExceeded": false,
+  "fixedFooter": true,
+  "flexVerticalAlignment": "start",
+  "isLoading": false,
+  "isVisible": true,
+  "key": "hj9318cu3z",
+  "leftColumn": 0,
+  "maxDynamicHeight": 9000,
+  "minDynamicHeight": 4,
+  "minWidth": 450,
+  "mobileBottomRow": 218,
+  "mobileLeftColumn": 0,
+  "mobileRightColumn": 8,
+  "mobileTopRow": 177,
+  "needsErrorInfo": false,
+  "originalBottomRow": 335,
+  "originalTopRow": 177,
+  "parentColumnSpace": 24.5625,
+  "parentId": "0",
+  "parentRowSpace": 10,
+  "renderMode": "CANVAS",
+  "resetButtonLabel": "Reset",
+  "resetButtonStyles": {
+    "borderRadius": "{{appsmith.theme.borderRadius.appBorderRadius}}",
+    "boxShadow": "none",
+    "buttonColor": "{{appsmith.theme.colors.primaryColor}}",
+    "buttonVariant": "SECONDARY"
+  },
+  "responsiveBehavior": "fill",
+  "rightColumn": 8,
+  "schema": {
+    "__root_schema__": {
+      "accessor": "__root_schema__",
+      "borderRadius": "{{((sourceData, formData, fieldState) => ((appsmith.theme.borderRadius.appBorderRadius)))(JSONForm2.sourceData, JSONForm2.formData, JSONForm2.fieldState)}}",
+      "boxShadow": "none",
+      "cellBorderRadius": "{{((sourceData, formData, fieldState) => ((appsmith.theme.borderRadius.appBorderRadius)))(JSONForm2.sourceData, JSONForm2.formData, JSONForm2.fieldState)}}",
+      "cellBoxShadow": "none",
+      "children": {
+        "approver_employee_id": {
+          "accentColor": "{{((sourceData, formData, fieldState) => ((appsmith.theme.colors.primaryColor)))(JSONForm2.sourceData, JSONForm2.formData, JSONForm2.fieldState)}}",
+          "accessor": "approver_employee_id",
+          "borderRadius": "{{((sourceData, formData, fieldState) => ((appsmith.theme.borderRadius.appBorderRadius)))(JSONForm2.sourceData, JSONForm2.formData, JSONForm2.fieldState)}}",
+          "boxShadow": "none",
+          "children": {},
+          "dataType": "null",
+          "defaultValue": "{{((sourceData, formData, fieldState) => (sourceData.approver_employee_id))(JSONForm2.sourceData, JSONForm2.formData, JSONForm2.fieldState)}}",
+          "fieldType": "Text Input",
+          "iconAlign": "left",
+          "identifier": "approver_employee_id",
+          "isCustomField": false,
+          "isDisabled": false,
+          "isRequired": false,
+          "isSpellCheck": false,
+          "isVisible": true,
+          "label": "Approver Employee Id",
+          "labelTextSize": "0.875rem",
+          "originalIdentifier": "approver_employee_id",
+          "position": 10
+        },
+        "building_name": {
+          "accentColor": "{{((sourceData, formData, fieldState) => ((appsmith.theme.colors.primaryColor)))(JSONForm2.sourceData, JSONForm2.formData, JSONForm2.fieldState)}}",
+          "accessor": "building_name",
+          "borderRadius": "{{((sourceData, formData, fieldState) => ((appsmith.theme.borderRadius.appBorderRadius)))(JSONForm2.sourceData, JSONForm2.formData, JSONForm2.fieldState)}}",
+          "boxShadow": "none",
+          "children": {},
+          "dataType": "string",
+          "defaultValue": "{{((sourceData, formData, fieldState) => (sourceData.building_name))(JSONForm2.sourceData, JSONForm2.formData, JSONForm2.fieldState)}}",
+          "fieldType": "Text Input",
+          "iconAlign": "left",
+          "identifier": "building_name",
+          "isCustomField": false,
+          "isDisabled": false,
+          "isRequired": false,
+          "isSpellCheck": false,
+          "isVisible": true,
+          "label": "Building Name",
+          "labelTextSize": "0.875rem",
+          "originalIdentifier": "building_name",
+          "position": 4,
+          "sourceData": "MARCH BUILDING"
+        },
+        "building_number": {
+          "accentColor": "{{((sourceData, formData, fieldState) => ((appsmith.theme.colors.primaryColor)))(JSONForm2.sourceData, JSONForm2.formData, JSONForm2.fieldState)}}",
+          "accessor": "building_number",
+          "borderRadius": "{{((sourceData, formData, fieldState) => ((appsmith.theme.borderRadius.appBorderRadius)))(JSONForm2.sourceData, JSONForm2.formData, JSONForm2.fieldState)}}",
+          "boxShadow": "none",
+          "children": {},
+          "dataType": "number",
+          "defaultValue": "{{((sourceData, formData, fieldState) => (sourceData.building_number))(JSONForm2.sourceData, JSONForm2.formData, JSONForm2.fieldState)}}",
+          "fieldType": "Number Input",
+          "iconAlign": "left",
+          "identifier": "building_number",
+          "isCustomField": false,
+          "isDisabled": false,
+          "isRequired": false,
+          "isSpellCheck": false,
+          "isVisible": true,
+          "label": "Building Number",
+          "labelTextSize": "0.875rem",
+          "originalIdentifier": "building_number",
+          "position": 5,
+          "sourceData": 647
+        },
+        "cfi_approved_date": {
+          "accentColor": "{{((sourceData, formData, fieldState) => ((appsmith.theme.colors.primaryColor)))(JSONForm2.sourceData, JSONForm2.formData, JSONForm2.fieldState)}}",
+          "accessor": "cfi_approved_date",
+          "borderRadius": "{{((sourceData, formData, fieldState) => ((appsmith.theme.borderRadius.appBorderRadius)))(JSONForm2.sourceData, JSONForm2.formData, JSONForm2.fieldState)}}",
+          "boxShadow": "none",
+          "children": {},
+          "dataType": "null",
+          "defaultValue": "{{((sourceData, formData, fieldState) => (sourceData.cfi_approved_date))(JSONForm2.sourceData, JSONForm2.formData, JSONForm2.fieldState)}}",
+          "fieldType": "Text Input",
+          "iconAlign": "left",
+          "identifier": "cfi_approved_date",
+          "isCustomField": false,
+          "isDisabled": false,
+          "isRequired": false,
+          "isSpellCheck": false,
+          "isVisible": true,
+          "label": "Cfi Approved Date",
+          "labelTextSize": "0.875rem",
+          "originalIdentifier": "cfi_approved_date",
+          "position": 8
+        },
+        "cfi_no": {
+          "accentColor": "{{((sourceData, formData, fieldState) => ((appsmith.theme.colors.primaryColor)))(JSONForm2.sourceData, JSONForm2.formData, JSONForm2.fieldState)}}",
+          "accessor": "cfi_no",
+          "borderRadius": "{{((sourceData, formData, fieldState) => ((appsmith.theme.borderRadius.appBorderRadius)))(JSONForm2.sourceData, JSONForm2.formData, JSONForm2.fieldState)}}",
+          "boxShadow": "none",
+          "children": {},
+          "dataType": "number",
+          "defaultValue": "{{((sourceData, formData, fieldState) => (sourceData.cfi_no))(JSONForm2.sourceData, JSONForm2.formData, JSONForm2.fieldState)}}",
+          "fieldType": "Number Input",
+          "iconAlign": "left",
+          "identifier": "cfi_no",
+          "isCustomField": false,
+          "isDisabled": false,
+          "isRequired": false,
+          "isSpellCheck": false,
+          "isVisible": true,
+          "label": "Cfi No",
+          "labelTextSize": "0.875rem",
+          "originalIdentifier": "cfi_no",
+          "position": 0,
+          "sourceData": 1
+        },
+        "cfi_status_name": {
+          "accentColor": "{{((sourceData, formData, fieldState) => ((appsmith.theme.colors.primaryColor)))(JSONForm2.sourceData, JSONForm2.formData, JSONForm2.fieldState)}}",
+          "accessor": "cfi_status_name",
+          "borderRadius": "{{((sourceData, formData, fieldState) => ((appsmith.theme.borderRadius.appBorderRadius)))(JSONForm2.sourceData, JSONForm2.formData, JSONForm2.fieldState)}}",
+          "boxShadow": "none",
+          "children": {},
+          "dataType": "string",
+          "defaultValue": "{{((sourceData, formData, fieldState) => (sourceData.cfi_status_name))(JSONForm2.sourceData, JSONForm2.formData, JSONForm2.fieldState)}}",
+          "fieldType": "Text Input",
+          "iconAlign": "left",
+          "identifier": "cfi_status_name",
+          "isCustomField": false,
+          "isDisabled": false,
+          "isRequired": false,
+          "isSpellCheck": false,
+          "isVisible": true,
+          "label": "Cfi Status Name",
+          "labelTextSize": "0.875rem",
+          "originalIdentifier": "cfi_status_name",
+          "position": 6,
+          "sourceData": "Draft"
+        },
+        "cfi_storage_location": {
+          "accentColor": "{{((sourceData, formData, fieldState) => ((appsmith.theme.colors.primaryColor)))(JSONForm2.sourceData, JSONForm2.formData, JSONForm2.fieldState)}}",
+          "accessor": "cfi_storage_location",
+          "borderRadius": "{{((sourceData, formData, fieldState) => ((appsmith.theme.borderRadius.appBorderRadius)))(JSONForm2.sourceData, JSONForm2.formData, JSONForm2.fieldState)}}",
+          "boxShadow": "none",
+          "children": {},
+          "dataType": "null",
+          "defaultValue": "{{((sourceData, formData, fieldState) => (sourceData.cfi_storage_location))(JSONForm2.sourceData, JSONForm2.formData, JSONForm2.fieldState)}}",
+          "fieldType": "Text Input",
+          "iconAlign": "left",
+          "identifier": "cfi_storage_location",
+          "isCustomField": false,
+          "isDisabled": false,
+          "isRequired": false,
+          "isSpellCheck": false,
+          "isVisible": true,
+          "label": "Cfi Storage Location",
+          "labelTextSize": "0.875rem",
+          "originalIdentifier": "cfi_storage_location",
+          "position": 11
+        },
+        "cfi_submission_date": {
+          "accentColor": "{{((sourceData, formData, fieldState) => ((appsmith.theme.colors.primaryColor)))(JSONForm2.sourceData, JSONForm2.formData, JSONForm2.fieldState)}}",
+          "accessor": "cfi_submission_date",
+          "borderRadius": "{{((sourceData, formData, fieldState) => ((appsmith.theme.borderRadius.appBorderRadius)))(JSONForm2.sourceData, JSONForm2.formData, JSONForm2.fieldState)}}",
+          "boxShadow": "none",
+          "children": {},
+          "dataType": "null",
+          "defaultValue": "{{((sourceData, formData, fieldState) => (sourceData.cfi_submission_date))(JSONForm2.sourceData, JSONForm2.formData, JSONForm2.fieldState)}}",
+          "fieldType": "Text Input",
+          "iconAlign": "left",
+          "identifier": "cfi_submission_date",
+          "isCustomField": false,
+          "isDisabled": false,
+          "isRequired": false,
+          "isSpellCheck": false,
+          "isVisible": true,
+          "label": "Cfi Submission Date",
+          "labelTextSize": "0.875rem",
+          "originalIdentifier": "cfi_submission_date",
+          "position": 1
+        },
+        "cfi_version_number": {
+          "accentColor": "{{((sourceData, formData, fieldState) => ((appsmith.theme.colors.primaryColor)))(JSONForm2.sourceData, JSONForm2.formData, JSONForm2.fieldState)}}",
+          "accessor": "cfi_version_number",
+          "borderRadius": "{{((sourceData, formData, fieldState) => ((appsmith.theme.borderRadius.appBorderRadius)))(JSONForm2.sourceData, JSONForm2.formData, JSONForm2.fieldState)}}",
+          "boxShadow": "none",
+          "children": {},
+          "dataType": "number",
+          "defaultValue": "{{((sourceData, formData, fieldState) => (sourceData.cfi_version_number))(JSONForm2.sourceData, JSONForm2.formData, JSONForm2.fieldState)}}",
+          "fieldType": "Number Input",
+          "iconAlign": "left",
+          "identifier": "cfi_version_number",
+          "isCustomField": false,
+          "isDisabled": false,
+          "isRequired": false,
+          "isSpellCheck": false,
+          "isVisible": true,
+          "label": "Cfi Version Number",
+          "labelTextSize": "0.875rem",
+          "originalIdentifier": "cfi_version_number",
+          "position": 9,
+          "sourceData": 1
+        },
+        "cost_differs_funding": {
+          "accentColor": "{{((sourceData, formData, fieldState) => ((appsmith.theme.colors.primaryColor)))(JSONForm2.sourceData, JSONForm2.formData, JSONForm2.fieldState)}}",
+          "accessor": "cost_differs_funding",
+          "alignWidget": "LEFT",
+          "boxShadow": "none",
+          "children": {},
+          "dataType": "boolean",
+          "defaultValue": "{{((sourceData, formData, fieldState) => (sourceData.cost_differs_funding))(JSONForm2.sourceData, JSONForm2.formData, JSONForm2.fieldState)}}",
+          "fieldType": "Switch",
+          "identifier": "cost_differs_funding",
+          "isCustomField": false,
+          "isDisabled": false,
+          "isRequired": false,
+          "isVisible": true,
+          "label": "Cost Differs Funding",
+          "labelTextSize": "0.875rem",
+          "originalIdentifier": "cost_differs_funding",
+          "position": 15,
+          "sourceData": false
+        },
+        "explain_cost_differs_funding": {
+          "accentColor": "{{((sourceData, formData, fieldState) => ((appsmith.theme.colors.primaryColor)))(JSONForm2.sourceData, JSONForm2.formData, JSONForm2.fieldState)}}",
+          "accessor": "explain_cost_differs_funding",
+          "borderRadius": "{{((sourceData, formData, fieldState) => ((appsmith.theme.borderRadius.appBorderRadius)))(JSONForm2.sourceData, JSONForm2.formData, JSONForm2.fieldState)}}",
+          "boxShadow": "none",
+          "children": {},
+          "dataType": "null",
+          "defaultValue": "{{((sourceData, formData, fieldState) => (sourceData.explain_cost_differs_funding))(JSONForm2.sourceData, JSONForm2.formData, JSONForm2.fieldState)}}",
+          "fieldType": "Text Input",
+          "iconAlign": "left",
+          "identifier": "explain_cost_differs_funding",
+          "isCustomField": false,
+          "isDisabled": false,
+          "isRequired": false,
+          "isSpellCheck": false,
+          "isVisible": true,
+          "label": "Explain Cost Differs Funding",
+          "labelTextSize": "0.875rem",
+          "originalIdentifier": "explain_cost_differs_funding",
+          "position": 14
+        },
+        "key_risks": {
+          "accentColor": "{{((sourceData, formData, fieldState) => ((appsmith.theme.colors.primaryColor)))(JSONForm2.sourceData, JSONForm2.formData, JSONForm2.fieldState)}}",
+          "accessor": "key_risks",
+          "borderRadius": "{{((sourceData, formData, fieldState) => ((appsmith.theme.borderRadius.appBorderRadius)))(JSONForm2.sourceData, JSONForm2.formData, JSONForm2.fieldState)}}",
+          "boxShadow": "none",
+          "children": {},
+          "dataType": "string",
+          "defaultValue": "{{((sourceData, formData, fieldState) => (sourceData.key_risks))(JSONForm2.sourceData, JSONForm2.formData, JSONForm2.fieldState)}}",
+          "fieldType": "Text Input",
+          "iconAlign": "left",
+          "identifier": "key_risks",
+          "isCustomField": false,
+          "isDisabled": false,
+          "isRequired": false,
+          "isSpellCheck": false,
+          "isVisible": true,
+          "label": "Key Risks",
+          "labelTextSize": "0.875rem",
+          "originalIdentifier": "key_risks",
+          "position": 12,
+          "sourceData": ""
+        },
+        "notes": {
+          "accentColor": "{{((sourceData, formData, fieldState) => ((appsmith.theme.colors.primaryColor)))(JSONForm2.sourceData, JSONForm2.formData, JSONForm2.fieldState)}}",
+          "accessor": "notes",
+          "borderRadius": "{{((sourceData, formData, fieldState) => ((appsmith.theme.borderRadius.appBorderRadius)))(JSONForm2.sourceData, JSONForm2.formData, JSONForm2.fieldState)}}",
+          "boxShadow": "none",
+          "children": {},
+          "dataType": "null",
+          "defaultValue": "{{((sourceData, formData, fieldState) => (sourceData.notes))(JSONForm2.sourceData, JSONForm2.formData, JSONForm2.fieldState)}}",
+          "fieldType": "Text Input",
+          "iconAlign": "left",
+          "identifier": "notes",
+          "isCustomField": false,
+          "isDisabled": false,
+          "isRequired": false,
+          "isSpellCheck": false,
+          "isVisible": true,
+          "label": "Notes",
+          "labelTextSize": "0.875rem",
+          "originalIdentifier": "notes",
+          "position": 17
+        },
+        "priority_name": {
+          "accentColor": "{{((sourceData, formData, fieldState) => ((appsmith.theme.colors.primaryColor)))(JSONForm2.sourceData, JSONForm2.formData, JSONForm2.fieldState)}}",
+          "accessor": "priority_name",
+          "borderRadius": "{{((sourceData, formData, fieldState) => ((appsmith.theme.borderRadius.appBorderRadius)))(JSONForm2.sourceData, JSONForm2.formData, JSONForm2.fieldState)}}",
+          "boxShadow": "none",
+          "children": {},
+          "dataType": "null",
+          "defaultValue": "{{((sourceData, formData, fieldState) => (sourceData.priority_name))(JSONForm2.sourceData, JSONForm2.formData, JSONForm2.fieldState)}}",
+          "fieldType": "Text Input",
+          "iconAlign": "left",
+          "identifier": "priority_name",
+          "isCustomField": false,
+          "isDisabled": false,
+          "isRequired": false,
+          "isSpellCheck": false,
+          "isVisible": true,
+          "label": "Priority Name",
+          "labelTextSize": "0.875rem",
+          "originalIdentifier": "priority_name",
+          "position": 7
+        },
+        "project_id": {
+          "accentColor": "{{((sourceData, formData, fieldState) => ((appsmith.theme.colors.primaryColor)))(JSONForm2.sourceData, JSONForm2.formData, JSONForm2.fieldState)}}",
+          "accessor": "project_id",
+          "borderRadius": "{{((sourceData, formData, fieldState) => ((appsmith.theme.borderRadius.appBorderRadius)))(JSONForm2.sourceData, JSONForm2.formData, JSONForm2.fieldState)}}",
+          "boxShadow": "none",
+          "children": {},
+          "dataType": "number",
+          "defaultValue": "{{((sourceData, formData, fieldState) => (sourceData.project_id))(JSONForm2.sourceData, JSONForm2.formData, JSONForm2.fieldState)}}",
+          "fieldType": "Number Input",
+          "iconAlign": "left",
+          "identifier": "project_id",
+          "isCustomField": false,
+          "isDisabled": false,
+          "isRequired": false,
+          "isSpellCheck": false,
+          "isVisible": true,
+          "label": "Project Id",
+          "labelTextSize": "0.875rem",
+          "originalIdentifier": "project_id",
+          "position": 3,
+          "sourceData": 1
+        },
+        "project_summary": {
+          "accentColor": "{{((sourceData, formData, fieldState) => ((appsmith.theme.colors.primaryColor)))(JSONForm2.sourceData, JSONForm2.formData, JSONForm2.fieldState)}}",
+          "accessor": "project_summary",
+          "borderRadius": "{{((sourceData, formData, fieldState) => ((appsmith.theme.borderRadius.appBorderRadius)))(JSONForm2.sourceData, JSONForm2.formData, JSONForm2.fieldState)}}",
+          "boxShadow": "none",
+          "children": {},
+          "dataType": "null",
+          "defaultValue": "{{((sourceData, formData, fieldState) => (sourceData.project_summary))(JSONForm2.sourceData, JSONForm2.formData, JSONForm2.fieldState)}}",
+          "fieldType": "Text Input",
+          "iconAlign": "left",
+          "identifier": "project_summary",
+          "isCustomField": false,
+          "isDisabled": false,
+          "isRequired": false,
+          "isSpellCheck": false,
+          "isVisible": true,
+          "label": "Project Summary",
+          "labelTextSize": "0.875rem",
+          "originalIdentifier": "project_summary",
+          "position": 16
+        },
+        "projected_completion_date": {
+          "accentColor": "{{((sourceData, formData, fieldState) => ((appsmith.theme.colors.primaryColor)))(JSONForm2.sourceData, JSONForm2.formData, JSONForm2.fieldState)}}",
+          "accessor": "projected_completion_date",
+          "borderRadius": "{{((sourceData, formData, fieldState) => ((appsmith.theme.borderRadius.appBorderRadius)))(JSONForm2.sourceData, JSONForm2.formData, JSONForm2.fieldState)}}",
+          "boxShadow": "none",
+          "children": {},
+          "dataType": "null",
+          "defaultValue": "{{((sourceData, formData, fieldState) => (sourceData.projected_completion_date))(JSONForm2.sourceData, JSONForm2.formData, JSONForm2.fieldState)}}",
+          "fieldType": "Text Input",
+          "iconAlign": "left",
+          "identifier": "projected_completion_date",
+          "isCustomField": false,
+          "isDisabled": false,
+          "isRequired": false,
+          "isSpellCheck": false,
+          "isVisible": true,
+          "label": "Projected Completion Date",
+          "labelTextSize": "0.875rem",
+          "originalIdentifier": "projected_completion_date",
+          "position": 2
+        },
+        "risk_status": {
+          "accentColor": "{{((sourceData, formData, fieldState) => ((appsmith.theme.colors.primaryColor)))(JSONForm2.sourceData, JSONForm2.formData, JSONForm2.fieldState)}}",
+          "accessor": "risk_status",
+          "borderRadius": "{{((sourceData, formData, fieldState) => ((appsmith.theme.borderRadius.appBorderRadius)))(JSONForm2.sourceData, JSONForm2.formData, JSONForm2.fieldState)}}",
+          "boxShadow": "none",
+          "children": {},
+          "dataType": "null",
+          "defaultValue": "{{((sourceData, formData, fieldState) => (sourceData.risk_status))(JSONForm2.sourceData, JSONForm2.formData, JSONForm2.fieldState)}}",
+          "fieldType": "Text Input",
+          "iconAlign": "left",
+          "identifier": "risk_status",
+          "isCustomField": false,
+          "isDisabled": false,
+          "isRequired": false,
+          "isSpellCheck": false,
+          "isVisible": true,
+          "label": "Risk Status",
+          "labelTextSize": "0.875rem",
+          "originalIdentifier": "risk_status",
+          "position": 13
+        }
+      },
+      "dataType": "object",
+      "defaultValue": "{{((sourceData, formData, fieldState) => (sourceData))(JSONForm2.sourceData, JSONForm2.formData, JSONForm2.fieldState)}}",
+      "fieldType": "Object",
+      "identifier": "__root_schema__",
+      "isCustomField": false,
+      "isDisabled": false,
+      "isRequired": false,
+      "isVisible": true,
+      "label": "",
+      "labelTextSize": "0.875rem",
+      "originalIdentifier": "__root_schema__",
+      "position": -1,
+      "sourceData": {
+        "building_name": "MARCH BUILDING",
+        "building_number": 647,
+        "cfi_no": 1,
+        "cfi_status_name": "Draft",
+        "cfi_version_number": 1,
+        "cost_differs_funding": false,
+        "key_risks": "",
+        "project_id": 1
+      }
+    }
+  },
+  "scrollContents": true,
+  "showReset": true,
+  "sourceData": "{{Select_CFI.data[0]}}",
+  "submitButtonLabel": "Submit",
+  "submitButtonStyles": {
+    "borderRadius": "{{appsmith.theme.borderRadius.appBorderRadius}}",
+    "boxShadow": "none",
+    "buttonColor": "{{appsmith.theme.colors.primaryColor}}",
+    "buttonVariant": "PRIMARY"
+  },
+  "title": "Form",
+  "topRow": 177,
+  "type": "JSON_FORM_WIDGET",
+  "useSourceData": false,
+  "version": 1,
+  "widgetId": "8c3cb4lrri",
+  "widgetName": "JSONForm2"
+}
