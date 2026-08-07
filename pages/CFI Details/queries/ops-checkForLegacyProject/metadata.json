@@ -1,6 +1,6 @@
 {
-  "gitSyncId": "6a60d6b58645f77de1f5ec75_7a4385ed-fd8c-4250-b155-5bb5f3a6b3a0",
-  "id": "CFI Details_ops.insertInternalProject",
+  "gitSyncId": "6a60d6b58645f77de1f5ec75_49cb5eba-2363-4c47-a769-a383a4f26e36",
+  "id": "CFI Details_ops.checkForLegacyProject",
   "pluginId": "js-plugin",
   "pluginType": "JS",
   "unpublishedAction": {
@@ -22,10 +22,10 @@
         "key": "body"
       }
     ],
-    "fullyQualifiedName": "ops.insertInternalProject",
-    "name": "insertInternalProject",
+    "fullyQualifiedName": "ops.checkForLegacyProject",
+    "name": "checkForLegacyProject",
     "pageId": "CFI Details",
-    "runBehaviour": "MANUAL",
-    "userSetOnLoad": false
+    "runBehaviour": "ON_PAGE_LOAD",
+    "userSetOnLoad": true
   }
 }

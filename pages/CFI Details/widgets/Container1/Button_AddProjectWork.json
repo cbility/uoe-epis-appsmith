@@ -8,15 +8,23 @@
   "dynamicBindingPathList": [
     {
       "key": "borderRadius"
+    },
+    {
+      "key": "isDisabled"
+    }
+  ],
+  "dynamicPropertyPathList": [
+    {
+      "key": "isDisabled"
     }
   ],
   "dynamicTriggerPathList": [],
   "iconName": "plus",
-  "isDisabled": false,
+  "isDisabled": "{{!appsmith.store.cfi.cfi_editable}}",
   "isLoading": false,
   "isVisible": true,
   "key": "7vmp8i20s3",
-  "leftColumn": 59,
+  "leftColumn": 62,
   "minWidth": 50,
   "mobileBottomRow": 4,
   "mobileLeftColumn": 58,
@@ -28,7 +36,7 @@
   "parentRowSpace": 10,
   "renderMode": "CANVAS",
   "responsiveBehavior": "hug",
-  "rightColumn": 62,
+  "rightColumn": 64,
   "tooltip": "Add project work",
   "topRow": 0,
   "type": "ICON_BUTTON_WIDGET",

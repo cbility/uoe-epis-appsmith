@@ -1,0 +1,5 @@
+SELECT * FROM projects.project_cost_type
+left join projects.project_cost using (cost_type)
+where project_work_id = {{Table_ProjectWork.selectedRow.project_work_id}} or project_work_id is null
+order by cost_type_order asc
+;

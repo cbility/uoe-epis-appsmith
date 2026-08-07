@@ -17,39 +17,38 @@ export default {
 			}
 		}
 	},
-	async updateProject () {
+	calculatePaybackPeriod(total_cost, total_annual_cost_savings) {
+		const payback_period = total_cost / total_annual_cost_savings;
+		const too_high_limit = 10;
+		const good_limit = 7;
+		let emoji;
+		switch (true) {
+			case (payback_period >= too_high_limit):
+				emoji = "❌";
+				break;
+			case (payback_period < good_limit):
+				emoji = "✅";
+				break;
+			default:
+				emoji = "⚠";
+		}
+		return `${emoji} ${payback_period.toLocaleString("en-GB", {maximumFractionDigits: 1})} years`;
+	},
+	async updateCFI() {
+		if (!appsmith.store.cfi.cfi_editable) {
+			const err = "CFI has been submitted and so cannot be edited. Please create a new draft CFI instead.";
+			showAlert(err, "error");
+			throw new Error(err);
+		}
 		// begin transaction
 		await BEGIN.run();
 		try {
 			// update internal details
-			await Update_InternalDetails.run(); // gets data directly from form
+			await Update_CFI.run(); // gets data directly from form
 			// update project details
-			await Update_Project.run(); // gets data directly from form
-			// commit
 			await COMMIT.run();
 			// display success message
-			showAlert("Updated project " + data_table.selectedRow.project_code, "success")
-		} catch (err) {
-			// display error message
-			showAlert(err.message + ' Rolling back changes...', "error");
-			await ROLLBACK.run();
-		}
-	},
-	
-	async insertInternalProject () {
-		// begin transaction
-		await BEGIN.run();
-		try {
-			// create project
-			const response = await Insert_Internal_Project.run(); // gets data directly from form
-			console.log(response);
-			const projectId = response[0].project_id;
-			// insert internal details
-			await Insert_InternalDetails.run({projectId}); // gets data directly from form
-			// commit
-			await COMMIT.run();
-			// display success message
-			showAlert("Inserted project " + Insert_Form.formData.project_code, "success")
+			showAlert("Updated CFI ", "success")
 		} catch (err) {
 			// display error message
 			showAlert(err.message + ' Rolling back changes...', "error");
@@ -57,24 +56,10 @@ export default {
 			throw err; //rethrow so promise rejects
 		}
 	},
-	
-		async deleteProject () {
-		// begin transaction
-		await BEGIN.run();
-		try {
-			// delete internal details
-			await Delete_InternalDetails.run(); // gets id directly from table
-			// delete project
-			await Delete_Project.run(); // gets id directly from table
-			// commit
-			await COMMIT.run();
-			// display success message
-			showAlert("Deleted project " + data_table.selectedRow.project_code, "success")
-		} catch (err) {
-			// display error message
-			showAlert(err.message + ' Rolling back changes...', "error");
-			await ROLLBACK.run();
-			throw err; //rethrow so promise rejects
+	checkForLegacyProject() {
+		// runs on page load
+		if (appsmith.store.cfi.is_legacy) {
+			showModal(Modal_LegacyProject.name);
 		}
 	}
 }

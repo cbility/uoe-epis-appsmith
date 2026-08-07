@@ -1,0 +1,4 @@
+SELECT * FROM projects.delivery_risk_questions q
+left join projects.delivery_risk_question_answers a using (risk_question_id)
+WHERE cfi_no = {{appsmith.store.cfi.cfi_no}} or (cfi_no is null and q.question_active)
+ORDER BY risk_question_id;

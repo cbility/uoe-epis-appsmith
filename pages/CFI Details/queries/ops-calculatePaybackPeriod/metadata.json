@@ -1,16 +1,22 @@
 {
-  "gitSyncId": "6a60d6b58645f77de1f5ec75_baefd60a-c13a-4187-98e0-a75deea6769d",
-  "id": "CFI Details_ops.updateProject",
+  "gitSyncId": "6a60d6b58645f77de1f5ec75_bff5836f-25ce-46a1-8d9b-dddf820b4a11",
+  "id": "CFI Details_ops.calculatePaybackPeriod",
   "pluginId": "js-plugin",
   "pluginType": "JS",
   "unpublishedAction": {
     "actionConfiguration": {
       "encodeParamsToggle": true,
-      "jsArguments": [],
+      "jsArguments": [
+        {
+          "name": "total_cost"
+        },
+        {
+          "name": "total_annual_cost_savings"
+        }
+      ],
       "paginationType": "NONE",
       "timeoutInMillisecond": 10000
     },
-    "clientSideExecution": true,
     "collectionId": "CFI Details_ops",
     "confirmBeforeExecute": false,
     "datasource": {
@@ -23,8 +29,8 @@
         "key": "body"
       }
     ],
-    "fullyQualifiedName": "ops.updateProject",
-    "name": "updateProject",
+    "fullyQualifiedName": "ops.calculatePaybackPeriod",
+    "name": "calculatePaybackPeriod",
     "pageId": "CFI Details",
     "runBehaviour": "MANUAL",
     "userSetOnLoad": false

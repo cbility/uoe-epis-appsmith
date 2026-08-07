@@ -1,6 +1,6 @@
 {
-  "gitSyncId": "6a60d6b58645f77de1f5ec75_4616b2a5-09fd-4c13-887b-0de1f1c5cbd6",
-  "id": "CFI Details_ops.deleteProject",
+  "gitSyncId": "6a60d6b58645f77de1f5ec75_e3857d13-3403-40e9-8f0c-d9fcadcf3eb2",
+  "id": "CFI Details_ops.checkFormNotUpdated",
   "pluginId": "js-plugin",
   "pluginType": "JS",
   "unpublishedAction": {
@@ -22,8 +22,8 @@
         "key": "body"
       }
     ],
-    "fullyQualifiedName": "ops.deleteProject",
-    "name": "deleteProject",
+    "fullyQualifiedName": "ops.checkFormNotUpdated",
+    "name": "checkFormNotUpdated",
     "pageId": "CFI Details",
     "runBehaviour": "MANUAL",
     "userSetOnLoad": false

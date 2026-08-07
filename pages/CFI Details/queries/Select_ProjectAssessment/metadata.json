@@ -5,12 +5,12 @@
   "pluginType": "DB",
   "unpublishedAction": {
     "actionConfiguration": {
-      "body": "SELECT * FROM projects.project_assessment a join projects.project_work w using (project_work_id)\nWHERE w.cfi_no = {{appsmith.store.cfi.cfi_no}}\norder by w.project_work_id, emission_source_id;",
+      "body": "select\n\tproject_assessment_id,\n\tproject_work_id,\n\tdescription_of_work,\n\tnetwork_area_name, \n\temission_source_id,\n\tcost_category_id,\n\tnetwork_area_id,\n\tutility,\n\tutility_category,\n\tbaseline_demand_per_annum,\n\tbaseline_measurement_type,\n\tstated_baseline_lt_cost,\n\tstated_post_project_lt_cost,\n\tcalculation_date,\n\tpost_project_demand_per_annum,\n\tpost_project_measurement_type,\n\tstated_baseline_lt_ghg_emissions,\n\tstated_post_project_lt_ghg_emissions,\n\temission_factor_data_source_id,\n\tstated_ghg_emission_data_source,\n\tstated_ghg_emission_data_source_url,\n\temission_factor_group_id,\n\tstated_ghg_emission_factor_group,\n\tcost_calculated_by_employee_id,\n\tcosts_calculated_by,\n\temissions_calculated_by_employee_id,\n\temissions_calculated_by,\n\texpected_annual_demand_savings,\n\texpected_annual_cost_savings,\n\texpected_annual_ghg_savings,\n\test_savings_start,\n\test_savings_end,\n\tmeasured_annual_demand_savings\nfrom\n\tprojects.project_assessment_view\nwhere\n\tcfi_no = {{appsmith.store.cfi.cfi_no}}\n{{Table_ProjectWork.selectedRowIndex != -1 ? `AND project_work_id = ${+Table_ProjectWork.selectedRow.project_work_id}` : \"\"}}\norder by\n\tproject_work_id,\n\temission_source_id;",
       "encodeParamsToggle": true,
       "paginationType": "NONE",
       "pluginSpecifiedTemplates": [
         {
-          "value": true
+          "value": false
         }
       ],
       "timeoutInMillisecond": 10000
@@ -29,7 +29,7 @@
     ],
     "name": "Select_ProjectAssessment",
     "pageId": "CFI Details",
-    "runBehaviour": "AUTOMATIC",
+    "runBehaviour": "MANUAL",
     "userSetOnLoad": false
   }
 }

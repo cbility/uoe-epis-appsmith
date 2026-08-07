@@ -20,6 +20,14 @@
         "value": "Options_WorkType.data?.map(row => ({\n  label: row.work_type_name,\n  value: row.work_type_id\n}))"
       },
       {
+        "name": "project_type",
+        "value": "Options_WorkType.data?.map(row => ({\n  label: row.project_type_name,\n  value: row.work_type_id\n}))"
+      },
+      {
+        "name": "persistence_factor",
+        "value": "Options_WorkType.data?.map(row => ({\n  label: row.persistence_factor + \" years\",\n  value: row.work_type_id\n}))"
+      },
+      {
         "name": "buildings",
         "value": "Options_Buildings.data?.map(row => ({\n  label: row[\"bl.name\"],\n  value: +row[\"bl.bl_id\"]\n}))"
       },

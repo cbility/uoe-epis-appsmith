@@ -30,6 +30,8 @@
   "mobileRightColumn": 8,
   "mobileTopRow": 2,
   "needsErrorInfo": false,
+  "originalBottomRow": 4,
+  "originalTopRow": 0,
   "overflow": "NONE",
   "parentColumnSpace": 21.947265625,
   "parentId": "hu5em1qnm7",
