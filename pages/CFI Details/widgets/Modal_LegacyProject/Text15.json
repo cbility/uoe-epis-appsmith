@@ -1,7 +1,7 @@
 {
   "animateLoading": true,
   "borderRadius": "{{appsmith.theme.borderRadius.appBorderRadius}}",
-  "bottomRow": 20,
+  "bottomRow": 24,
   "dynamicBindingPathList": [
     {
       "key": "truncateButtonColor"
@@ -30,7 +30,7 @@
   "mobileRightColumn": 41,
   "mobileTopRow": 9,
   "needsErrorInfo": false,
-  "originalBottomRow": 20,
+  "originalBottomRow": 24,
   "originalTopRow": 7,
   "overflow": "NONE",
   "parentColumnSpace": 6.9375,
@@ -40,7 +40,7 @@
   "responsiveBehavior": "fill",
   "rightColumn": 63,
   "shouldTruncate": false,
-  "text": "Please note that this project was imported from the legacy spreadsheet. \nThis means that the CFI record may be incomplete, or may not completely match the existing CFI document. \nPlease refer to the CFI document in the project folder if there is any confusion.",
+  "text": "Please note that this project was imported from the legacy spreadsheet.\n\nThis means that the CFI record may be incomplete, or may not completely match the existing CFI document. \n\nPlease refer to the CFI document in the project folder if there is any confusion.",
   "textAlign": "LEFT",
   "textColor": "#231F20",
   "topRow": 7,

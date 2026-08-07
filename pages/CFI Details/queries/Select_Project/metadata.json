@@ -29,7 +29,7 @@
     ],
     "name": "Select_Project",
     "pageId": "CFI Details",
-    "runBehaviour": "ON_PAGE_LOAD",
+    "runBehaviour": "AUTOMATIC",
     "userSetOnLoad": true
   }
 }
