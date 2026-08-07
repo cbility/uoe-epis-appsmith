@@ -34,6 +34,18 @@
       {
         "name": "risk_status",
         "value": "Options_RiskStatus.data?.map(row => ({\n  label: row.internal_risk_status_name,\n  value: row.internal_risk_status_name\n}))"
+      },
+      {
+        "name": "employee",
+        "value": "Options_Employee.data?.map(row => ({\n  label: row.full_name,\n  value: row.employee_id\n}))"
+      },
+      {
+        "name": "employee_department",
+        "value": "Options_Employee.data?.map(row => ({\n  label: row.department,\n  value: row.employee_id\n}))"
+      },
+      {
+        "name": "employee_section",
+        "value": "Options_Employee.data?.map(row => ({\n  label: row.section,\n  value: row.employee_id\n}))"
       }
     ]
   }

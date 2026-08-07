@@ -5,5 +5,8 @@ export default {
 	project_type: Options_WorkType.data?.map(row => ({label: row.project_type_name, value: row.work_type_id})),
 	persistence_factor: Options_WorkType.data?.map(row => ({label: row.persistence_factor + " years", value: row.work_type_id})),
 	buildings: Options_Buildings.data?.map(row => ({label: row["bl.name"] , value: +row["bl.bl_id"]})),
-	risk_status: Options_RiskStatus.data?.map(row => ({label: row.internal_risk_status_name , value: row.internal_risk_status_name}))
+	risk_status: Options_RiskStatus.data?.map(row => ({label: row.internal_risk_status_name , value: row.internal_risk_status_name})),
+	employee: Options_Employee.data?.map(row => ({label: row.full_name , value: row.employee_id})),
+	employee_department: Options_Employee.data?.map(row => ({label: row.department , value: row.employee_id})),
+	employee_section: Options_Employee.data?.map(row => ({label: row.section , value: row.employee_id}))
 	};

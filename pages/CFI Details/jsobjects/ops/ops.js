@@ -18,6 +18,7 @@ export default {
 		}
 	},
 	calculatePaybackPeriod(total_cost, total_annual_cost_savings) {
+		if (!total_annual_cost_savings) return null;
 		const payback_period = total_cost / total_annual_cost_savings;
 		const too_high_limit = 10;
 		const good_limit = 7;
