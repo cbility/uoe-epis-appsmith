@@ -25,7 +25,7 @@
   "isVisible": "true",
   "labelTextSize": "0.875rem",
   "leftColumn": 46,
-  "onClick": "{{ops.deleteProject().then(() => Options_Projects.run().then(() => \t\t\t\t\t\t\t\t\tcloseModal(Delete_Modal.name)), () => Options_Projects.run())}}",
+  "onClick": "{{Delete_CFI.run().then(() => showAlert(\"CFI successfully deleted\", \"success\")).catch(err => showAlert(err.message, \"error\"))}}",
   "parentId": "zi8fjakv8o",
   "recaptchaType": "V3",
   "rightColumn": 64,

@@ -1,0 +1,1 @@
+delete from projects.cfi where cfi_no = {{data_table.triggeredRow.cfi_no}} cascade;
