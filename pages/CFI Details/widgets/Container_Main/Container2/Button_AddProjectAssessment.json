@@ -16,9 +16,16 @@
   "dynamicPropertyPathList": [
     {
       "key": "isDisabled"
+    },
+    {
+      "key": "onClick"
     }
   ],
-  "dynamicTriggerPathList": [],
+  "dynamicTriggerPathList": [
+    {
+      "key": "onClick"
+    }
+  ],
   "iconName": "plus",
   "isDisabled": "{{!appsmith.store.cfi.cfi_editable}}",
   "isLoading": false,
@@ -31,6 +38,7 @@
   "mobileRightColumn": 62,
   "mobileTopRow": 0,
   "needsErrorInfo": false,
+  "onClick": "{{showAlert(\"Adding project assessments has not been launched yet.\", \"error\")}}",
   "parentColumnSpace": 21.947265625,
   "parentId": "06e6wnlbqw",
   "parentRowSpace": 10,

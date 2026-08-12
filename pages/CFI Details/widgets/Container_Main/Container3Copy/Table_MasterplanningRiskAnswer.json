@@ -136,9 +136,16 @@
     },
     {
       "key": "primaryColumns.commentary.isCellEditable"
+    },
+    {
+      "key": "primaryColumns.EditActions1.onSave"
     }
   ],
-  "dynamicTriggerPathList": [],
+  "dynamicTriggerPathList": [
+    {
+      "key": "primaryColumns.EditActions1.onSave"
+    }
+  ],
   "enableClientSideSearch": true,
   "endOfData": false,
   "flexVerticalAlignment": "start",
@@ -188,14 +195,15 @@
       "isCellVisible": true,
       "isDerived": true,
       "isDisabled": false,
-      "isDiscardDisabled": "{{Table_MasterplanningRiskAnswer.processedTableData.map((currentRow, currentIndex) => ( !Table_MasterplanningRiskAnswer.updatedRowIndices.includes(currentIndex)))}}",
+      "isDiscardDisabled": "{{(() => { const tableData = Table_MasterplanningRiskAnswer.processedTableData || []; return tableData.length > 0 ? tableData.map((currentRow, currentIndex) => (!Table_MasterplanningRiskAnswer.updatedRowIndices.includes(currentIndex))) : !Table_MasterplanningRiskAnswer.updatedRowIndices.includes(currentIndex) })()}}",
       "isDiscardVisible": true,
       "isEditable": false,
-      "isSaveDisabled": "{{Table_MasterplanningRiskAnswer.processedTableData.map((currentRow, currentIndex) => ( !Table_MasterplanningRiskAnswer.updatedRowIndices.includes(currentIndex)))}}",
+      "isSaveDisabled": "{{(() => { const tableData = Table_MasterplanningRiskAnswer.processedTableData || []; return tableData.length > 0 ? tableData.map((currentRow, currentIndex) => (!Table_MasterplanningRiskAnswer.updatedRowIndices.includes(currentIndex))) : !Table_MasterplanningRiskAnswer.updatedRowIndices.includes(currentIndex) })()}}",
       "isSaveVisible": true,
       "isVisible": true,
       "label": "Save / Discard",
       "notation": "standard",
+      "onSave": "{{Update_MasterplanningRisks.run().then(() => {showAlert(\"Updated Masterplanning risk question answer\", \"success\"); Select_MRiskQuestionAnswers.run()}).catch(err => showAlert(err.message, \"error\"))}}",
       "originalId": "EditActions1",
       "saveActionLabel": "Save",
       "saveBorderRadius": "{{Table_MasterplanningRiskAnswer.processedTableData.map((currentRow, currentIndex) => ( (appsmith.theme.borderRadius.appBorderRadius)))}}",

@@ -88,6 +88,10 @@
     {
       "id": "Edit Project Work",
       "isDefault": false
+    },
+    {
+      "id": "Add Project Work",
+      "isDefault": false
     }
   ],
   "unpublishedAppLayout": {

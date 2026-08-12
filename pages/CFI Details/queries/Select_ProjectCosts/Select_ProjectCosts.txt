@@ -1,5 +1,17 @@
-SELECT * FROM projects.project_cost_type
-left join projects.project_cost using (cost_type)
-where project_work_id = {{Table_ProjectWork.selectedRow.project_work_id}} or project_work_id is null
-order by cost_type_order asc
-;
+select
+	projects.project_cost_type.cost_type,
+	cost_type_order,
+	project_work_id,
+	gross_cost,
+	net_cost,
+	actual_or_estimate,
+	commentary,
+	allow_null_net_costs
+from
+	projects.project_cost_type
+left join projects.project_cost
+  on
+	project_cost_type.cost_type = project_cost.cost_type
+	and project_cost.project_work_id = {{Table_ProjectWork.selectedRow.project_work_id}}
+order by
+	project_cost_type.cost_type_order asc;

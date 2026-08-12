@@ -1,0 +1,8 @@
+INSERT INTO projects.project_work (description_of_work, network_area_id, work_type_id, cfi_no)
+VALUES (
+  {{Form_CreateProjectWork.formData.description_of_work}},
+  {{Form_CreateProjectWork.formData.network_area_id}},
+  {{Form_CreateProjectWork.formData.work_type_id}},
+	{{appsmith.store.cfi.cfi_no}}
+)
+RETURNING project_work_id;

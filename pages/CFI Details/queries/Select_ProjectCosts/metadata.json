@@ -5,7 +5,7 @@
   "pluginType": "DB",
   "unpublishedAction": {
     "actionConfiguration": {
-      "body": "SELECT * FROM projects.project_cost_type\nleft join projects.project_cost using (cost_type)\nwhere project_work_id = {{Table_ProjectWork.selectedRow.project_work_id}} or project_work_id is null\norder by cost_type_order asc\n;",
+      "body": "select\n\tprojects.project_cost_type.cost_type,\n\tcost_type_order,\n\tproject_work_id,\n\tgross_cost,\n\tnet_cost,\n\tactual_or_estimate,\n\tcommentary,\n\tallow_null_net_costs\nfrom\n\tprojects.project_cost_type\nleft join projects.project_cost\n  on\n\tproject_cost_type.cost_type = project_cost.cost_type\n\tand project_cost.project_work_id = {{Table_ProjectWork.selectedRow.project_work_id}}\norder by\n\tproject_cost_type.cost_type_order asc;",
       "encodeParamsToggle": true,
       "paginationType": "NONE",
       "pluginSpecifiedTemplates": [

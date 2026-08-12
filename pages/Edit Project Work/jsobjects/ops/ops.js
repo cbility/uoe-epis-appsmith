@@ -1,12 +1,9 @@
 export default {
-	async updateProject () {
+	async updateProjectWork () {
 		// begin transaction
 		await BEGIN.run();
 		try {
-			// update internal details
-			await Update_InternalDetails.run(); // gets data directly from form
-			// update project details
-			await Update_Project.run(); // gets data directly from form
+			await Update_ProjectWork.run(); // gets data directly from form
 			// commit
 			await COMMIT.run();
 			// display success message

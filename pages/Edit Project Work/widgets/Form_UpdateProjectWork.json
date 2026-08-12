@@ -5,7 +5,7 @@
   "borderColor": "#fff",
   "borderRadius": "{{appsmith.theme.borderRadius.appBorderRadius}}",
   "borderWidth": "0",
-  "bottomRow": 95,
+  "bottomRow": 58,
   "bottomRowBeforeCollapse": 90,
   "boxShadow": "{{appsmith.theme.boxShadow.appBoxShadow}}",
   "childStylesheet": {
@@ -101,9 +101,6 @@
       "key": "schema.__root_schema__.cellBorderRadius"
     },
     {
-      "key": "resetButtonStyles.buttonColor"
-    },
-    {
       "key": "resetButtonStyles.borderRadius"
     },
     {
@@ -114,9 +111,6 @@
     },
     {
       "key": "submitButtonStyles.borderRadius"
-    },
-    {
-      "key": "submitButtonStyles.buttonColor"
     },
     {
       "key": "schema.__root_schema__.children.project_work_id.defaultValue"
@@ -155,130 +149,34 @@
       "key": "schema.__root_schema__.children.network_area_id.accentColor"
     },
     {
-      "key": "schema.__root_schema__.children.consultancy_cost.defaultValue"
+      "key": "schema.__root_schema__.children.work_type_id.options"
     },
     {
-      "key": "schema.__root_schema__.children.consultancy_cost.borderRadius"
+      "key": "schema.__root_schema__.children.customField1.borderRadius"
     },
     {
-      "key": "schema.__root_schema__.children.consultancy_cost.accentColor"
+      "key": "schema.__root_schema__.children.customField1.accentColor"
     },
     {
-      "key": "schema.__root_schema__.children.contingency_cost.defaultValue"
+      "key": "schema.__root_schema__.children.customField1.options"
     },
     {
-      "key": "schema.__root_schema__.children.contingency_cost.borderRadius"
+      "key": "schema.__root_schema__.children.customField1.defaultValue"
     },
     {
-      "key": "schema.__root_schema__.children.contingency_cost.accentColor"
+      "key": "schema.__root_schema__.children.customField2.borderRadius"
     },
     {
-      "key": "schema.__root_schema__.children.equipment_cost.defaultValue"
+      "key": "schema.__root_schema__.children.customField2.accentColor"
     },
     {
-      "key": "schema.__root_schema__.children.equipment_cost.borderRadius"
+      "key": "schema.__root_schema__.children.customField2.options"
     },
     {
-      "key": "schema.__root_schema__.children.equipment_cost.accentColor"
+      "key": "schema.__root_schema__.children.customField2.defaultValue"
     },
     {
-      "key": "schema.__root_schema__.children.labour_cost.defaultValue"
-    },
-    {
-      "key": "schema.__root_schema__.children.labour_cost.borderRadius"
-    },
-    {
-      "key": "schema.__root_schema__.children.labour_cost.accentColor"
-    },
-    {
-      "key": "schema.__root_schema__.children.materials_cost.defaultValue"
-    },
-    {
-      "key": "schema.__root_schema__.children.materials_cost.borderRadius"
-    },
-    {
-      "key": "schema.__root_schema__.children.materials_cost.accentColor"
-    },
-    {
-      "key": "schema.__root_schema__.children.unspecified_cost.defaultValue"
-    },
-    {
-      "key": "schema.__root_schema__.children.unspecified_cost.borderRadius"
-    },
-    {
-      "key": "schema.__root_schema__.children.unspecified_cost.accentColor"
-    },
-    {
-      "key": "schema.__root_schema__.children.total_cost.defaultValue"
-    },
-    {
-      "key": "schema.__root_schema__.children.total_cost.borderRadius"
-    },
-    {
-      "key": "schema.__root_schema__.children.total_cost.accentColor"
-    },
-    {
-      "key": "schema.__root_schema__.children.total_annual_cost_savings.defaultValue"
-    },
-    {
-      "key": "schema.__root_schema__.children.total_annual_cost_savings.borderRadius"
-    },
-    {
-      "key": "schema.__root_schema__.children.total_annual_cost_savings.accentColor"
-    },
-    {
-      "key": "schema.__root_schema__.children.total_annual_ghg_savings.defaultValue"
-    },
-    {
-      "key": "schema.__root_schema__.children.total_annual_ghg_savings.borderRadius"
-    },
-    {
-      "key": "schema.__root_schema__.children.total_annual_ghg_savings.accentColor"
-    },
-    {
-      "key": "schema.__root_schema__.children.__originalIndex__.defaultValue"
-    },
-    {
-      "key": "schema.__root_schema__.children.__originalIndex__.borderRadius"
-    },
-    {
-      "key": "schema.__root_schema__.children.__originalIndex__.accentColor"
-    },
-    {
-      "key": "schema.__root_schema__.children.Edit.defaultValue"
-    },
-    {
-      "key": "schema.__root_schema__.children.Edit.borderRadius"
-    },
-    {
-      "key": "schema.__root_schema__.children.Edit.accentColor"
-    },
-    {
-      "key": "schema.__root_schema__.children.Project_Type.defaultValue"
-    },
-    {
-      "key": "schema.__root_schema__.children.Project_Type.borderRadius"
-    },
-    {
-      "key": "schema.__root_schema__.children.Project_Type.accentColor"
-    },
-    {
-      "key": "schema.__root_schema__.children.Persistence_Factor.defaultValue"
-    },
-    {
-      "key": "schema.__root_schema__.children.Persistence_Factor.borderRadius"
-    },
-    {
-      "key": "schema.__root_schema__.children.Persistence_Factor.accentColor"
-    },
-    {
-      "key": "schema.__root_schema__.children.Expected_Payback.defaultValue"
-    },
-    {
-      "key": "schema.__root_schema__.children.Expected_Payback.borderRadius"
-    },
-    {
-      "key": "schema.__root_schema__.children.Expected_Payback.accentColor"
+      "key": "schema.__root_schema__.children.network_area_id.options"
     }
   ],
   "dynamicHeight": "FIXED",
@@ -308,9 +206,6 @@
       "key": "schema.__root_schema__.children.energy_risk_status.isRequired"
     },
     {
-      "key": "onSubmit"
-    },
-    {
       "key": "schema.__root_schema__.children.project_code.isDisabled"
     },
     {
@@ -321,6 +216,9 @@
     },
     {
       "key": "schema.__root_schema__.children.explain_cost_differs_funding.isDisabled"
+    },
+    {
+      "key": "onSubmit"
     }
   ],
   "dynamicTriggerPathList": [
@@ -339,7 +237,7 @@
   "leftColumn": 7,
   "maxDynamicHeight": 9000,
   "minDynamicHeight": 4,
-  "onSubmit": "{{\nops.updateProject().then(() => Options_Projects.run() );\n}}\n",
+  "onSubmit": "{{Update_ProjectWork.run().then(() => {\n  showAlert('Project work updated', 'success')\n}).catch((err) => {\n  showAlert(err.message, 'warning');\n});}}",
   "originalBottomRow": 90,
   "originalTopRow": 6,
   "parentColumnSpace": 16.3125,
@@ -350,7 +248,7 @@
   "resetButtonStyles": {
     "borderRadius": "{{appsmith.theme.borderRadius.appBorderRadius}}",
     "boxShadow": "none",
-    "buttonColor": "{{appsmith.theme.colors.primaryColor}}",
+    "buttonColor": "#041e42",
     "buttonVariant": "SECONDARY"
   },
   "rightColumn": 64,
@@ -362,158 +260,51 @@
       "cellBorderRadius": "{{((sourceData, formData, fieldState) => ((appsmith.theme.borderRadius.appBorderRadius)))(Form_UpdateProjectWork.sourceData, Form_UpdateProjectWork.formData, Form_UpdateProjectWork.fieldState)}}",
       "cellBoxShadow": "none",
       "children": {
-        "Edit": {
+        "customField1": {
           "accentColor": "{{((sourceData, formData, fieldState) => ((appsmith.theme.colors.primaryColor)))(Form_UpdateProjectWork.sourceData, Form_UpdateProjectWork.formData, Form_UpdateProjectWork.fieldState)}}",
-          "accessor": "Edit",
+          "accessor": "project_type",
           "borderRadius": "{{((sourceData, formData, fieldState) => ((appsmith.theme.borderRadius.appBorderRadius)))(Form_UpdateProjectWork.sourceData, Form_UpdateProjectWork.formData, Form_UpdateProjectWork.fieldState)}}",
           "boxShadow": "none",
           "children": {},
           "dataType": "string",
-          "defaultValue": "{{((sourceData, formData, fieldState) => (sourceData.Edit))(Form_UpdateProjectWork.sourceData, Form_UpdateProjectWork.formData, Form_UpdateProjectWork.fieldState)}}",
-          "fieldType": "Text Input",
-          "iconAlign": "left",
-          "identifier": "Edit",
-          "isCustomField": false,
-          "isDisabled": false,
+          "defaultValue": "{{((sourceData, formData, fieldState) => (formData.work_type_id))(Form_UpdateProjectWork.sourceData, Form_UpdateProjectWork.formData, Form_UpdateProjectWork.fieldState)}}",
+          "fieldType": "Select",
+          "identifier": "customField1",
+          "isCustomField": true,
+          "isDisabled": true,
+          "isFilterable": false,
           "isRequired": false,
-          "isSpellCheck": false,
-          "isVisible": false,
-          "label": "Edit",
-          "labelTextSize": "0.875rem",
-          "originalIdentifier": "Edit",
-          "position": 17,
-          "sourceData": ""
-        },
-        "Expected_Payback": {
-          "accentColor": "{{((sourceData, formData, fieldState) => ((appsmith.theme.colors.primaryColor)))(Form_UpdateProjectWork.sourceData, Form_UpdateProjectWork.formData, Form_UpdateProjectWork.fieldState)}}",
-          "accessor": "Expected Payback",
-          "borderRadius": "{{((sourceData, formData, fieldState) => ((appsmith.theme.borderRadius.appBorderRadius)))(Form_UpdateProjectWork.sourceData, Form_UpdateProjectWork.formData, Form_UpdateProjectWork.fieldState)}}",
-          "boxShadow": "none",
-          "children": {},
-          "dataType": "null",
-          "defaultValue": "{{((sourceData, formData, fieldState) => (sourceData[\"Expected Payback\"]))(Form_UpdateProjectWork.sourceData, Form_UpdateProjectWork.formData, Form_UpdateProjectWork.fieldState)}}",
-          "fieldType": "Text Input",
-          "iconAlign": "left",
-          "identifier": "Expected_Payback",
-          "isCustomField": false,
-          "isDisabled": false,
-          "isRequired": false,
-          "isSpellCheck": false,
-          "isVisible": true,
-          "label": "Expected Payback",
-          "labelTextSize": "0.875rem",
-          "originalIdentifier": "Expected Payback",
-          "position": 20
-        },
-        "Persistence_Factor": {
-          "accentColor": "{{((sourceData, formData, fieldState) => ((appsmith.theme.colors.primaryColor)))(Form_UpdateProjectWork.sourceData, Form_UpdateProjectWork.formData, Form_UpdateProjectWork.fieldState)}}",
-          "accessor": "Persistence Factor",
-          "borderRadius": "{{((sourceData, formData, fieldState) => ((appsmith.theme.borderRadius.appBorderRadius)))(Form_UpdateProjectWork.sourceData, Form_UpdateProjectWork.formData, Form_UpdateProjectWork.fieldState)}}",
-          "boxShadow": "none",
-          "children": {},
-          "dataType": "number",
-          "defaultValue": "{{((sourceData, formData, fieldState) => (sourceData[\"Persistence Factor\"]))(Form_UpdateProjectWork.sourceData, Form_UpdateProjectWork.formData, Form_UpdateProjectWork.fieldState)}}",
-          "fieldType": "Number Input",
-          "iconAlign": "left",
-          "identifier": "Persistence_Factor",
-          "isCustomField": false,
-          "isDisabled": false,
-          "isRequired": false,
-          "isSpellCheck": false,
-          "isVisible": false,
-          "label": "Persistence Factor",
-          "labelTextSize": "0.875rem",
-          "originalIdentifier": "Persistence Factor",
-          "position": 19,
-          "sourceData": 106
-        },
-        "Project_Type": {
-          "accentColor": "{{((sourceData, formData, fieldState) => ((appsmith.theme.colors.primaryColor)))(Form_UpdateProjectWork.sourceData, Form_UpdateProjectWork.formData, Form_UpdateProjectWork.fieldState)}}",
-          "accessor": "Project Type",
-          "borderRadius": "{{((sourceData, formData, fieldState) => ((appsmith.theme.borderRadius.appBorderRadius)))(Form_UpdateProjectWork.sourceData, Form_UpdateProjectWork.formData, Form_UpdateProjectWork.fieldState)}}",
-          "boxShadow": "none",
-          "children": {},
-          "dataType": "number",
-          "defaultValue": "{{((sourceData, formData, fieldState) => (sourceData[\"Project Type\"]))(Form_UpdateProjectWork.sourceData, Form_UpdateProjectWork.formData, Form_UpdateProjectWork.fieldState)}}",
-          "fieldType": "Number Input",
-          "iconAlign": "left",
-          "identifier": "Project_Type",
-          "isCustomField": false,
-          "isDisabled": false,
-          "isRequired": false,
-          "isSpellCheck": false,
           "isVisible": true,
           "label": "Project Type",
           "labelTextSize": "0.875rem",
-          "originalIdentifier": "Project Type",
-          "position": 18,
-          "sourceData": 106
+          "options": "{{options.project_type}}",
+          "originalIdentifier": "customField1",
+          "position": 3,
+          "serverSideFiltering": false,
+          "sourceData": ""
         },
-        "__originalIndex__": {
+        "customField2": {
           "accentColor": "{{((sourceData, formData, fieldState) => ((appsmith.theme.colors.primaryColor)))(Form_UpdateProjectWork.sourceData, Form_UpdateProjectWork.formData, Form_UpdateProjectWork.fieldState)}}",
-          "accessor": "__originalIndex__",
+          "accessor": "persistence_factor",
           "borderRadius": "{{((sourceData, formData, fieldState) => ((appsmith.theme.borderRadius.appBorderRadius)))(Form_UpdateProjectWork.sourceData, Form_UpdateProjectWork.formData, Form_UpdateProjectWork.fieldState)}}",
           "boxShadow": "none",
           "children": {},
-          "dataType": "number",
-          "defaultValue": "{{((sourceData, formData, fieldState) => (sourceData.__originalIndex__))(Form_UpdateProjectWork.sourceData, Form_UpdateProjectWork.formData, Form_UpdateProjectWork.fieldState)}}",
-          "fieldType": "Number Input",
-          "iconAlign": "left",
-          "identifier": "__originalIndex__",
-          "isCustomField": false,
-          "isDisabled": false,
+          "dataType": "string",
+          "defaultValue": "{{((sourceData, formData, fieldState) => (formData.work_type_id))(Form_UpdateProjectWork.sourceData, Form_UpdateProjectWork.formData, Form_UpdateProjectWork.fieldState)}}",
+          "fieldType": "Select",
+          "identifier": "customField2",
+          "isCustomField": true,
+          "isDisabled": true,
+          "isFilterable": false,
           "isRequired": false,
-          "isSpellCheck": false,
-          "isVisible": false,
-          "label": "Original Index",
+          "isVisible": true,
+          "label": "Persistence Factor",
           "labelTextSize": "0.875rem",
-          "originalIdentifier": "__originalIndex__",
-          "position": 16,
-          "sourceData": 0
-        },
-        "consultancy_cost": {
-          "accentColor": "{{((sourceData, formData, fieldState) => ((appsmith.theme.colors.primaryColor)))(Form_UpdateProjectWork.sourceData, Form_UpdateProjectWork.formData, Form_UpdateProjectWork.fieldState)}}",
-          "accessor": "consultancy_cost",
-          "borderRadius": "{{((sourceData, formData, fieldState) => ((appsmith.theme.borderRadius.appBorderRadius)))(Form_UpdateProjectWork.sourceData, Form_UpdateProjectWork.formData, Form_UpdateProjectWork.fieldState)}}",
-          "boxShadow": "none",
-          "children": {},
-          "dataType": "number",
-          "defaultValue": "{{((sourceData, formData, fieldState) => (sourceData.consultancy_cost))(Form_UpdateProjectWork.sourceData, Form_UpdateProjectWork.formData, Form_UpdateProjectWork.fieldState)}}",
-          "fieldType": "Number Input",
-          "iconAlign": "left",
-          "identifier": "consultancy_cost",
-          "isCustomField": false,
-          "isDisabled": false,
-          "isRequired": false,
-          "isSpellCheck": false,
-          "isVisible": false,
-          "label": "Consultancy Cost",
-          "labelTextSize": "0.875rem",
-          "originalIdentifier": "consultancy_cost",
-          "position": 7,
-          "sourceData": 0
-        },
-        "contingency_cost": {
-          "accentColor": "{{((sourceData, formData, fieldState) => ((appsmith.theme.colors.primaryColor)))(Form_UpdateProjectWork.sourceData, Form_UpdateProjectWork.formData, Form_UpdateProjectWork.fieldState)}}",
-          "accessor": "contingency_cost",
-          "borderRadius": "{{((sourceData, formData, fieldState) => ((appsmith.theme.borderRadius.appBorderRadius)))(Form_UpdateProjectWork.sourceData, Form_UpdateProjectWork.formData, Form_UpdateProjectWork.fieldState)}}",
-          "boxShadow": "none",
-          "children": {},
-          "dataType": "number",
-          "defaultValue": "{{((sourceData, formData, fieldState) => (sourceData.contingency_cost))(Form_UpdateProjectWork.sourceData, Form_UpdateProjectWork.formData, Form_UpdateProjectWork.fieldState)}}",
-          "fieldType": "Number Input",
-          "iconAlign": "left",
-          "identifier": "contingency_cost",
-          "isCustomField": false,
-          "isDisabled": false,
-          "isRequired": false,
-          "isSpellCheck": false,
-          "isVisible": false,
-          "label": "Contingency Cost",
-          "labelTextSize": "0.875rem",
-          "originalIdentifier": "contingency_cost",
-          "position": 8,
-          "sourceData": 0
+          "options": "{{options.persistence_factor}}",
+          "originalIdentifier": "customField2",
+          "position": 4,
+          "serverSideFiltering": false,
+          "sourceData": ""
         },
         "description_of_work": {
           "accentColor": "{{((sourceData, formData, fieldState) => ((appsmith.theme.colors.primaryColor)))(Form_UpdateProjectWork.sourceData, Form_UpdateProjectWork.formData, Form_UpdateProjectWork.fieldState)}}",
@@ -528,80 +319,14 @@
           "identifier": "description_of_work",
           "isCustomField": false,
           "isDisabled": false,
-          "isRequired": false,
+          "isRequired": true,
           "isSpellCheck": false,
           "isVisible": true,
-          "label": "Description Of Work",
+          "label": "Description of Work",
           "labelTextSize": "0.875rem",
           "originalIdentifier": "description_of_work",
-          "position": 4,
+          "position": 1,
           "sourceData": "March Building lighting upgrades"
-        },
-        "equipment_cost": {
-          "accentColor": "{{((sourceData, formData, fieldState) => ((appsmith.theme.colors.primaryColor)))(Form_UpdateProjectWork.sourceData, Form_UpdateProjectWork.formData, Form_UpdateProjectWork.fieldState)}}",
-          "accessor": "equipment_cost",
-          "borderRadius": "{{((sourceData, formData, fieldState) => ((appsmith.theme.borderRadius.appBorderRadius)))(Form_UpdateProjectWork.sourceData, Form_UpdateProjectWork.formData, Form_UpdateProjectWork.fieldState)}}",
-          "boxShadow": "none",
-          "children": {},
-          "dataType": "number",
-          "defaultValue": "{{((sourceData, formData, fieldState) => (sourceData.equipment_cost))(Form_UpdateProjectWork.sourceData, Form_UpdateProjectWork.formData, Form_UpdateProjectWork.fieldState)}}",
-          "fieldType": "Number Input",
-          "iconAlign": "left",
-          "identifier": "equipment_cost",
-          "isCustomField": false,
-          "isDisabled": false,
-          "isRequired": false,
-          "isSpellCheck": false,
-          "isVisible": false,
-          "label": "Equipment Cost",
-          "labelTextSize": "0.875rem",
-          "originalIdentifier": "equipment_cost",
-          "position": 9,
-          "sourceData": 0
-        },
-        "labour_cost": {
-          "accentColor": "{{((sourceData, formData, fieldState) => ((appsmith.theme.colors.primaryColor)))(Form_UpdateProjectWork.sourceData, Form_UpdateProjectWork.formData, Form_UpdateProjectWork.fieldState)}}",
-          "accessor": "labour_cost",
-          "borderRadius": "{{((sourceData, formData, fieldState) => ((appsmith.theme.borderRadius.appBorderRadius)))(Form_UpdateProjectWork.sourceData, Form_UpdateProjectWork.formData, Form_UpdateProjectWork.fieldState)}}",
-          "boxShadow": "none",
-          "children": {},
-          "dataType": "number",
-          "defaultValue": "{{((sourceData, formData, fieldState) => (sourceData.labour_cost))(Form_UpdateProjectWork.sourceData, Form_UpdateProjectWork.formData, Form_UpdateProjectWork.fieldState)}}",
-          "fieldType": "Number Input",
-          "iconAlign": "left",
-          "identifier": "labour_cost",
-          "isCustomField": false,
-          "isDisabled": false,
-          "isRequired": false,
-          "isSpellCheck": false,
-          "isVisible": false,
-          "label": "Labour Cost",
-          "labelTextSize": "0.875rem",
-          "originalIdentifier": "labour_cost",
-          "position": 10,
-          "sourceData": 0
-        },
-        "materials_cost": {
-          "accentColor": "{{((sourceData, formData, fieldState) => ((appsmith.theme.colors.primaryColor)))(Form_UpdateProjectWork.sourceData, Form_UpdateProjectWork.formData, Form_UpdateProjectWork.fieldState)}}",
-          "accessor": "materials_cost",
-          "borderRadius": "{{((sourceData, formData, fieldState) => ((appsmith.theme.borderRadius.appBorderRadius)))(Form_UpdateProjectWork.sourceData, Form_UpdateProjectWork.formData, Form_UpdateProjectWork.fieldState)}}",
-          "boxShadow": "none",
-          "children": {},
-          "dataType": "number",
-          "defaultValue": "{{((sourceData, formData, fieldState) => (sourceData.materials_cost))(Form_UpdateProjectWork.sourceData, Form_UpdateProjectWork.formData, Form_UpdateProjectWork.fieldState)}}",
-          "fieldType": "Number Input",
-          "iconAlign": "left",
-          "identifier": "materials_cost",
-          "isCustomField": false,
-          "isDisabled": false,
-          "isRequired": false,
-          "isSpellCheck": false,
-          "isVisible": false,
-          "label": "Materials Cost",
-          "labelTextSize": "0.875rem",
-          "originalIdentifier": "materials_cost",
-          "position": 11,
-          "sourceData": 0
         },
         "network_area_id": {
           "accentColor": "{{((sourceData, formData, fieldState) => ((appsmith.theme.colors.primaryColor)))(Form_UpdateProjectWork.sourceData, Form_UpdateProjectWork.formData, Form_UpdateProjectWork.fieldState)}}",
@@ -611,18 +336,19 @@
           "children": {},
           "dataType": "number",
           "defaultValue": "{{((sourceData, formData, fieldState) => (sourceData.network_area_id))(Form_UpdateProjectWork.sourceData, Form_UpdateProjectWork.formData, Form_UpdateProjectWork.fieldState)}}",
-          "fieldType": "Number Input",
-          "iconAlign": "left",
+          "fieldType": "Select",
           "identifier": "network_area_id",
           "isCustomField": false,
           "isDisabled": false,
-          "isRequired": false,
-          "isSpellCheck": false,
+          "isFilterable": true,
+          "isRequired": true,
           "isVisible": true,
-          "label": "Network Area Id",
+          "label": "Network Area",
           "labelTextSize": "0.875rem",
+          "options": "{{options.network_area}}",
           "originalIdentifier": "network_area_id",
-          "position": 6,
+          "position": 5,
+          "serverSideFiltering": false,
           "sourceData": 4
         },
         "project_work_id": {
@@ -644,94 +370,8 @@
           "label": "Project Work Id",
           "labelTextSize": "0.875rem",
           "originalIdentifier": "project_work_id",
-          "position": 3,
+          "position": 0,
           "sourceData": 1
-        },
-        "total_annual_cost_savings": {
-          "accentColor": "{{((sourceData, formData, fieldState) => ((appsmith.theme.colors.primaryColor)))(Form_UpdateProjectWork.sourceData, Form_UpdateProjectWork.formData, Form_UpdateProjectWork.fieldState)}}",
-          "accessor": "total_annual_cost_savings",
-          "borderRadius": "{{((sourceData, formData, fieldState) => ((appsmith.theme.borderRadius.appBorderRadius)))(Form_UpdateProjectWork.sourceData, Form_UpdateProjectWork.formData, Form_UpdateProjectWork.fieldState)}}",
-          "boxShadow": "none",
-          "children": {},
-          "dataType": "null",
-          "defaultValue": "{{((sourceData, formData, fieldState) => (sourceData.total_annual_cost_savings))(Form_UpdateProjectWork.sourceData, Form_UpdateProjectWork.formData, Form_UpdateProjectWork.fieldState)}}",
-          "fieldType": "Text Input",
-          "iconAlign": "left",
-          "identifier": "total_annual_cost_savings",
-          "isCustomField": false,
-          "isDisabled": false,
-          "isRequired": false,
-          "isSpellCheck": false,
-          "isVisible": true,
-          "label": "Total Annual Cost Savings",
-          "labelTextSize": "0.875rem",
-          "originalIdentifier": "total_annual_cost_savings",
-          "position": 14
-        },
-        "total_annual_ghg_savings": {
-          "accentColor": "{{((sourceData, formData, fieldState) => ((appsmith.theme.colors.primaryColor)))(Form_UpdateProjectWork.sourceData, Form_UpdateProjectWork.formData, Form_UpdateProjectWork.fieldState)}}",
-          "accessor": "total_annual_ghg_savings",
-          "borderRadius": "{{((sourceData, formData, fieldState) => ((appsmith.theme.borderRadius.appBorderRadius)))(Form_UpdateProjectWork.sourceData, Form_UpdateProjectWork.formData, Form_UpdateProjectWork.fieldState)}}",
-          "boxShadow": "none",
-          "children": {},
-          "dataType": "null",
-          "defaultValue": "{{((sourceData, formData, fieldState) => (sourceData.total_annual_ghg_savings))(Form_UpdateProjectWork.sourceData, Form_UpdateProjectWork.formData, Form_UpdateProjectWork.fieldState)}}",
-          "fieldType": "Text Input",
-          "iconAlign": "left",
-          "identifier": "total_annual_ghg_savings",
-          "isCustomField": false,
-          "isDisabled": false,
-          "isRequired": false,
-          "isSpellCheck": false,
-          "isVisible": true,
-          "label": "Total Annual Ghg Savings",
-          "labelTextSize": "0.875rem",
-          "originalIdentifier": "total_annual_ghg_savings",
-          "position": 15
-        },
-        "total_cost": {
-          "accentColor": "{{((sourceData, formData, fieldState) => ((appsmith.theme.colors.primaryColor)))(Form_UpdateProjectWork.sourceData, Form_UpdateProjectWork.formData, Form_UpdateProjectWork.fieldState)}}",
-          "accessor": "total_cost",
-          "borderRadius": "{{((sourceData, formData, fieldState) => ((appsmith.theme.borderRadius.appBorderRadius)))(Form_UpdateProjectWork.sourceData, Form_UpdateProjectWork.formData, Form_UpdateProjectWork.fieldState)}}",
-          "boxShadow": "none",
-          "children": {},
-          "dataType": "number",
-          "defaultValue": "{{((sourceData, formData, fieldState) => (sourceData.total_cost))(Form_UpdateProjectWork.sourceData, Form_UpdateProjectWork.formData, Form_UpdateProjectWork.fieldState)}}",
-          "fieldType": "Number Input",
-          "iconAlign": "left",
-          "identifier": "total_cost",
-          "isCustomField": false,
-          "isDisabled": false,
-          "isRequired": false,
-          "isSpellCheck": false,
-          "isVisible": false,
-          "label": "Total Cost",
-          "labelTextSize": "0.875rem",
-          "originalIdentifier": "total_cost",
-          "position": 13,
-          "sourceData": 5000
-        },
-        "unspecified_cost": {
-          "accentColor": "{{((sourceData, formData, fieldState) => ((appsmith.theme.colors.primaryColor)))(Form_UpdateProjectWork.sourceData, Form_UpdateProjectWork.formData, Form_UpdateProjectWork.fieldState)}}",
-          "accessor": "unspecified_cost",
-          "borderRadius": "{{((sourceData, formData, fieldState) => ((appsmith.theme.borderRadius.appBorderRadius)))(Form_UpdateProjectWork.sourceData, Form_UpdateProjectWork.formData, Form_UpdateProjectWork.fieldState)}}",
-          "boxShadow": "none",
-          "children": {},
-          "dataType": "number",
-          "defaultValue": "{{((sourceData, formData, fieldState) => (sourceData.unspecified_cost))(Form_UpdateProjectWork.sourceData, Form_UpdateProjectWork.formData, Form_UpdateProjectWork.fieldState)}}",
-          "fieldType": "Number Input",
-          "iconAlign": "left",
-          "identifier": "unspecified_cost",
-          "isCustomField": false,
-          "isDisabled": false,
-          "isRequired": false,
-          "isSpellCheck": false,
-          "isVisible": false,
-          "label": "Unspecified Cost",
-          "labelTextSize": "0.875rem",
-          "originalIdentifier": "unspecified_cost",
-          "position": 12,
-          "sourceData": 5000
         },
         "work_type_id": {
           "accentColor": "{{((sourceData, formData, fieldState) => ((appsmith.theme.colors.primaryColor)))(Form_UpdateProjectWork.sourceData, Form_UpdateProjectWork.formData, Form_UpdateProjectWork.fieldState)}}",
@@ -741,18 +381,19 @@
           "children": {},
           "dataType": "number",
           "defaultValue": "{{((sourceData, formData, fieldState) => (sourceData.work_type_id))(Form_UpdateProjectWork.sourceData, Form_UpdateProjectWork.formData, Form_UpdateProjectWork.fieldState)}}",
-          "fieldType": "Number Input",
-          "iconAlign": "left",
+          "fieldType": "Select",
           "identifier": "work_type_id",
           "isCustomField": false,
           "isDisabled": false,
-          "isRequired": false,
-          "isSpellCheck": false,
+          "isFilterable": true,
+          "isRequired": true,
           "isVisible": true,
-          "label": "Work Type Id",
+          "label": "Work Type",
           "labelTextSize": "0.875rem",
+          "options": "{{options.work_type}}",
           "originalIdentifier": "work_type_id",
-          "position": 5,
+          "position": 2,
+          "serverSideFiltering": false,
           "sourceData": 106
         }
       },
@@ -769,35 +410,24 @@
       "originalIdentifier": "__root_schema__",
       "position": -1,
       "sourceData": {
-        "Edit": "",
-        "Persistence Factor": 106,
-        "Project Type": 106,
-        "__originalIndex__": 0,
-        "consultancy_cost": 0,
-        "contingency_cost": 0,
         "description_of_work": "March Building lighting upgrades",
-        "equipment_cost": 0,
-        "labour_cost": 0,
-        "materials_cost": 0,
         "network_area_id": 4,
         "project_work_id": 1,
-        "total_cost": 5000,
-        "unspecified_cost": 5000,
         "work_type_id": 106
       }
     }
   },
-  "scrollContents": true,
+  "scrollContents": false,
   "showReset": true,
-  "sourceData": "{{appsmith.store.projectWork}}",
+  "sourceData": "{{Select_ProjectWork.data[0]}}",
   "submitButtonLabel": "Update",
   "submitButtonStyles": {
     "borderRadius": "{{appsmith.theme.borderRadius.appBorderRadius}}",
     "boxShadow": "none",
-    "buttonColor": "{{appsmith.theme.colors.primaryColor}}",
+    "buttonColor": "#041e42",
     "buttonVariant": "PRIMARY"
   },
-  "title": "Update project work",
+  "title": "Update Project Work",
   "topRow": 5,
   "topRowBeforeCollapse": 6,
   "type": "JSON_FORM_WIDGET",

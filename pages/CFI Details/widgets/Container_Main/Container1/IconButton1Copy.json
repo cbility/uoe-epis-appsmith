@@ -1,7 +1,7 @@
 {
   "animateLoading": true,
   "borderRadius": "{{appsmith.theme.borderRadius.appBorderRadius}}",
-  "bottomRow": 36,
+  "bottomRow": 34,
   "boxShadow": "none",
   "buttonColor": "#231f20",
   "buttonVariant": "TERTIARY",
@@ -32,7 +32,7 @@
   "responsiveBehavior": "hug",
   "rightColumn": 11,
   "tooltip": "Select a project work row above to see the detailed costs.",
-  "topRow": 32,
+  "topRow": 30,
   "type": "ICON_BUTTON_WIDGET",
   "version": 1,
   "widgetId": "3jtwljyhsk",

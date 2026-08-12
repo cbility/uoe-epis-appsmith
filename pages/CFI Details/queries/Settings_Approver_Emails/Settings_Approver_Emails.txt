@@ -1,3 +1,0 @@
-select email from projects.employee e
-left join projects.cfi_approvals a on (e.employee_id = a.approver_employee_id)
-where a.cfi_no is null and e.can_approve_cfis is true

@@ -8,12 +8,36 @@
     "pluginType": "JS",
     "variables": [
       {
-        "name": "projects",
-        "value": "Options_Projects.data?.map(row => ({\n  label: (row.project_code ? `${row.project_code}: ` : \"\") + row.project_name,\n  value: row.project_id\n}))"
-      },
-      {
         "name": "priority",
         "value": "Options_Priority.data?.map(row => ({\n  label: row.priority_name,\n  value: row.priority_name\n}))"
+      },
+      {
+        "name": "network_area",
+        "value": "Options_NetworkArea.data?.map(row => ({\n  label: row.network_area_name,\n  value: row.network_area_id\n}))"
+      },
+      {
+        "name": "work_type",
+        "value": "Options_WorkType.data?.map(row => ({\n  label: row.work_type_name,\n  value: row.work_type_id\n}))"
+      },
+      {
+        "name": "work_type_source",
+        "value": "Options_WorkType.data?.map(row => ({\n  label: row.work_type_source,\n  value: row.work_type_source\n}))"
+      },
+      {
+        "name": "work_type_year",
+        "value": "Options_WorkType.data?.map(row => ({\n  label: row.work_type_year,\n  value: row.work_type_year\n}))"
+      },
+      {
+        "name": "project_type",
+        "value": "Options_WorkType.data?.map(row => ({\n  label: row.project_type_name,\n  value: row.work_type_id\n}))"
+      },
+      {
+        "name": "persistence_factor",
+        "value": "Options_WorkType.data?.map(row => ({\n  label: row.persistence_factor + \" years\",\n  value: row.work_type_id\n}))"
+      },
+      {
+        "name": "buildings",
+        "value": "Options_Buildings.data?.map(row => ({\n  label: row[\"bl.name\"],\n  value: +row[\"bl.bl_id\"]\n}))"
       }
     ]
   }
