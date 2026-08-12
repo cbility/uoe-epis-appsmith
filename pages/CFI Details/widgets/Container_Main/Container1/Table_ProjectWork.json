@@ -156,9 +156,16 @@
     },
     {
       "key": "primaryColumns.customColumn1.isDisabled"
+    },
+    {
+      "key": "primaryColumns.customColumn1.onClick"
     }
   ],
-  "dynamicTriggerPathList": [],
+  "dynamicTriggerPathList": [
+    {
+      "key": "primaryColumns.customColumn1.onClick"
+    }
+  ],
   "enableClientSideSearch": true,
   "endOfData": false,
   "flexVerticalAlignment": "start",
@@ -277,6 +284,7 @@
       "label": "Edit",
       "labelColor": "#FFFFFF",
       "notation": "standard",
+      "onClick": "{{storeValue(\"projectWork\", currentRow).then(navigateTo(\"Edit Project Work\"))}}",
       "originalId": "customColumn1",
       "sticky": "right",
       "textSize": "0.875rem",

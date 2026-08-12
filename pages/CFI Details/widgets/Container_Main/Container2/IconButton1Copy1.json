@@ -29,7 +29,7 @@
   "renderMode": "CANVAS",
   "responsiveBehavior": "hug",
   "rightColumn": 11,
-  "tooltip": "Select a project work row to filter to the relevant assessments.",
+  "tooltip": "Select a project work row above to filter to the relevant assessments.",
   "topRow": 0,
   "type": "ICON_BUTTON_WIDGET",
   "version": 1,

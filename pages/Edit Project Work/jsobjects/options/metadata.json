@@ -1,0 +1,20 @@
+{
+  "gitSyncId": "6a60d6b58645f77de1f5ec75_6013cb49-6857-4b68-9d78-601ea8b288e8",
+  "id": "Edit Project Work_options",
+  "unpublishedCollection": {
+    "name": "options",
+    "pageId": "Edit Project Work",
+    "pluginId": "js-plugin",
+    "pluginType": "JS",
+    "variables": [
+      {
+        "name": "projects",
+        "value": "Options_Projects.data?.map(row => ({\n  label: (row.project_code ? `${row.project_code}: ` : \"\") + row.project_name,\n  value: row.project_id\n}))"
+      },
+      {
+        "name": "priority",
+        "value": "Options_Priority.data?.map(row => ({\n  label: row.priority_name,\n  value: row.priority_name\n}))"
+      }
+    ]
+  }
+}
