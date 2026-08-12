@@ -299,7 +299,7 @@
   "leftColumn": 0,
   "maxDynamicHeight": 9000,
   "minDynamicHeight": 4,
-  "onSubmit": "{{ops.insertInternalProject().then(() => Select_InternalProject.run().then(() => closeModal(Insert_Modal.name) ))}}",
+  "onSubmit": "{{ops.insertInternalProject().then(() => Select_Project.run().then(() => closeModal(Insert_Modal.name) ))}}",
   "originalBottomRow": 91,
   "originalTopRow": 11,
   "parentColumnSpace": 16.3125,

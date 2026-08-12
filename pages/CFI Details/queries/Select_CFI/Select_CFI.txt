@@ -1,0 +1,2 @@
+SELECT * FROM projects.cfi
+WHERE cfi_no = {{appsmith.store.cfi.cfi_no}}

@@ -1,0 +1,1 @@
+SELECT * FROM projects.budget_contribution_view where cfi_no = {{appsmith.store.cfi.cfi_no}} order by funding_amount desc;

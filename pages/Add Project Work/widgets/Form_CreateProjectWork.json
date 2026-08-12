@@ -1,0 +1,437 @@
+{
+  "animateLoading": true,
+  "autoGenerateForm": false,
+  "backgroundColor": "#FFFFFF",
+  "borderColor": "#fff",
+  "borderRadius": "{{appsmith.theme.borderRadius.appBorderRadius}}",
+  "borderWidth": "0",
+  "bottomRow": 58,
+  "bottomRowBeforeCollapse": 90,
+  "boxShadow": "{{appsmith.theme.boxShadow.appBoxShadow}}",
+  "childStylesheet": {
+    "ARRAY": {
+      "accentColor": "{{appsmith.theme.colors.primaryColor}}",
+      "borderRadius": "{{appsmith.theme.borderRadius.appBorderRadius}}",
+      "boxShadow": "none",
+      "cellBorderRadius": "{{appsmith.theme.borderRadius.appBorderRadius}}",
+      "cellBoxShadow": "none"
+    },
+    "CHECKBOX": {
+      "accentColor": "{{appsmith.theme.colors.primaryColor}}",
+      "borderRadius": "{{appsmith.theme.borderRadius.appBorderRadius}}"
+    },
+    "CURRENCY_INPUT": {
+      "accentColor": "{{appsmith.theme.colors.primaryColor}}",
+      "borderRadius": "{{appsmith.theme.borderRadius.appBorderRadius}}",
+      "boxShadow": "none"
+    },
+    "DATEPICKER": {
+      "accentColor": "{{appsmith.theme.colors.primaryColor}}",
+      "borderRadius": "{{appsmith.theme.borderRadius.appBorderRadius}}",
+      "boxShadow": "none"
+    },
+    "EMAIL_INPUT": {
+      "accentColor": "{{appsmith.theme.colors.primaryColor}}",
+      "borderRadius": "{{appsmith.theme.borderRadius.appBorderRadius}}",
+      "boxShadow": "none"
+    },
+    "MULTILINE_TEXT_INPUT": {
+      "accentColor": "{{appsmith.theme.colors.primaryColor}}",
+      "borderRadius": "{{appsmith.theme.borderRadius.appBorderRadius}}",
+      "boxShadow": "none"
+    },
+    "MULTISELECT": {
+      "accentColor": "{{appsmith.theme.colors.primaryColor}}",
+      "borderRadius": "{{appsmith.theme.borderRadius.appBorderRadius}}",
+      "boxShadow": "none"
+    },
+    "NUMBER_INPUT": {
+      "accentColor": "{{appsmith.theme.colors.primaryColor}}",
+      "borderRadius": "{{appsmith.theme.borderRadius.appBorderRadius}}",
+      "boxShadow": "none"
+    },
+    "OBJECT": {
+      "borderRadius": "{{appsmith.theme.borderRadius.appBorderRadius}}",
+      "boxShadow": "none",
+      "cellBorderRadius": "{{appsmith.theme.borderRadius.appBorderRadius}}",
+      "cellBoxShadow": "none"
+    },
+    "PASSWORD_INPUT": {
+      "accentColor": "{{appsmith.theme.colors.primaryColor}}",
+      "borderRadius": "{{appsmith.theme.borderRadius.appBorderRadius}}",
+      "boxShadow": "none"
+    },
+    "PHONE_NUMBER_INPUT": {
+      "accentColor": "{{appsmith.theme.colors.primaryColor}}",
+      "borderRadius": "{{appsmith.theme.borderRadius.appBorderRadius}}",
+      "boxShadow": "none"
+    },
+    "RADIO_GROUP": {
+      "accentColor": "{{appsmith.theme.colors.primaryColor}}",
+      "boxShadow": "none"
+    },
+    "SELECT": {
+      "accentColor": "{{appsmith.theme.colors.primaryColor}}",
+      "borderRadius": "{{appsmith.theme.borderRadius.appBorderRadius}}",
+      "boxShadow": "none"
+    },
+    "SWITCH": {
+      "accentColor": "{{appsmith.theme.colors.primaryColor}}",
+      "boxShadow": "none"
+    },
+    "TEXT_INPUT": {
+      "accentColor": "{{appsmith.theme.colors.primaryColor}}",
+      "borderRadius": "{{appsmith.theme.borderRadius.appBorderRadius}}",
+      "boxShadow": "none"
+    }
+  },
+  "disabledWhenInvalid": true,
+  "displayName": "JSON Form",
+  "dynamicBindingPathList": [
+    {
+      "key": "schema.__root_schema__.defaultValue"
+    },
+    {
+      "key": "schema.__root_schema__.borderRadius"
+    },
+    {
+      "key": "schema.__root_schema__.cellBorderRadius"
+    },
+    {
+      "key": "resetButtonStyles.borderRadius"
+    },
+    {
+      "key": "borderRadius"
+    },
+    {
+      "key": "boxShadow"
+    },
+    {
+      "key": "submitButtonStyles.borderRadius"
+    },
+    {
+      "key": "schema.__root_schema__.children.project_work_id.defaultValue"
+    },
+    {
+      "key": "schema.__root_schema__.children.project_work_id.borderRadius"
+    },
+    {
+      "key": "schema.__root_schema__.children.project_work_id.accentColor"
+    },
+    {
+      "key": "schema.__root_schema__.children.description_of_work.defaultValue"
+    },
+    {
+      "key": "schema.__root_schema__.children.description_of_work.borderRadius"
+    },
+    {
+      "key": "schema.__root_schema__.children.description_of_work.accentColor"
+    },
+    {
+      "key": "schema.__root_schema__.children.work_type_id.defaultValue"
+    },
+    {
+      "key": "schema.__root_schema__.children.work_type_id.borderRadius"
+    },
+    {
+      "key": "schema.__root_schema__.children.work_type_id.accentColor"
+    },
+    {
+      "key": "schema.__root_schema__.children.network_area_id.defaultValue"
+    },
+    {
+      "key": "schema.__root_schema__.children.network_area_id.borderRadius"
+    },
+    {
+      "key": "schema.__root_schema__.children.network_area_id.accentColor"
+    },
+    {
+      "key": "schema.__root_schema__.children.work_type_id.options"
+    },
+    {
+      "key": "schema.__root_schema__.children.customField1.borderRadius"
+    },
+    {
+      "key": "schema.__root_schema__.children.customField1.accentColor"
+    },
+    {
+      "key": "schema.__root_schema__.children.customField1.options"
+    },
+    {
+      "key": "schema.__root_schema__.children.customField1.defaultValue"
+    },
+    {
+      "key": "schema.__root_schema__.children.customField2.borderRadius"
+    },
+    {
+      "key": "schema.__root_schema__.children.customField2.accentColor"
+    },
+    {
+      "key": "schema.__root_schema__.children.customField2.options"
+    },
+    {
+      "key": "schema.__root_schema__.children.customField2.defaultValue"
+    },
+    {
+      "key": "schema.__root_schema__.children.network_area_id.options"
+    },
+    {
+      "key": "sourceData"
+    }
+  ],
+  "dynamicHeight": "FIXED",
+  "dynamicPropertyPathList": [
+    {
+      "key": "schema.__root_schema__.children.date_of_birth.defaultValue"
+    },
+    {
+      "key": "borderRadius"
+    },
+    {
+      "key": "schema.__root_schema__.children.is_internal.defaultValue"
+    },
+    {
+      "key": "schema.__root_schema__.children.is_legacy.defaultValue"
+    },
+    {
+      "key": "schema.__root_schema__.children.project_code.isRequired"
+    },
+    {
+      "key": "schema.__root_schema__.children.inception_date.isRequired"
+    },
+    {
+      "key": "schema.__root_schema__.children.inception_date.maxDate"
+    },
+    {
+      "key": "schema.__root_schema__.children.energy_risk_status.isRequired"
+    },
+    {
+      "key": "schema.__root_schema__.children.project_code.isDisabled"
+    },
+    {
+      "key": "sourceData"
+    },
+    {
+      "key": "schema.__root_schema__.children.projected_completion_date.isDisabled"
+    },
+    {
+      "key": "schema.__root_schema__.children.explain_cost_differs_funding.isDisabled"
+    },
+    {
+      "key": "onSubmit"
+    }
+  ],
+  "dynamicTriggerPathList": [
+    {
+      "key": "onSubmit"
+    }
+  ],
+  "fieldLimitExceeded": false,
+  "fixedFooter": true,
+  "hideCard": false,
+  "iconSVG": "/static/media/icon.6bacf7df.svg",
+  "isLoading": false,
+  "isVisible": true,
+  "key": "h9l9ozr8op",
+  "labelTextSize": "0.875rem",
+  "leftColumn": 7,
+  "maxDynamicHeight": 9000,
+  "minDynamicHeight": 4,
+  "onSubmit": "{{ops.insertProjectWork()}}",
+  "originalBottomRow": 90,
+  "originalTopRow": 6,
+  "parentColumnSpace": 16.3125,
+  "parentId": "0",
+  "parentRowSpace": 10,
+  "renderMode": "CANVAS",
+  "resetButtonLabel": "Reset",
+  "resetButtonStyles": {
+    "borderRadius": "{{appsmith.theme.borderRadius.appBorderRadius}}",
+    "boxShadow": "none",
+    "buttonColor": "#041e42",
+    "buttonVariant": "SECONDARY"
+  },
+  "rightColumn": 64,
+  "schema": {
+    "__root_schema__": {
+      "accessor": "__root_schema__",
+      "borderRadius": "{{((sourceData, formData, fieldState) => ((appsmith.theme.borderRadius.appBorderRadius)))(Form_CreateProjectWork.sourceData, Form_CreateProjectWork.formData, Form_CreateProjectWork.fieldState)}}",
+      "boxShadow": "none",
+      "cellBorderRadius": "{{((sourceData, formData, fieldState) => ((appsmith.theme.borderRadius.appBorderRadius)))(Form_CreateProjectWork.sourceData, Form_CreateProjectWork.formData, Form_CreateProjectWork.fieldState)}}",
+      "cellBoxShadow": "none",
+      "children": {
+        "customField1": {
+          "accentColor": "{{((sourceData, formData, fieldState) => ((appsmith.theme.colors.primaryColor)))(Form_CreateProjectWork.sourceData, Form_CreateProjectWork.formData, Form_CreateProjectWork.fieldState)}}",
+          "accessor": "project_type",
+          "borderRadius": "{{((sourceData, formData, fieldState) => ((appsmith.theme.borderRadius.appBorderRadius)))(Form_CreateProjectWork.sourceData, Form_CreateProjectWork.formData, Form_CreateProjectWork.fieldState)}}",
+          "boxShadow": "none",
+          "children": {},
+          "dataType": "string",
+          "defaultValue": "{{((sourceData, formData, fieldState) => (formData.work_type_id))(Form_CreateProjectWork.sourceData, Form_CreateProjectWork.formData, Form_CreateProjectWork.fieldState)}}",
+          "fieldType": "Select",
+          "identifier": "customField1",
+          "isCustomField": true,
+          "isDisabled": true,
+          "isFilterable": false,
+          "isRequired": false,
+          "isVisible": true,
+          "label": "Project Type",
+          "labelTextSize": "0.875rem",
+          "options": "{{options.project_type}}",
+          "originalIdentifier": "customField1",
+          "position": 3,
+          "serverSideFiltering": false,
+          "sourceData": ""
+        },
+        "customField2": {
+          "accentColor": "{{((sourceData, formData, fieldState) => ((appsmith.theme.colors.primaryColor)))(Form_CreateProjectWork.sourceData, Form_CreateProjectWork.formData, Form_CreateProjectWork.fieldState)}}",
+          "accessor": "persistence_factor",
+          "borderRadius": "{{((sourceData, formData, fieldState) => ((appsmith.theme.borderRadius.appBorderRadius)))(Form_CreateProjectWork.sourceData, Form_CreateProjectWork.formData, Form_CreateProjectWork.fieldState)}}",
+          "boxShadow": "none",
+          "children": {},
+          "dataType": "string",
+          "defaultValue": "{{((sourceData, formData, fieldState) => (formData.work_type_id))(Form_CreateProjectWork.sourceData, Form_CreateProjectWork.formData, Form_CreateProjectWork.fieldState)}}",
+          "fieldType": "Select",
+          "identifier": "customField2",
+          "isCustomField": true,
+          "isDisabled": true,
+          "isFilterable": false,
+          "isRequired": false,
+          "isVisible": true,
+          "label": "Persistence Factor",
+          "labelTextSize": "0.875rem",
+          "options": "{{options.persistence_factor}}",
+          "originalIdentifier": "customField2",
+          "position": 4,
+          "serverSideFiltering": false,
+          "sourceData": ""
+        },
+        "description_of_work": {
+          "accentColor": "{{((sourceData, formData, fieldState) => ((appsmith.theme.colors.primaryColor)))(Form_CreateProjectWork.sourceData, Form_CreateProjectWork.formData, Form_CreateProjectWork.fieldState)}}",
+          "accessor": "description_of_work",
+          "borderRadius": "{{((sourceData, formData, fieldState) => ((appsmith.theme.borderRadius.appBorderRadius)))(Form_CreateProjectWork.sourceData, Form_CreateProjectWork.formData, Form_CreateProjectWork.fieldState)}}",
+          "boxShadow": "none",
+          "children": {},
+          "dataType": "string",
+          "defaultValue": "{{((sourceData, formData, fieldState) => (sourceData.description_of_work))(Form_CreateProjectWork.sourceData, Form_CreateProjectWork.formData, Form_CreateProjectWork.fieldState)}}",
+          "fieldType": "Text Input",
+          "iconAlign": "left",
+          "identifier": "description_of_work",
+          "isCustomField": false,
+          "isDisabled": false,
+          "isRequired": true,
+          "isSpellCheck": false,
+          "isVisible": true,
+          "label": "Description of Work",
+          "labelTextSize": "0.875rem",
+          "originalIdentifier": "description_of_work",
+          "position": 1,
+          "sourceData": "March Building lighting upgrades"
+        },
+        "network_area_id": {
+          "accentColor": "{{((sourceData, formData, fieldState) => ((appsmith.theme.colors.primaryColor)))(Form_CreateProjectWork.sourceData, Form_CreateProjectWork.formData, Form_CreateProjectWork.fieldState)}}",
+          "accessor": "network_area_id",
+          "borderRadius": "{{((sourceData, formData, fieldState) => ((appsmith.theme.borderRadius.appBorderRadius)))(Form_CreateProjectWork.sourceData, Form_CreateProjectWork.formData, Form_CreateProjectWork.fieldState)}}",
+          "boxShadow": "none",
+          "children": {},
+          "dataType": "number",
+          "defaultValue": "{{((sourceData, formData, fieldState) => (sourceData.network_area_id))(Form_CreateProjectWork.sourceData, Form_CreateProjectWork.formData, Form_CreateProjectWork.fieldState)}}",
+          "fieldType": "Select",
+          "identifier": "network_area_id",
+          "isCustomField": false,
+          "isDisabled": false,
+          "isFilterable": true,
+          "isRequired": true,
+          "isVisible": true,
+          "label": "Network Area",
+          "labelTextSize": "0.875rem",
+          "options": "{{options.network_area}}",
+          "originalIdentifier": "network_area_id",
+          "position": 5,
+          "serverSideFiltering": false,
+          "sourceData": 4
+        },
+        "project_work_id": {
+          "accentColor": "{{((sourceData, formData, fieldState) => ((appsmith.theme.colors.primaryColor)))(Form_CreateProjectWork.sourceData, Form_CreateProjectWork.formData, Form_CreateProjectWork.fieldState)}}",
+          "accessor": "project_work_id",
+          "borderRadius": "{{((sourceData, formData, fieldState) => ((appsmith.theme.borderRadius.appBorderRadius)))(Form_CreateProjectWork.sourceData, Form_CreateProjectWork.formData, Form_CreateProjectWork.fieldState)}}",
+          "boxShadow": "none",
+          "children": {},
+          "dataType": "number",
+          "defaultValue": "{{((sourceData, formData, fieldState) => (sourceData.project_work_id))(Form_CreateProjectWork.sourceData, Form_CreateProjectWork.formData, Form_CreateProjectWork.fieldState)}}",
+          "fieldType": "Number Input",
+          "iconAlign": "left",
+          "identifier": "project_work_id",
+          "isCustomField": false,
+          "isDisabled": false,
+          "isRequired": false,
+          "isSpellCheck": false,
+          "isVisible": false,
+          "label": "Project Work Id",
+          "labelTextSize": "0.875rem",
+          "originalIdentifier": "project_work_id",
+          "position": 0,
+          "sourceData": 1
+        },
+        "work_type_id": {
+          "accentColor": "{{((sourceData, formData, fieldState) => ((appsmith.theme.colors.primaryColor)))(Form_CreateProjectWork.sourceData, Form_CreateProjectWork.formData, Form_CreateProjectWork.fieldState)}}",
+          "accessor": "work_type_id",
+          "borderRadius": "{{((sourceData, formData, fieldState) => ((appsmith.theme.borderRadius.appBorderRadius)))(Form_CreateProjectWork.sourceData, Form_CreateProjectWork.formData, Form_CreateProjectWork.fieldState)}}",
+          "boxShadow": "none",
+          "children": {},
+          "dataType": "number",
+          "defaultValue": "{{((sourceData, formData, fieldState) => (sourceData.work_type_id))(Form_CreateProjectWork.sourceData, Form_CreateProjectWork.formData, Form_CreateProjectWork.fieldState)}}",
+          "fieldType": "Select",
+          "identifier": "work_type_id",
+          "isCustomField": false,
+          "isDisabled": false,
+          "isFilterable": true,
+          "isRequired": true,
+          "isVisible": true,
+          "label": "Work Type",
+          "labelTextSize": "0.875rem",
+          "options": "{{options.work_type}}",
+          "originalIdentifier": "work_type_id",
+          "position": 2,
+          "serverSideFiltering": false,
+          "sourceData": 106
+        }
+      },
+      "dataType": "object",
+      "defaultValue": "{{((sourceData, formData, fieldState) => (sourceData))(Form_CreateProjectWork.sourceData, Form_CreateProjectWork.formData, Form_CreateProjectWork.fieldState)}}",
+      "fieldType": "Object",
+      "identifier": "__root_schema__",
+      "isCustomField": false,
+      "isDisabled": false,
+      "isRequired": false,
+      "isVisible": true,
+      "label": "",
+      "labelTextSize": "0.875rem",
+      "originalIdentifier": "__root_schema__",
+      "position": -1,
+      "sourceData": {
+        "description_of_work": "March Building lighting upgrades",
+        "network_area_id": 4,
+        "project_work_id": 1,
+        "work_type_id": 106
+      }
+    }
+  },
+  "scrollContents": false,
+  "showReset": true,
+  "sourceData": "{{{}}}",
+  "submitButtonLabel": "Create",
+  "submitButtonStyles": {
+    "borderRadius": "{{appsmith.theme.borderRadius.appBorderRadius}}",
+    "boxShadow": "none",
+    "buttonColor": "#041e42",
+    "buttonVariant": "PRIMARY"
+  },
+  "title": "Add new Project Work",
+  "topRow": 5,
+  "topRowBeforeCollapse": 6,
+  "type": "JSON_FORM_WIDGET",
+  "version": 1,
+  "widgetId": "y5cjzuxnb3",
+  "widgetName": "Form_CreateProjectWork"
+}

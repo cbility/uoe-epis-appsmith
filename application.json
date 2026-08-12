@@ -50,11 +50,11 @@
       "isDefault": false
     },
     {
-      "id": "Projects",
+      "id": "Projects (old)",
       "isDefault": false
     },
     {
-      "id": "CFIs",
+      "id": "CFIs (old)",
       "isDefault": false
     },
     {
@@ -75,6 +75,22 @@
     },
     {
       "id": "Not Implemented",
+      "isDefault": false
+    },
+    {
+      "id": "CFIs",
+      "isDefault": false
+    },
+    {
+      "id": "CFI Details",
+      "isDefault": false
+    },
+    {
+      "id": "Edit Project Work",
+      "isDefault": false
+    },
+    {
+      "id": "Add Project Work",
       "isDefault": false
     }
   ],

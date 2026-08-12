@@ -45,7 +45,7 @@
   "renderMode": "CANVAS",
   "resetFormOnClick": false,
   "responsiveBehavior": "hug",
-  "rightColumn": 33,
+  "rightColumn": 32,
   "text": "Funding Sources",
   "topRow": 44,
   "type": "BUTTON_WIDGET",

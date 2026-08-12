@@ -1,0 +1,41 @@
+select
+	--project_assessment_id,
+	--project_work_id,
+	description_of_work,
+	network_area_name, 
+	--emission_source_id,
+	--cost_category_id,
+	--network_area_id,
+	utility,
+	--utility_category,
+	--baseline_demand_per_annum,
+	--baseline_measurement_type,
+	--stated_baseline_lt_cost,
+	--stated_post_project_lt_cost,
+	--calculation_date,
+	--post_project_demand_per_annum,
+	--post_project_measurement_type,
+	--stated_baseline_lt_ghg_emissions,
+	--stated_post_project_lt_ghg_emissions,
+	--emission_factor_data_source_id,
+	--stated_ghg_emission_data_source,
+	--stated_ghg_emission_data_source_url,
+	--emission_factor_group_id,
+	--stated_ghg_emission_factor_group,
+	--calculated_by_employee_id,
+	calculated_by,
+	expected_annual_demand_savings,
+	expected_annual_cost_savings,
+	expected_annual_ghg_savings,
+	unit
+	--est_savings_start,
+	--est_savings_end,
+	--measured_annual_demand_savings
+from
+	projects.project_assessment_view
+where
+	cfi_no = {{appsmith.store.cfi.cfi_no}}
+{{Table_ProjectWork.selectedRowIndex != -1 ? `AND project_work_id = ${+Table_ProjectWork.selectedRow.project_work_id}` : ""}}
+order by
+	project_work_id,
+	emission_source_id;

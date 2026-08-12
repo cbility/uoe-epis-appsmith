@@ -18,6 +18,10 @@
       {
         "name": "internalWorkScheme",
         "value": "Options_InternalWorkScheme.data?.map(row => ({\n  label: row.internal_work_scheme_name,\n  value: row.internal_work_scheme_name\n}))"
+      },
+      {
+        "name": "projects",
+        "value": "Options_Project.data?.map(row => ({\n  label: row.project,\n  value: row.project_id\n}))"
       }
     ]
   }
