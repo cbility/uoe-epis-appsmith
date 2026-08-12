@@ -5,18 +5,27 @@
   "boxShadow": "none",
   "buttonColor": "#041e42",
   "buttonVariant": "PRIMARY",
-  "disabledWhenInvalid": true,
+  "disabledWhenInvalid": false,
   "dynamicBindingPathList": [
     {
       "key": "borderRadius"
     },
     {
+      "key": "isVisible"
+    },
+    {
       "key": "isDisabled"
+    },
+    {
+      "key": "tooltip"
     }
   ],
   "dynamicPropertyPathList": [
     {
       "key": "isDisabled"
+    },
+    {
+      "key": "isVisible"
     }
   ],
   "dynamicTriggerPathList": [
@@ -27,11 +36,11 @@
   "iconAlign": "left",
   "iconName": "tick-circle",
   "isDefaultClickDisabled": true,
-  "isDisabled": "{{!update_form.isValid}}",
+  "isDisabled": "{{!user.details.can_approve_cfis && !(user.details.employee_id in Select_Approvals.data.map(row => row.approver_employee_id)) }}",
   "isLoading": false,
-  "isVisible": true,
+  "isVisible": "{{!appsmith.store.cfi.cfi_editable}}",
   "key": "z9u10ednte",
-  "leftColumn": 54,
+  "leftColumn": 6,
   "minWidth": 120,
   "mobileBottomRow": 98,
   "mobileLeftColumn": 18,
@@ -49,12 +58,12 @@
   "renderMode": "CANVAS",
   "resetFormOnClick": false,
   "responsiveBehavior": "hug",
-  "rightColumn": 63,
-  "text": "Submit CFI",
-  "tooltip": "Submit the CFI for approval. Once a CFI has been submitted it can no longer be edited. All required fields must be filled to allow submitting the CFI.",
+  "rightColumn": 15,
+  "text": "Approve CFI",
+  "tooltip": "{{descriptions.getApprovalButtonTooltip() }}",
   "topRow": 106,
   "type": "BUTTON_WIDGET",
   "version": 1,
-  "widgetId": "zszkxtj4ex",
-  "widgetName": "Submit_Button"
+  "widgetId": "6fmxide0s5",
+  "widgetName": "Button_Approve"
 }

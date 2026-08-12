@@ -1,5 +1,5 @@
 export default {
-	checkFormNotUpdated () {
+	checkNoUnsavedChanges () {
 		const formData = update_form.formData;
 		const sourceData = update_form.sourceData;
 		console.log(formData);
@@ -11,11 +11,12 @@ export default {
 			if (sourceData[key] === formData[key] || formData[key] === undefined) {
 				continue;
 			} else {
-				const err = `CFI form has been updated - ${key} is different to the saved version. Please either save or reset the form.`;
+				const err = `CFI form has been updated - ${key} is different to the saved version. Please either save or reset the form before submitting.`;
 				showAlert(err, "error");
 				throw new Error(err);
 			}
 		}
+		return true;
 	},
 	calculatePaybackPeriod(total_cost, total_annual_cost_savings) {
 		if (!total_annual_cost_savings) return null;

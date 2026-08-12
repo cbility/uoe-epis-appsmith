@@ -48,7 +48,7 @@
     "section",
     "EditActions1"
   ],
-  "columnUpdatedAt": 1786462888716,
+  "columnUpdatedAt": 1786524082538,
   "columnWidthMap": {
     "commentary": 306,
     "description_of_work": 294,
@@ -174,7 +174,7 @@
   "mobileRightColumn": 53,
   "mobileTopRow": 113,
   "needsErrorInfo": false,
-  "originalBottomRow": 24,
+  "originalBottomRow": 26,
   "originalTopRow": 4,
   "parentColumnSpace": 24.5625,
   "parentId": "58m84her0v",

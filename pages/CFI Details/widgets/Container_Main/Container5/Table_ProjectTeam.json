@@ -39,7 +39,7 @@
     "customColumn2",
     "EditActions1"
   ],
-  "columnUpdatedAt": 1786096317116,
+  "columnUpdatedAt": 1786524082510,
   "columnWidthMap": {
     "commentary": 572,
     "description_of_work": 294,
@@ -153,7 +153,7 @@
   "mobileTopRow": 113,
   "needsErrorInfo": false,
   "originalBottomRow": 24,
-  "originalTopRow": 4,
+  "originalTopRow": 5,
   "parentColumnSpace": 24.5625,
   "parentId": "o14k86j2vx",
   "parentRowSpace": 10,
