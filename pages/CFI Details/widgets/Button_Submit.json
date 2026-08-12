@@ -1,0 +1,72 @@
+{
+  "animateLoading": true,
+  "borderRadius": "{{appsmith.theme.borderRadius.appBorderRadius}}",
+  "bottomRow": 109,
+  "boxShadow": "none",
+  "buttonColor": "#041e42",
+  "buttonVariant": "PRIMARY",
+  "disabledWhenInvalid": true,
+  "dynamicBindingPathList": [
+    {
+      "key": "borderRadius"
+    },
+    {
+      "key": "isDisabled"
+    },
+    {
+      "key": "isVisible"
+    },
+    {
+      "key": "tooltip"
+    }
+  ],
+  "dynamicPropertyPathList": [
+    {
+      "key": "isDisabled"
+    },
+    {
+      "key": "isVisible"
+    },
+    {
+      "key": "onClick"
+    }
+  ],
+  "dynamicTriggerPathList": [
+    {
+      "key": "onClick"
+    }
+  ],
+  "iconAlign": "left",
+  "iconName": "tick-circle",
+  "isDefaultClickDisabled": true,
+  "isDisabled": "{{!update_form.isValid}}",
+  "isLoading": false,
+  "isVisible": "{{appsmith.store.cfi.cfi_editable}}",
+  "key": "z9u10ednte",
+  "leftColumn": 56,
+  "minWidth": 120,
+  "mobileBottomRow": 98,
+  "mobileLeftColumn": 18,
+  "mobileRightColumn": 34,
+  "mobileTopRow": 94,
+  "needsErrorInfo": false,
+  "onClick": "{{ops.checkNoUnsavedChanges() || showModal(Modal_Submit.name)}}",
+  "originalBottomRow": 232,
+  "originalTopRow": 228,
+  "parentColumnSpace": 24.5625,
+  "parentId": "0",
+  "parentRowSpace": 10,
+  "placement": "CENTER",
+  "recaptchaType": "V3",
+  "renderMode": "CANVAS",
+  "resetFormOnClick": false,
+  "responsiveBehavior": "hug",
+  "rightColumn": 64,
+  "text": "Submit CFI",
+  "tooltip": "{{descriptions.getSubmissionButtonTooltip()}}",
+  "topRow": 105,
+  "type": "BUTTON_WIDGET",
+  "version": 1,
+  "widgetId": "zszkxtj4ex",
+  "widgetName": "Button_Submit"
+}

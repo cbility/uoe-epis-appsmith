@@ -1,8 +1,12 @@
 {
   "borderRadius": "0px",
-  "bottomRow": 12,
+  "bottomRow": 16,
   "boxShadow": "none",
-  "dynamicBindingPathList": [],
+  "dynamicBindingPathList": [
+    {
+      "key": "text"
+    }
+  ],
   "dynamicHeight": "FIXED",
   "dynamicTriggerPathList": [],
   "fontFamily": "System Default",
@@ -14,15 +18,15 @@
   "leftColumn": 1,
   "maxDynamicHeight": 9000,
   "minDynamicHeight": 4,
-  "overflow": "NONE",
+  "overflow": "SCROLL",
   "parentColumnSpace": 6.875,
   "parentId": "zi8fjakv8o",
   "parentRowSpace": 10,
   "rightColumn": 63,
-  "text": "Are you sure you want to delete this item?",
+  "text": "Are you sure you want to delete {{data_table.selectedRow.project_code ? data_table.selectedRow.project_code + \": \": \"\"}}{{data_table.selectedRow.energy_project_name}}?",
   "textAlign": "LEFT",
   "textColor": "#231F20",
-  "topRow": 8,
+  "topRow": 6,
   "type": "TEXT_WIDGET",
   "version": 1,
   "widgetId": "48uac29g6e",

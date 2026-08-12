@@ -1,0 +1,16 @@
+{
+  "gitSyncId": "6a60d6b58645f77de1f5ec75_3e1b8847-686f-437a-b0a9-29a21057bbe0",
+  "id": "CFI Details_user",
+  "unpublishedCollection": {
+    "name": "user",
+    "pageId": "CFI Details",
+    "pluginId": "js-plugin",
+    "pluginType": "JS",
+    "variables": [
+      {
+        "name": "details",
+        "value": "null"
+      }
+    ]
+  }
+}

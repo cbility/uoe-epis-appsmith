@@ -1,0 +1,16 @@
+INSERT INTO projects.masterplanning_risk_question_answers (
+	cfi_no,
+	risk_question_id,
+	question_answer,
+	commentary
+)
+VALUES (
+	{{appsmith.store.cfi.cfi_no}},
+	{{Table_MasterplanningRiskAnswer.triggeredRow.risk_question_id}},
+	{{Table_MasterplanningRiskAnswer.triggeredRow.question_answer}},
+	{{Table_MasterplanningRiskAnswer.triggeredRow.commentary}}
+)
+ON CONFLICT (cfi_no, risk_question_id) 
+DO UPDATE SET
+  question_answer = EXCLUDED.question_answer,
+  commentary = EXCLUDED.commentary;

@@ -1,12 +1,12 @@
 {
-  "gitSyncId": "67c81d0c4c2e425beef6a201_f4e013d2-4e0b-4623-9b66-8bd95e3a52f5",
+  "gitSyncId": "6a60d6b58645f77de1f5ec75_74591130-a819-4e84-9cc9-43ff83be55d8",
   "unpublishedPage": {
-    "isHidden": true,
+    "isHidden": false,
     "layouts": [
       {
         "dsl": {
           "backgroundColor": "none",
-          "bottomRow": 1000,
+          "bottomRow": 900,
           "canExtend": true,
           "containerStyle": "none",
           "detachFromLayout": true,

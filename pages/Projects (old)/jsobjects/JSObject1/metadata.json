@@ -1,0 +1,20 @@
+{
+  "gitSyncId": "67c81d0c4c2e425beef6a201_2f0860dc-dd49-4e59-b525-94b1b19920ab",
+  "id": "Projects (old)_JSObject1",
+  "unpublishedCollection": {
+    "name": "JSObject1",
+    "pageId": "Projects (old)",
+    "pluginId": "js-plugin",
+    "pluginType": "JS",
+    "variables": [
+      {
+        "name": "myVar1",
+        "value": "[]"
+      },
+      {
+        "name": "myVar2",
+        "value": "{}"
+      }
+    ]
+  }
+}

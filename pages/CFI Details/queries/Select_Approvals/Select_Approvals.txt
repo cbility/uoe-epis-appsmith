@@ -1,0 +1,4 @@
+select * from projects.cfi_approvals a
+left join projects.employee e on e.employee_id = a.approver_employee_id
+where cfi_no = {{appsmith.store.cfi.cfi_no}}
+order by approval_date desc

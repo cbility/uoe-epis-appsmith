@@ -1,0 +1,52 @@
+{
+  "gitSyncId": "6a60d6b58645f77de1f5ec75_df159a5e-ed18-449b-a160-1021b4cee1df",
+  "id": "CFI Details_options",
+  "unpublishedCollection": {
+    "name": "options",
+    "pageId": "CFI Details",
+    "pluginId": "js-plugin",
+    "pluginType": "JS",
+    "variables": [
+      {
+        "name": "priority",
+        "value": "Options_Priority.data?.map(row => ({\n  label: row.priority_name,\n  value: row.priority_name\n}))"
+      },
+      {
+        "name": "network_area",
+        "value": "Options_NetworkArea.data?.map(row => ({\n  label: row.network_area_name,\n  value: row.network_area_id\n}))"
+      },
+      {
+        "name": "work_type",
+        "value": "Options_WorkType.data?.map(row => ({\n  label: row.work_type_name,\n  value: row.work_type_id\n}))"
+      },
+      {
+        "name": "project_type",
+        "value": "Options_WorkType.data?.map(row => ({\n  label: row.project_type_name,\n  value: row.work_type_id\n}))"
+      },
+      {
+        "name": "persistence_factor",
+        "value": "Options_WorkType.data?.map(row => ({\n  label: row.persistence_factor + \" years\",\n  value: row.work_type_id\n}))"
+      },
+      {
+        "name": "buildings",
+        "value": "Options_Buildings.data?.map(row => ({\n  label: row[\"bl.name\"],\n  value: +row[\"bl.bl_id\"]\n}))"
+      },
+      {
+        "name": "risk_status",
+        "value": "Options_RiskStatus.data?.map(row => ({\n  label: row.internal_risk_status_name,\n  value: row.internal_risk_status_name\n}))"
+      },
+      {
+        "name": "employee",
+        "value": "Options_Employee.data?.map(row => ({\n  label: row.full_name,\n  value: row.employee_id\n}))"
+      },
+      {
+        "name": "employee_department",
+        "value": "Options_Employee.data?.map(row => ({\n  label: row.department,\n  value: row.employee_id\n}))"
+      },
+      {
+        "name": "employee_section",
+        "value": "Options_Employee.data?.map(row => ({\n  label: row.section,\n  value: row.employee_id\n}))"
+      }
+    ]
+  }
+}

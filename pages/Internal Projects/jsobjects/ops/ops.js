@@ -1,4 +1,8 @@
 export default {
+	async loadProjects() {
+		// runs on page load - fixes issue where the auto-population of the project multi select from url parameters does not cause the project select query to filter
+		await Select_Project.run()
+	},
 	async updateProject () {
 		// begin transaction
 		await BEGIN.run();
