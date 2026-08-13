@@ -42,7 +42,9 @@
     "allow_null_net_costs"
   ],
   "columnUpdatedAt": 1786540325522,
-  "columnWidthMap": {},
+  "columnWidthMap": {
+    "actual_or_estimate": 185
+  },
   "compactMode": "SHORT",
   "customIsLoading": false,
   "customIsLoadingValue": "",

@@ -228,7 +228,7 @@
   },
   "renderMode": "CANVAS",
   "responsiveBehavior": "fill",
-  "rightColumn": 63,
+  "rightColumn": 61,
   "searchKey": "",
   "tableData": "{{Select_AppPages.data}}",
   "textColor": "{{appsmith.theme.colors.backgroundColor}}",

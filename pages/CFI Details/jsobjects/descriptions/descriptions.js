@@ -3,12 +3,17 @@ export default {
 	projects: _.zipObject(Descriptions_ProjectsView.data?.map(row => row.column_name), Descriptions_ProjectsView.data.map(row => row.comment)),
 	getApprovalButtonTooltip() {
 		if (Button_Approve.isDisabled) {
-			if (user.details.can_approve_cfis) {
-				// User can approve CFIs but button is disabled, so they must already have approved it
-				return "You already approved this CFI on " + Select_Approvals.data.find(row => row.approver_employee_id = user.details.employee_id).approval_date ?? "a previous date"
+			if (appsmith.store.cfi.cfi_status_name !== "Submitted/In Review") {
+				// CFI is not up for approval
+				return "This CFI has status '" + appsmith.store.cfi.cfi_status_name + "', so cannot be approved";
 			} else {
-				// user can't approve CFIs
-				return "You are logged in as " + user.details.email + ", who is not allowed to approve CFIs"
+				if (user.details.can_approve_cfis) {
+					// User can approve CFIs but button is disabled, so they must already have approved it
+					return "You are logged in as " + user.details.email + " and already approved this CFI on " + Select_Approvals.data.find(row => row.approver_employee_id = user.details.employee_id).approval_date ?? "a previous date"
+				} else {
+					// user can't approve CFIs
+					return "You are logged in as " + user.details.email + ", who is not allowed to approve CFIs"
+				}
 			}
 		} else {
 			// button is enabled
@@ -36,4 +41,3 @@ export default {
 		}
 	}
 }
-		
