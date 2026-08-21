@@ -23,12 +23,12 @@
   "parentId": "zi8fjakv8o",
   "parentRowSpace": 10,
   "rightColumn": 63,
-  "text": "Are you sure you want to delete {{data_table.selectedRow.project_code ? data_table.selectedRow.project_code + \": \": \"\"}}{{data_table.selectedRow.energy_project_name}}?",
+  "text": "Are you sure you want to delete CFI {{data_table.triggeredRow.cfi_version_number}} for project {{data_table.triggeredRow.project_text}}?",
   "textAlign": "LEFT",
   "textColor": "#231F20",
   "topRow": 6,
   "type": "TEXT_WIDGET",
   "version": 1,
-  "widgetId": "48uac29g6e",
-  "widgetName": "Text12"
+  "widgetId": "zh202x1jrn",
+  "widgetName": "Text12Copy"
 }

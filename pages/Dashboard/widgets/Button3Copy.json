@@ -33,7 +33,7 @@
   "mobileRightColumn": 32,
   "mobileTopRow": 20,
   "needsErrorInfo": false,
-  "onClick": "{{navigateTo('Not Implemented', {}, 'SAME_WINDOW');}}",
+  "onClick": "{{navigateTo('CFIs', {}, 'SAME_WINDOW');}}",
   "parentColumnSpace": 23.390625,
   "parentId": "0",
   "parentRowSpace": 10,
