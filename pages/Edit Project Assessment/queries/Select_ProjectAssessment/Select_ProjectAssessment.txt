@@ -1,0 +1,36 @@
+select
+	a.project_work_id,
+	a.project_assessment_id,
+	a.emission_source_id,
+	a.baseline_demand_per_annum,
+	a.baseline_measurement_type,
+	a.stated_baseline_lt_cost,
+	a.stated_post_project_lt_cost,
+	a.calculation_date,
+	a.post_project_demand_per_annum,
+	a.post_project_measurement_type,
+	a.stated_baseline_lt_ghg_emissions,
+	a.stated_post_project_lt_ghg_emissions,
+	a.emission_factor_data_source_id,
+	a.calculated_by_employee_id,
+	a.emission_factor_group_id,
+	a.cost_category_id,
+	w.description_of_work
+	-- w.cfi_no,
+	-- w.work_type_id,
+	-- w.network_area_id,
+	-- w.consultancy_cost,
+	-- w.contingency_cost,
+	-- w.equipment_cost,
+	-- w.labour_cost,
+	-- w.materials_cost,
+	-- w.unspecified_cost,
+	-- w.total_cost,
+	-- w.legacy_funding_source
+from
+	projects.project_assessment a
+left join
+	projects.project_work w
+		using (project_work_id)
+where
+	a.project_assessment_id = {{appsmith.store.projectAssessment.project_assessment_id}};

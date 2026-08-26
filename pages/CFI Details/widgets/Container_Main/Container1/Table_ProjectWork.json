@@ -284,7 +284,7 @@
       "label": "Edit",
       "labelColor": "#FFFFFF",
       "notation": "standard",
-      "onClick": "{{storeValue(\"projectWork\", currentRow).then(navigateTo(\"Edit Project Work\"))}}",
+      "onClick": "{{storeValue(\"projectWork\", Table_ProjectWork.triggeredRow).then(navigateTo(\"Edit Project Work\"))}}",
       "originalId": "customColumn1",
       "sticky": "right",
       "textSize": "0.875rem",

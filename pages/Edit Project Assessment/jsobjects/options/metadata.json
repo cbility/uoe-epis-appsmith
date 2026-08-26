@@ -1,0 +1,68 @@
+{
+  "gitSyncId": "6a60d6b58645f77de1f5ec75_3ac89e87-af4e-4891-a116-464d2b3947f5",
+  "id": "Edit Project Assessment_options",
+  "unpublishedCollection": {
+    "name": "options",
+    "pageId": "Edit Project Assessment",
+    "pluginId": "js-plugin",
+    "pluginType": "JS",
+    "variables": [
+      {
+        "name": "priority",
+        "value": "Options_Priority.data?.map(row => ({\n  label: row.priority_name,\n  value: row.priority_name\n}))"
+      },
+      {
+        "name": "network_area",
+        "value": "Options_NetworkArea.data?.map(row => ({\n  label: row.network_area_name,\n  value: row.network_area_id\n}))"
+      },
+      {
+        "name": "utility",
+        "value": "Options_Utility.data?.map(row => ({\n  label: row.emission_source_name,\n  value: row.emission_source_id\n}))"
+      },
+      {
+        "name": "work_type",
+        "value": "Options_WorkType.data?.map(row => ({\n  label: row.work_type_name,\n  value: row.work_type_id\n}))"
+      },
+      {
+        "name": "work_type_source",
+        "value": "Options_WorkType.data?.map(row => ({\n  label: row.work_type_source,\n  value: row.work_type_source\n}))"
+      },
+      {
+        "name": "work_type_year",
+        "value": "Options_WorkType.data?.map(row => ({\n  label: row.work_type_year,\n  value: row.work_type_year\n}))"
+      },
+      {
+        "name": "project_type",
+        "value": "Options_WorkType.data?.map(row => ({\n  label: row.project_type_name,\n  value: row.work_type_id\n}))"
+      },
+      {
+        "name": "persistence_factor",
+        "value": "Options_WorkType.data?.map(row => ({\n  label: row.persistence_factor + \" years\",\n  value: row.work_type_id\n}))"
+      },
+      {
+        "name": "buildings",
+        "value": "Options_Buildings.data?.map(row => ({\n  label: row[\"bl.name\"],\n  value: +row[\"bl.bl_id\"]\n}))"
+      },
+      {
+        "name": "measurement_type",
+        "value": "[{\n  value: \"Measurement\",\n  label: \"Measurement\"\n}, {\n  \"value\": \"Estimate\",\n  label: \"Estimate\"\n}]"
+      },
+      {
+        "name": "employee",
+        "value": "Options_Employee.data?.map(row => ({\n  label: row.full_name,\n  value: row.employee_id\n}))"
+      },
+      {
+        "name": "emission_factor_data_source",
+        "value": "Options_EmissionFactorSource.data?.map(row => ({\n  label: row.data_source_name,\n  value: row.emission_factor_data_source_id\n}))"
+      },
+      {
+        "name": "emission_factor_group",
+        "value": "Options_EmissionFactorGroup.data?.map(row => ({\n  label: row.emission_factor_group_name,\n  value: row.emission_factor_group_id\n}))"
+      },
+      {
+        "name": "cost_category",
+        "value": "Options_CostCategory.data?.map(row => ({\n  label: row.cost_category,\n  value: row.cost_category_id\n}))"
+      }
+    ]
+  }
+}

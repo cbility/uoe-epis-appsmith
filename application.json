@@ -92,6 +92,10 @@
     {
       "id": "Add Project Work",
       "isDefault": false
+    },
+    {
+      "id": "Edit Project Assessment",
+      "isDefault": false
     }
   ],
   "unpublishedAppLayout": {
