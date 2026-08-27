@@ -6,6 +6,19 @@
     "pageId": "Edit Project Assessment",
     "pluginId": "js-plugin",
     "pluginType": "JS",
-    "variables": []
+    "variables": [
+      {
+        "name": "assessmentEstimates",
+        "value": "{}"
+      },
+      {
+        "name": "annualBaselineDemandGraph",
+        "value": "[]"
+      },
+      {
+        "name": "annualPostprojectDemandGraph",
+        "value": "[]"
+      }
+    ]
   }
 }

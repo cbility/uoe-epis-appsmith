@@ -1,7 +1,7 @@
 {
   "animateLoading": true,
   "borderRadius": "{{appsmith.theme.borderRadius.appBorderRadius}}",
-  "bottomRow": 114,
+  "bottomRow": 14,
   "dynamicBindingPathList": [
     {
       "key": "truncateButtonColor"
@@ -11,9 +11,6 @@
     },
     {
       "key": "borderRadius"
-    },
-    {
-      "key": "text"
     }
   ],
   "dynamicHeight": "AUTO_HEIGHT",
@@ -23,33 +20,31 @@
   "fontStyle": "",
   "isLoading": false,
   "isVisible": true,
-  "key": "3slg4dox50",
-  "leftColumn": 58,
+  "key": "ap75pk1q7u",
+  "leftColumn": 2,
   "maxDynamicHeight": 9000,
   "minDynamicHeight": 4,
   "minWidth": 450,
-  "mobileBottomRow": 48,
-  "mobileLeftColumn": 47,
-  "mobileRightColumn": 63,
-  "mobileTopRow": 44,
+  "mobileBottomRow": 5,
+  "mobileLeftColumn": 1,
+  "mobileRightColumn": 41,
+  "mobileTopRow": 1,
   "needsErrorInfo": false,
-  "originalBottomRow": 110,
-  "originalTopRow": 106,
+  "originalBottomRow": 14,
+  "originalTopRow": 7,
   "overflow": "NONE",
-  "parentColumnSpace": 24.0625,
-  "parentId": "0",
-  "parentRowSpace": 10,
+  "parentId": "zwx7xv99wy",
   "renderMode": "CANVAS",
   "responsiveBehavior": "fill",
-  "rightColumn": 64,
+  "rightColumn": 60,
   "shouldTruncate": false,
-  "text": "{{Form_UpdateEstimates.formData.stated_baseline_lt_ghg_emissions?.toLocaleString(\"en-GB\", {maximumFractionDigits: 2}) ?? 0}} TCO2e",
+  "text": "Are you sure you want to overwrite the manually entered figures in the project assessment calculation with automatically calculated figures?",
   "textAlign": "LEFT",
   "textColor": "#231F20",
-  "topRow": 109,
+  "topRow": 7,
   "truncateButtonColor": "{{appsmith.theme.colors.primaryColor}}",
   "type": "TEXT_WIDGET",
   "version": 1,
-  "widgetId": "x6pkh86vfh",
-  "widgetName": "Text15Copy2"
+  "widgetId": "e5389274t5",
+  "widgetName": "Text13"
 }

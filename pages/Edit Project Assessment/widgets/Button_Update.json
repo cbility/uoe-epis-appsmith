@@ -1,10 +1,9 @@
 {
   "animateLoading": true,
   "borderRadius": "{{appsmith.theme.borderRadius.appBorderRadius}}",
-  "bottomRow": 21,
+  "bottomRow": 91,
   "boxShadow": "none",
   "buttonColor": "#041e42",
-  "buttonStyle": "PRIMARY_BUTTON",
   "buttonVariant": "PRIMARY",
   "disabledWhenInvalid": false,
   "dynamicBindingPathList": [
@@ -12,39 +11,32 @@
       "key": "borderRadius"
     }
   ],
-  "dynamicPropertyPathList": [],
-  "dynamicTriggerPathList": [
-    {
-      "key": "onClick"
-    }
-  ],
+  "dynamicTriggerPathList": [],
   "isDefaultClickDisabled": true,
   "isDisabled": false,
   "isLoading": false,
   "isVisible": true,
-  "key": "vz6msuutq0",
-  "leftColumn": 47,
+  "key": "cixockdd6i",
+  "leftColumn": 57,
   "minWidth": 120,
-  "mobileBottomRow": 22,
-  "mobileLeftColumn": 47,
-  "mobileRightColumn": 63,
-  "mobileTopRow": 18,
+  "mobileBottomRow": 92,
+  "mobileLeftColumn": 48,
+  "mobileRightColumn": 64,
+  "mobileTopRow": 88,
   "needsErrorInfo": false,
-  "onClick": "{{Delete_ProjectWork.run()}}",
-  "originalBottomRow": 21,
-  "originalTopRow": 17,
-  "parentId": "zwx7xv99wy",
+  "parentColumnSpace": 24.0625,
+  "parentId": "0",
+  "parentRowSpace": 10,
   "placement": "CENTER",
   "recaptchaType": "V3",
   "renderMode": "CANVAS",
   "resetFormOnClick": false,
   "responsiveBehavior": "hug",
-  "rightColumn": 63,
-  "text": "Confirm",
-  "tooltip": "Confirm and delete the record.",
-  "topRow": 17,
+  "rightColumn": 64,
+  "text": "Update",
+  "topRow": 87,
   "type": "BUTTON_WIDGET",
   "version": 1,
-  "widgetId": "w44b9l0z1b",
-  "widgetName": "Button_ConfirmDelete"
+  "widgetId": "0gllia34cx",
+  "widgetName": "Button_Update"
 }

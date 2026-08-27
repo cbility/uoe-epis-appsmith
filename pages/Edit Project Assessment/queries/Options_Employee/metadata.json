@@ -25,7 +25,7 @@
     "dynamicBindingPathList": [],
     "name": "Options_Employee",
     "pageId": "Edit Project Assessment",
-    "runBehaviour": "MANUAL",
-    "userSetOnLoad": false
+    "runBehaviour": "AUTOMATIC",
+    "userSetOnLoad": true
   }
 }

@@ -23,7 +23,7 @@
   "parentId": "zi8fjakv8o",
   "parentRowSpace": 10,
   "rightColumn": 63,
-  "text": "Are you sure you want to delete the record for project work {{appsmith.store.projectWork.description_of_work}}?",
+  "text": "Are you sure you want to delete the assessment for {{appsmith.store.projectAssessment.description_of_work}} | {{appsmith.store.projectAssessment.utility}}?",
   "textAlign": "LEFT",
   "textColor": "#231F20",
   "topRow": 6,

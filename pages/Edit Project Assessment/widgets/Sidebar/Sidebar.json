@@ -4,13 +4,13 @@
   "borderColor": "#E0DEDE",
   "borderRadius": "0px",
   "borderWidth": "1",
-  "bottomRow": 77,
+  "bottomRow": 91,
   "boxShadow": "none",
   "children": [
     {
       "accentColor": "{{appsmith.theme.colors.primaryColor}}",
       "borderRadius": "{{appsmith.theme.borderRadius.appBorderRadius}}",
-      "bottomRow": 1110,
+      "bottomRow": 910,
       "boxShadow": "none",
       "canExtend": false,
       "containerStyle": "none",
@@ -62,7 +62,7 @@
   "parentId": "0",
   "parentRowSpace": 10,
   "renderMode": "CANVAS",
-  "rightColumn": 2,
+  "rightColumn": 6,
   "searchTags": [
     "div",
     "parent",

@@ -1,7 +1,7 @@
 {
   "animateLoading": true,
   "borderRadius": "{{appsmith.theme.borderRadius.appBorderRadius}}",
-  "bottomRow": 130,
+  "bottomRow": 43,
   "dynamicBindingPathList": [
     {
       "key": "truncateButtonColor"
@@ -24,7 +24,7 @@
   "isLoading": false,
   "isVisible": true,
   "key": "3slg4dox50",
-  "leftColumn": 58,
+  "leftColumn": 57,
   "maxDynamicHeight": 9000,
   "minDynamicHeight": 4,
   "minWidth": 450,
@@ -33,23 +33,23 @@
   "mobileRightColumn": 63,
   "mobileTopRow": 44,
   "needsErrorInfo": false,
-  "originalBottomRow": 125,
-  "originalTopRow": 121,
+  "originalBottomRow": 43,
+  "originalTopRow": 39,
   "overflow": "NONE",
   "parentColumnSpace": 24.0625,
-  "parentId": "0",
+  "parentId": "wv2fx5f4el",
   "parentRowSpace": 10,
   "renderMode": "CANVAS",
   "responsiveBehavior": "fill",
   "rightColumn": 64,
   "shouldTruncate": false,
-  "text": "{{Form_UpdateEstimates.formData.stated_post_project_lt_ghg_emissions?.toLocaleString(\"en-GB\", {maximumFractionDigits: 2}) ?? 0}} TCO2e",
+  "text": "{{Form_UpdateProjectAssessment.formData.post_project_demand_per_annum?.toLocaleString(\"en-GB\", {maximumFractionDigits: 2}) ?? 0}} {{appsmith.store.projectAssessment.unit}}",
   "textAlign": "LEFT",
   "textColor": "#231F20",
-  "topRow": 126,
+  "topRow": 39,
   "truncateButtonColor": "{{appsmith.theme.colors.primaryColor}}",
   "type": "TEXT_WIDGET",
   "version": 1,
-  "widgetId": "xmd8ctu7p4",
-  "widgetName": "Text15Copy2Copy1"
+  "widgetId": "y8j3qt3fnj",
+  "widgetName": "Text15Copy1"
 }

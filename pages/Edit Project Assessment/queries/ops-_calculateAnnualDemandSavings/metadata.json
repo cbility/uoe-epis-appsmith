@@ -1,16 +1,25 @@
 {
-  "gitSyncId": "6a60d6b58645f77de1f5ec75_7713d573-111a-4bde-bde6-712b2bf5f821",
-  "id": "Edit Project Assessment_ops.updateProjectWork",
+  "gitSyncId": "6a60d6b58645f77de1f5ec75_cda5c280-2cd3-4001-a7d0-919ab8c2c1e9",
+  "id": "Edit Project Assessment_ops._calculateAnnualDemandSavings",
   "pluginId": "js-plugin",
   "pluginType": "JS",
   "unpublishedAction": {
     "actionConfiguration": {
       "encodeParamsToggle": true,
-      "jsArguments": [],
+      "jsArguments": [
+        {
+          "name": "startDate"
+        },
+        {
+          "name": "persistenceFactor"
+        },
+        {
+          "name": "annualDemand"
+        }
+      ],
       "paginationType": "NONE",
       "timeoutInMillisecond": 10000
     },
-    "clientSideExecution": true,
     "collectionId": "Edit Project Assessment_ops",
     "confirmBeforeExecute": false,
     "datasource": {
@@ -23,8 +32,8 @@
         "key": "body"
       }
     ],
-    "fullyQualifiedName": "ops.updateProjectWork",
-    "name": "updateProjectWork",
+    "fullyQualifiedName": "ops._calculateAnnualDemandSavings",
+    "name": "_calculateAnnualDemandSavings",
     "pageId": "Edit Project Assessment",
     "runBehaviour": "MANUAL",
     "userSetOnLoad": false

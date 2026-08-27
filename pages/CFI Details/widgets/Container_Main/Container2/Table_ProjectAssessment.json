@@ -39,14 +39,16 @@
     "expected_annual_demand_savings",
     "expected_annual_ghg_savings",
     "calculated_by",
-    "unit",
     "project_assessment_id",
+    "persistence_factor",
+    "unit",
     "customColumn1"
   ],
-  "columnUpdatedAt": 1787739004437,
+  "columnUpdatedAt": 1787846978270,
   "columnWidthMap": {
     "description_of_work": 294,
     "est_savings_end": 252,
+    "est_savings_start": 167,
     "expected_annual_cost_savings": 252,
     "expected_annual_demand_savings": 281,
     "expected_annual_ghg_savings": 319.625,
@@ -97,9 +99,6 @@
       "key": "primaryColumns.calculated_by.computedValue"
     },
     {
-      "key": "primaryColumns.unit.computedValue"
-    },
-    {
       "key": "primaryColumns.customColumn1.borderRadius"
     },
     {
@@ -110,6 +109,12 @@
     },
     {
       "key": "primaryColumns.project_assessment_id.computedValue"
+    },
+    {
+      "key": "primaryColumns.persistence_factor.computedValue"
+    },
+    {
+      "key": "primaryColumns.unit.computedValue"
     }
   ],
   "dynamicPropertyPathList": [
@@ -209,7 +214,7 @@
       "isCellEditable": false,
       "isCellVisible": true,
       "isDerived": true,
-      "isDisabled": "{{(() => { const tableData = Table_ProjectAssessment.processedTableData || []; return tableData.length > 0 ? tableData.map((currentRow, currentIndex) => (!appsmith.store.cfi.cfi_editable)) : !appsmith.store.cfi.cfi_editable })()}}",
+      "isDisabled": "{{(() => { const tableData = Table_ProjectAssessment.processedTableData || []; return tableData.length > 0 ? tableData.map((currentRow, currentIndex) => (!!appsmith.store.cfi.cfi_editable)) : !!appsmith.store.cfi.cfi_editable })()}}",
       "isDiscardVisible": true,
       "isEditable": false,
       "isSaveVisible": true,
@@ -217,7 +222,7 @@
       "label": "Edit",
       "labelColor": "#FFFFFF",
       "notation": "standard",
-      "onClick": "{{storeValue(\"projectAssessment\", Table_ProjectAssessment.triggeredRow).then(navigateTo(\"Edit Project Assessment\"))}}",
+      "onClick": "{{storeValue(\"projectAssessment\", Table_ProjectAssessment.triggeredRow).then(storeValue(\"projectedCompletion\", Select_CFI.data[0].projected_completion_date )).then(navigateTo(\"Edit Project Assessment\"))}}",
       "originalId": "customColumn1",
       "sticky": "right",
       "textSize": "0.875rem",
@@ -381,6 +386,40 @@
       "verticalAlignment": "CENTER",
       "width": 150
     },
+    "persistence_factor": {
+      "alias": "persistence_factor",
+      "allowCellWrapping": false,
+      "allowSameOptionsInNewRow": true,
+      "cellBackground": "",
+      "columnType": "number",
+      "computedValue": "{{(() => { const tableData = Table_ProjectAssessment.processedTableData || []; return tableData.length > 0 ? tableData.map((currentRow, currentIndex) => (currentRow[\"persistence_factor\"])) : persistence_factor })()}}",
+      "currencyCode": "USD",
+      "decimals": 0,
+      "enableFilter": true,
+      "enableSort": true,
+      "fontStyle": "",
+      "horizontalAlignment": "LEFT",
+      "id": "persistence_factor",
+      "index": 9,
+      "isCellEditable": false,
+      "isCellVisible": true,
+      "isDerived": false,
+      "isDisabled": false,
+      "isDiscardVisible": true,
+      "isEditable": false,
+      "isSaveVisible": true,
+      "isVisible": false,
+      "label": "persistence_factor",
+      "notation": "standard",
+      "originalId": "persistence_factor",
+      "sticky": "",
+      "textColor": "",
+      "textSize": "0.875rem",
+      "thousandSeparator": true,
+      "validation": {},
+      "verticalAlignment": "CENTER",
+      "width": 150
+    },
     "project_assessment_id": {
       "alias": "project_assessment_id",
       "allowCellWrapping": false,
@@ -419,15 +458,17 @@
       "alias": "unit",
       "allowCellWrapping": false,
       "allowSameOptionsInNewRow": true,
+      "cellBackground": "",
       "columnType": "text",
       "computedValue": "{{(() => { const tableData = Table_ProjectAssessment.processedTableData || []; return tableData.length > 0 ? tableData.map((currentRow, currentIndex) => (currentRow[\"unit\"])) : unit })()}}",
       "currencyCode": "USD",
       "decimals": 0,
       "enableFilter": true,
       "enableSort": true,
+      "fontStyle": "",
       "horizontalAlignment": "LEFT",
       "id": "unit",
-      "index": 7,
+      "index": 8,
       "isCellEditable": false,
       "isCellVisible": true,
       "isDerived": false,
@@ -435,11 +476,12 @@
       "isDiscardVisible": true,
       "isEditable": false,
       "isSaveVisible": true,
-      "isVisible": false,
+      "isVisible": true,
       "label": "unit",
       "notation": "standard",
       "originalId": "unit",
       "sticky": "",
+      "textColor": "",
       "textSize": "0.875rem",
       "thousandSeparator": true,
       "validation": {},

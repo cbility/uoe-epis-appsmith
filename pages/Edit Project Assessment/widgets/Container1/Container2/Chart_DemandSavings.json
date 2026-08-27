@@ -3,19 +3,21 @@
   "allowScroll": false,
   "animateLoading": true,
   "borderRadius": "{{appsmith.theme.borderRadius.appBorderRadius}}",
-  "bottomRow": 242,
+  "bottomRow": 25,
+  "bottomRowBeforeCollapse": 30,
   "boxShadow": "{{appsmith.theme.boxShadow.appBoxShadow}}",
   "chartData": {
     "3bgqngk3tz": {
-      "data": "[\n  {\n    \"x\": \"Product1\",\n    \"y\": 20000\n  },\n  {\n    \"x\": \"Product2\",\n    \"y\": 22000\n  },\n  {\n    \"x\": \"Product3\",\n    \"y\": 32000\n  }\n]",
-      "seriesName": "2023"
+      "color": "#041e42",
+      "data": "{{ops.annualBaselineDemandGraph}}",
+      "seriesName": "Baseline Demand"
     },
     "x1et8kshm3": {
-      "data": "[\n  {\n    \"x\": \"Product1\",\n    \"y\": 20000\n  },\n  {\n    \"x\": \"Product2\",\n    \"y\": 22000\n  },\n  {\n    \"x\": \"Product3\",\n    \"y\": 32000\n  }\n] ",
-      "seriesName": ""
+      "data": "{{ops.annualPostprojectDemandGraph}}",
+      "seriesName": "Post-Project Demand"
     }
   },
-  "chartName": "Sales Report",
+  "chartName": "",
   "chartType": "COLUMN_CHART",
   "customEChartConfig": "{{\n{\n  \"dataset\": {\n    \"source\": [\n      [\n        \"Day\",\n        \"Baidu\",\n        \"Google\",\n        \"Bing\"\n      ],\n      [\n        \"Mon\",\n        620,\n        120,\n        60\n      ],\n      [\n        \"Tue\",\n        732,\n        132,\n        72\n      ],\n      [\n        \"Wed\",\n        701,\n        101,\n        71\n      ],\n      [\n        \"Thu\",\n        734,\n        134,\n        74\n      ],\n      [\n        \"Fri\",\n        1090,\n        290,\n        190\n      ],\n      [\n        \"Sat\",\n        1130,\n        230,\n        130\n      ],\n      [\n        \"Sun\",\n        1120,\n        220,\n        110\n      ]\n    ]\n  },\n  \"tooltip\": {\n    \"trigger\": \"axis\",\n    \"axisPointer\": {\n      \"type\": \"shadow\"\n    }\n  },\n  \"title\": {\n    \"text\": \"Search Engine Usage\",\n    \"left\": \"center\",\n    \"textStyle\": {\n      \"width\": 200,\n      \"overflow\": \"truncate\"\n    }\n  },\n  \"legend\": {\n    \"top\": 40,\n    \"type\": \"scroll\"\n  },\n  \"grid\": {\n    \"left\": 15,\n    \"right\": 15,\n    \"bottom\": 30,\n    \"top\": 100,\n    \"containLabel\": true\n  },\n  \"xAxis\": [\n    {\n      \"type\": \"category\"\n    }\n  ],\n  \"yAxis\": [\n    {\n      \"type\": \"value\"\n    }\n  ],\n  \"series\": [\n    {\n      \"type\": \"bar\",\n      \"stack\": \"Search Engine\"\n    },\n    {\n      \"type\": \"bar\",\n      \"stack\": \"Search Engine\"\n    },\n    {\n      \"type\": \"bar\",\n      \"stack\": \"Search Engine\"\n    }\n  ]\n}\n}}",
   "customFusionChartConfig": {
@@ -80,13 +82,30 @@
     },
     {
       "key": "fontFamily"
+    },
+    {
+      "key": "isVisible"
+    },
+    {
+      "key": "chartData.3bgqngk3tz.data"
+    },
+    {
+      "key": "chartData.x1et8kshm3.data"
+    },
+    {
+      "key": "yAxisName"
+    }
+  ],
+  "dynamicPropertyPathList": [
+    {
+      "key": "isVisible"
     }
   ],
   "dynamicTriggerPathList": [],
   "flexVerticalAlignment": "start",
   "fontFamily": "{{appsmith.theme.fontFamily.appFont}}",
   "isLoading": false,
-  "isVisible": true,
+  "isVisible": "{{!Form_UpdateEstimates.formData.manual_calculation}}",
   "key": "4eeia0gudo",
   "labelOrientation": "auto",
   "leftColumn": 0,
@@ -96,20 +115,22 @@
   "mobileRightColumn": 23,
   "mobileTopRow": 93,
   "needsErrorInfo": true,
-  "originalBottomRow": 242,
-  "originalTopRow": 210,
+  "originalBottomRow": 30,
+  "originalTopRow": 0,
   "parentColumnSpace": 24.0625,
-  "parentId": "0",
+  "parentId": "fpni3h7hs1",
   "parentRowSpace": 10,
   "renderMode": "CANVAS",
   "responsiveBehavior": "fill",
-  "rightColumn": 64,
+  "rightColumn": 63,
+  "setAdaptiveYMin": false,
   "showDataPointLabel": false,
-  "topRow": 210,
+  "topRow": 0,
+  "topRowBeforeCollapse": 0,
   "type": "CHART_WIDGET",
   "version": 1,
-  "widgetId": "b0ehoptfki",
+  "widgetId": "epkoufs4yf",
   "widgetName": "Chart_DemandSavings",
-  "xAxisName": "Product Line",
-  "yAxisName": "Revenue($)"
+  "xAxisName": "",
+  "yAxisName": "{{appsmith.store.projectAssessment.unit}}"
 }

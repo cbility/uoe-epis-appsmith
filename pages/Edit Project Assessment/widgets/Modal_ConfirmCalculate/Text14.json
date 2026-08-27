@@ -1,7 +1,7 @@
 {
   "animateLoading": true,
   "borderRadius": "{{appsmith.theme.borderRadius.appBorderRadius}}",
-  "bottomRow": 122,
+  "bottomRow": 5,
   "dynamicBindingPathList": [
     {
       "key": "truncateButtonColor"
@@ -11,45 +11,42 @@
     },
     {
       "key": "borderRadius"
-    },
-    {
-      "key": "text"
     }
   ],
   "dynamicHeight": "AUTO_HEIGHT",
   "dynamicTriggerPathList": [],
   "fontFamily": "{{appsmith.theme.fontFamily.appFont}}",
-  "fontSize": "1rem",
-  "fontStyle": "",
+  "fontSize": "1.25rem",
+  "fontStyle": "BOLD",
   "isLoading": false,
   "isVisible": true,
-  "key": "3slg4dox50",
-  "leftColumn": 58,
+  "key": "ap75pk1q7u",
+  "leftColumn": 1,
   "maxDynamicHeight": 9000,
   "minDynamicHeight": 4,
   "minWidth": 450,
-  "mobileBottomRow": 48,
-  "mobileLeftColumn": 47,
-  "mobileRightColumn": 63,
-  "mobileTopRow": 44,
+  "mobileBottomRow": 5,
+  "mobileLeftColumn": 1,
+  "mobileRightColumn": 17,
+  "mobileTopRow": 1,
   "needsErrorInfo": false,
-  "originalBottomRow": 117,
-  "originalTopRow": 113,
+  "originalBottomRow": 9,
+  "originalTopRow": 1,
   "overflow": "NONE",
-  "parentColumnSpace": 24.0625,
-  "parentId": "0",
+  "parentColumnSpace": 6.9375,
+  "parentId": "zwx7xv99wy",
   "parentRowSpace": 10,
   "renderMode": "CANVAS",
   "responsiveBehavior": "fill",
-  "rightColumn": 64,
+  "rightColumn": 62,
   "shouldTruncate": false,
-  "text": "£{{Form_UpdateEstimates.formData.stated_post_project_lt_cost?.toLocaleString(\"en-GB\", {maximumFractionDigits: 2}) ?? 0}}",
+  "text": "Overwrite Manual Calculation",
   "textAlign": "LEFT",
   "textColor": "#231F20",
-  "topRow": 117,
+  "topRow": 1,
   "truncateButtonColor": "{{appsmith.theme.colors.primaryColor}}",
   "type": "TEXT_WIDGET",
   "version": 1,
-  "widgetId": "4owkppoc5q",
-  "widgetName": "Text15Copy2Copy"
+  "widgetId": "xqn6oeeqbe",
+  "widgetName": "Text14"
 }

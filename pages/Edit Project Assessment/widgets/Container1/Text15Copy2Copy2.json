@@ -1,7 +1,7 @@
 {
   "animateLoading": true,
   "borderRadius": "{{appsmith.theme.borderRadius.appBorderRadius}}",
-  "bottomRow": 34,
+  "bottomRow": 147,
   "dynamicBindingPathList": [
     {
       "key": "truncateButtonColor"
@@ -24,7 +24,7 @@
   "isLoading": false,
   "isVisible": true,
   "key": "3slg4dox50",
-  "leftColumn": 58,
+  "leftColumn": 57,
   "maxDynamicHeight": 9000,
   "minDynamicHeight": 4,
   "minWidth": 450,
@@ -33,23 +33,23 @@
   "mobileRightColumn": 63,
   "mobileTopRow": 44,
   "needsErrorInfo": false,
-  "originalBottomRow": 33,
-  "originalTopRow": 29,
+  "originalBottomRow": 145,
+  "originalTopRow": 141,
   "overflow": "NONE",
   "parentColumnSpace": 24.0625,
-  "parentId": "0",
+  "parentId": "wv2fx5f4el",
   "parentRowSpace": 10,
   "renderMode": "CANVAS",
   "responsiveBehavior": "fill",
   "rightColumn": 64,
   "shouldTruncate": false,
-  "text": "{{Form_UpdateProjectAssessment.formData.baseline_demand_per_annum?.toLocaleString(\"en-GB\", {maximumFractionDigits: 2}) ?? 0}} kWh",
+  "text": "£{{Form_UpdateEstimates.formData.stated_post_project_lt_cost?.toLocaleString(\"en-GB\", {maximumFractionDigits: 2}) ?? 0}}",
   "textAlign": "LEFT",
   "textColor": "#231F20",
-  "topRow": 29,
+  "topRow": 143,
   "truncateButtonColor": "{{appsmith.theme.colors.primaryColor}}",
   "type": "TEXT_WIDGET",
   "version": 1,
-  "widgetId": "iotv4v5i36",
-  "widgetName": "Text15"
+  "widgetId": "er6nh3lnru",
+  "widgetName": "Text15Copy2Copy2"
 }

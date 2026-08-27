@@ -1,9 +1,100 @@
 export default {
-	async updateProjectWork () {
+	assessmentEstimates: {},
+	annualBaselineDemandGraph: [],
+	annualPostprojectDemandGraph: [],
+
+
+	async loadAssessmentEstimates() {
+		const assessment = await Select_ProjectAssessment.run();
+		this.assessmentEstimates = assessment[0];
+	},
+	checkProjectedCompletionDate() {
+		if (appsmith.store.projectedCompletion == null) {
+			showAlert("The Projected Completion date is not yet set for this project. This means automatic calculation of costs and GHG emissions cannot proceed. To use automatic calculation, please go back and set the completion date first.", "warning");
+		}
+	},
+
+	_calculateAnnualDemandSavings(startDate, persistenceFactor, annualDemand) {
+		if (!(startDate instanceof Date)) throw new Error("startDate must be a date");
+		if (typeof persistenceFactor !== "number") throw new Error("persistenceFactor must be a number");
+		if (typeof annualDemand !== "number") throw new Error("annualDemand must be a number");
+
+		const msPerDay = 86400000;
+		const durationDays = Math.floor(persistenceFactor * 365.25);
+		const startMs = Date.UTC(startDate.getUTCFullYear(), startDate.getUTCMonth(), startDate.getUTCDate());
+		const endMs = startMs + durationDays * msPerDay;
+		const dailyDemand = annualDemand / 365.25;
+		const result = [];
+
+		// Determine academic year start year (Aug 1)
+		let ayYear = startDate.getUTCFullYear();
+		if (startDate.getUTCMonth() < 7) ayYear--;
+
+		while (true) {
+			const ayStartMs = Date.UTC(ayYear, 7, 1); // Aug 1
+			const ayEndMs = Date.UTC(ayYear + 1, 7, 1); // Next Aug 1
+			if (ayStartMs >= endMs) break;
+
+			const overlapStart = Math.max(startMs, ayStartMs);
+			const overlapEnd = Math.min(endMs, ayEndMs);
+
+			if (overlapEnd > overlapStart) {
+				const days = (overlapEnd - overlapStart) / msPerDay;
+				const yy = (ayYear + 1).toString().slice(-2);
+				result.push({ x: `${ayYear}/${yy}`, y: days * dailyDemand });
+			}
+			ayYear++;
+		}
+		return result;
+	},
+
+	generateAnnualDemandSavingsGraph() {
+		if (appsmith.store.projectedCompletion == null) throw new Error("projectedCompletion is not set");
+
+		const savingsStart = new Date(appsmith.store.projectedCompletion)
+		const persistenceFactor = appsmith.store.projectAssessment.persistence_factor
+		const baselineDemand = Form_UpdateProjectAssessment.formData.baseline_demand_per_annum
+		const postprojectDemand = Form_UpdateProjectAssessment.formData.post_project_demand_per_annum
+
+		if (baselineDemand == null) throw new Error("baseline_demand_per_annum is not set");
+		if (persistenceFactor == null) throw new Error("persistenceFactor is not set");
+
+		this.annualBaselineDemandGraph = this._calculateAnnualDemandSavings(savingsStart, persistenceFactor, baselineDemand)
+		this.annualPostprojectDemandGraph = this._calculateAnnualDemandSavings(savingsStart, persistenceFactor, postprojectDemand)
+	},
+
+	safeCalculateFigures() {
+		if (Form_UpdateEstimates.formData.manual_calculation) {
+			// if calculation is marked as manual then confirm before overwriting
+			showModal(Modal_ConfirmCalculate.name);
+		} else {
+			// if calculation is already not marked as manual then safe to overwrite
+			this.calculateFigures();
+		}
+	},
+	calculateFigures() {
+		showAlert("Automatic calculation of lifetime costs and savings has not been launched yet, pending decision on average costs by David Jack.", "error")
+		throw new Error("Not Implemented");
+
+		const newFormData = {
+			manual_calculation: false,
+			stated_baseline_lt_cost: 0,
+			stated_baseline_lt_ghg_emissions: 0,
+			stated_post_project_lt_cost: 0,
+			stated_post_project_lt_ghg_emissions: 0			
+		}
+
+		this.assessmentEstimates = newFormData;
+
+		// Form_UpdateEstimates.setSourceData({...newFormData});
+
+		showAlert("Costs and Emissions recalculated", "success");
+	},
+	async updateProjectAssessment () {
 		// begin transaction
 		await BEGIN.run();
 		try {
-			await Update_ProjectWork.run(); // gets data directly from form
+			await Update_ProjectWork_.run(); // gets data directly from form
 			// commit
 			await COMMIT.run();
 			// display success message
@@ -14,7 +105,7 @@ export default {
 			await ROLLBACK.run();
 		}
 	},
-	
+
 	async insertInternalProject () {
 		// begin transaction
 		await BEGIN.run();
@@ -36,8 +127,8 @@ export default {
 			throw err; //rethrow so promise rejects
 		}
 	},
-	
-		async deleteProject () {
+
+	async deleteProject () {
 		// begin transaction
 		await BEGIN.run();
 		try {

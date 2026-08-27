@@ -1,11 +1,11 @@
 {
   "gitSyncId": "6a60d6b58645f77de1f5ec75_aa7b24c9-6e8b-420a-b9ce-0e2fb3d8f9cc",
-  "id": "Edit Project Assessment_Delete_ProjectWork",
+  "id": "Edit Project Assessment_Delete_ProjectAssessment",
   "pluginId": "postgres-plugin",
   "pluginType": "DB",
   "unpublishedAction": {
     "actionConfiguration": {
-      "body": "delete from projects.project_work where project_work_id = {{appsmith.store.projectWork.project_work_id}}",
+      "body": "delete from projects.project_assessment where project_assessment_id = {{appsmith.store.projectAssessment.project_assessment_id}}",
       "encodeParamsToggle": true,
       "paginationType": "NONE",
       "pluginSpecifiedTemplates": [
@@ -27,7 +27,7 @@
         "key": "body"
       }
     ],
-    "name": "Delete_ProjectWork",
+    "name": "Delete_ProjectAssessment",
     "pageId": "Edit Project Assessment",
     "runBehaviour": "MANUAL",
     "userSetOnLoad": false

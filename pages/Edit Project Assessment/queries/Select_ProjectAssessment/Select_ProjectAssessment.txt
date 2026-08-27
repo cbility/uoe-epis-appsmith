@@ -15,7 +15,8 @@ select
 	a.calculated_by_employee_id,
 	a.emission_factor_group_id,
 	a.cost_category_id,
-	w.description_of_work
+	w.description_of_work,
+	a.manual_calculation
 	-- w.cfi_no,
 	-- w.work_type_id,
 	-- w.network_area_id,

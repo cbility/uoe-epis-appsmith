@@ -1,15 +1,20 @@
 {
   "animateLoading": true,
   "borderRadius": "{{appsmith.theme.borderRadius.appBorderRadius}}",
-  "bottomRow": 21,
+  "bottomRow": 23,
   "boxShadow": "none",
-  "buttonColor": "#231f20",
-  "buttonStyle": "PRIMARY",
-  "buttonVariant": "SECONDARY",
+  "buttonColor": "#041e42",
+  "buttonStyle": "PRIMARY_BUTTON",
+  "buttonVariant": "PRIMARY",
   "disabledWhenInvalid": false,
   "dynamicBindingPathList": [
     {
       "key": "borderRadius"
+    }
+  ],
+  "dynamicPropertyPathList": [
+    {
+      "key": "onClick"
     }
   ],
   "dynamicTriggerPathList": [
@@ -22,27 +27,28 @@
   "isLoading": false,
   "isVisible": true,
   "key": "vz6msuutq0",
-  "leftColumn": 31,
+  "leftColumn": 47,
   "minWidth": 120,
   "mobileBottomRow": 22,
-  "mobileLeftColumn": 31,
-  "mobileRightColumn": 47,
+  "mobileLeftColumn": 47,
+  "mobileRightColumn": 63,
   "mobileTopRow": 18,
   "needsErrorInfo": false,
-  "onClick": "{{closeModal(Modal1.name);}}",
-  "originalBottomRow": 21,
-  "originalTopRow": 17,
+  "onClick": "{{ops.calculateFigures(); closeModal(Modal_ConfirmCalculate.name)}}",
+  "originalBottomRow": 23,
+  "originalTopRow": 19,
   "parentId": "zwx7xv99wy",
   "placement": "CENTER",
   "recaptchaType": "V3",
   "renderMode": "CANVAS",
   "resetFormOnClick": false,
   "responsiveBehavior": "hug",
-  "rightColumn": 47,
-  "text": "Cancel",
-  "topRow": 17,
+  "rightColumn": 63,
+  "text": "Confirm",
+  "tooltip": "Confirm and recalculate the figures.",
+  "topRow": 19,
   "type": "BUTTON_WIDGET",
   "version": 1,
-  "widgetId": "bt4xn4tmlx",
-  "widgetName": "Button2"
+  "widgetId": "w44b9l0z1b",
+  "widgetName": "Button_ConfirmOverwrite"
 }
