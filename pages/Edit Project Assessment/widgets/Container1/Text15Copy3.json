@@ -1,7 +1,7 @@
 {
   "animateLoading": true,
   "borderRadius": "{{appsmith.theme.borderRadius.appBorderRadius}}",
-  "bottomRow": 132,
+  "bottomRow": 184,
   "dynamicBindingPathList": [
     {
       "key": "truncateButtonColor"
@@ -33,8 +33,8 @@
   "mobileRightColumn": 63,
   "mobileTopRow": 44,
   "needsErrorInfo": false,
-  "originalBottomRow": 130,
-  "originalTopRow": 126,
+  "originalBottomRow": 158,
+  "originalTopRow": 154,
   "overflow": "NONE",
   "parentColumnSpace": 24.0625,
   "parentId": "wv2fx5f4el",
@@ -46,7 +46,7 @@
   "text": "£{{Form_UpdateEstimates.formData.stated_baseline_lt_cost?.toLocaleString(\"en-GB\", {maximumFractionDigits: 2}) ?? 0}}",
   "textAlign": "LEFT",
   "textColor": "#231F20",
-  "topRow": 128,
+  "topRow": 180,
   "truncateButtonColor": "{{appsmith.theme.colors.primaryColor}}",
   "type": "TEXT_WIDGET",
   "version": 1,

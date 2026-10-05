@@ -2,6 +2,7 @@ export default {
 	assessmentEstimates: {},
 	annualBaselineDemandGraph: [],
 	annualPostprojectDemandGraph: [],
+	annualDemandSavingsGraph: [],
 
 
 	async loadAssessmentEstimates() {
@@ -61,6 +62,10 @@ export default {
 
 		this.annualBaselineDemandGraph = this._calculateAnnualDemandSavings(savingsStart, persistenceFactor, baselineDemand)
 		this.annualPostprojectDemandGraph = this._calculateAnnualDemandSavings(savingsStart, persistenceFactor, postprojectDemand)
+		this.annualDemandSavingsGraph = this.annualBaselineDemandGraph.map((baselineRow, index) => {
+			const postProjectRow = this.annualPostprojectDemandGraph[index]
+			return {x: baselineRow.x, y: baselineRow.y - postProjectRow.y}
+		});
 	},
 
 	safeCalculateFigures() {

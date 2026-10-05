@@ -122,7 +122,7 @@
   "parentRowSpace": 10,
   "renderMode": "CANVAS",
   "responsiveBehavior": "fill",
-  "rightColumn": 63,
+  "rightColumn": 32,
   "setAdaptiveYMin": false,
   "showDataPointLabel": false,
   "topRow": 0,
@@ -130,7 +130,7 @@
   "type": "CHART_WIDGET",
   "version": 1,
   "widgetId": "epkoufs4yf",
-  "widgetName": "Chart_DemandSavings",
+  "widgetName": "Chart_DemandComparison",
   "xAxisName": "",
   "yAxisName": "{{appsmith.store.projectAssessment.unit}}"
 }

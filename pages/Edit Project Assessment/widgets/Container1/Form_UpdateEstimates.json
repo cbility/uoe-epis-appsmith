@@ -5,7 +5,7 @@
   "borderColor": "#fff",
   "borderRadius": "{{appsmith.theme.borderRadius.appBorderRadius}}",
   "borderWidth": "0",
-  "bottomRow": 175,
+  "bottomRow": 227,
   "bottomRowBeforeCollapse": 90,
   "boxShadow": "{{appsmith.theme.boxShadow.appBoxShadow}}",
   "childStylesheet": {
@@ -370,8 +370,8 @@
   "maxDynamicHeight": 9000,
   "minDynamicHeight": 4,
   "onSubmit": "{{Update_ProjectWork.run().then(() => {\n  showAlert('Project work updated', 'success')\n}).catch((err) => {\n  showAlert(err.message, 'warning');\n});}}",
-  "originalBottomRow": 173,
-  "originalTopRow": 110,
+  "originalBottomRow": 201,
+  "originalTopRow": 138,
   "parentColumnSpace": 16.3125,
   "parentId": "wv2fx5f4el",
   "parentRowSpace": 10,
@@ -821,7 +821,7 @@
     "buttonVariant": "PRIMARY"
   },
   "title": "Update Project Assessment Calculations",
-  "topRow": 112,
+  "topRow": 164,
   "topRowBeforeCollapse": 6,
   "type": "JSON_FORM_WIDGET",
   "useSourceData": false,

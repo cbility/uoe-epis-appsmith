@@ -18,6 +18,10 @@
       {
         "name": "annualPostprojectDemandGraph",
         "value": "[]"
+      },
+      {
+        "name": "annualDemandSavingsGraph",
+        "value": "[]"
       }
     ]
   }
