@@ -43,11 +43,13 @@
   "columnWidthMap": {
     "commentary": 572,
     "description_of_work": 294,
+    "employee_id": 172,
     "est_savings_end": 252,
     "expected_annual_cost_savings": 252,
     "expected_annual_demand_savings": 281,
     "expected_annual_ghg_savings": 319.625,
     "measured_annual_demand_savings": 285.625,
+    "project_delivery_role": 213,
     "risk_question": 485,
     "utility": 189
   },

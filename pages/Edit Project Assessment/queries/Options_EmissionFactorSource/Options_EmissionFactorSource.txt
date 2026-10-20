@@ -1,1 +1,1 @@
-SELECT * FROM projects.emission_factor_data_source where emission_factor_data_source_id > 0 order by emission_factor_data_source_id;
+SELECT * FROM projects.emission_factor_data_source where emission_factor_data_source_id > 0 AND  order by emission_factor_data_source_id;
