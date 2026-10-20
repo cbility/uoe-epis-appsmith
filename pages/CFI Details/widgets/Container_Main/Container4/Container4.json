@@ -4,7 +4,7 @@
   "borderColor": "#E0DEDE",
   "borderRadius": "{{appsmith.theme.borderRadius.appBorderRadius}}",
   "borderWidth": "1",
-  "bottomRow": 332,
+  "bottomRow": 329,
   "boxShadow": "{{appsmith.theme.boxShadow.appBoxShadow}}",
   "children": [
     {
@@ -80,9 +80,9 @@
   "parentRowSpace": 10,
   "renderMode": "CANVAS",
   "responsiveBehavior": "fill",
-  "rightColumn": 64,
-  "shouldScrollContents": true,
-  "topRow": 306,
+  "rightColumn": 63,
+  "shouldScrollContents": false,
+  "topRow": 303,
   "type": "CONTAINER_WIDGET",
   "version": 1,
   "widgetId": "qom30sxv9z",

@@ -18,6 +18,17 @@ export default {
 		}
 		return true;
 	},
+	checkFundingMismatchCheck() {
+		const totalFunding = Select_BudgetContribution.data.reduce((sum, currentRow) => sum + currentRow.funding_amount, 0);
+		const totalCost = Select_ProjectCosts.data.reduce((sum, currentRow) => sum + currentRow.gross_cost, 0);
+
+		if (totalCost != totalFunding) {
+			showAlert("Total funding £" + totalFunding.toFixed(2) + " is not equal to total cost £" + totalCost.toFixed(2) +". Please either correct this or check the box in 'Does funding match costs?'.", "warning");
+			return false;
+		} else {
+			return true;
+		}
+	},
 	calculatePaybackPeriod(total_cost, total_annual_cost_savings) {
 		if (!total_annual_cost_savings) return null;
 		const payback_period = total_cost / total_annual_cost_savings;
@@ -55,6 +66,30 @@ export default {
 			// display error message
 			showAlert(err.message + ' Rolling back changes...', "error");
 			await ROLLBACK.run();
+			throw err; //rethrow so promise rejects
+		}
+	},
+	resetCostFundingExplanation() {
+		if (!Checkbox_FundingMismatch.isChecked) {
+			Input_whyFundingMismatch.setValue("");
+		}
+	},
+	async updateCostFundingCheck() {
+		if (!appsmith.store.cfi.cfi_editable) {
+			const err = "CFI has been submitted and so cannot be edited. Please create a new draft CFI instead.";
+			showAlert(err, "error");
+			throw new Error(err);
+		}
+		try {
+			// update cfi
+			await Update_CFICostFundingMatch.run(); // gets data directly from form
+			// display success message
+			showAlert("Updated CFI ", "success")
+			// refresh data
+			await Select_CFI.run();
+		} catch (err) {
+			// display error message
+			showAlert(err.message + ' Update failed...', "error");
 			throw err; //rethrow so promise rejects
 		}
 	},
