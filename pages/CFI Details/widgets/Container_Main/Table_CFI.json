@@ -58,9 +58,10 @@
     "__primaryKey__",
     "Delete",
     "project_text",
-    "View_Edit"
+    "View_Edit",
+    "projected_start_date"
   ],
-  "columnUpdatedAt": 1786524082404,
+  "columnUpdatedAt": 1792507512679,
   "columnWidthMap": {
     "building": 230,
     "cfi_approved_date": 203,
@@ -168,6 +169,9 @@
     },
     {
       "key": "primaryColumns.View_Edit.computedValue"
+    },
+    {
+      "key": "primaryColumns.projected_start_date.computedValue"
     }
   ],
   "dynamicPropertyPathList": [
@@ -640,7 +644,7 @@
       "allowCellWrapping": false,
       "allowSameOptionsInNewRow": true,
       "columnType": "text",
-      "computedValue": "{{(() => { const tableData = Table_CFI.processedTableData || []; return tableData.length > 0 ? tableData.map((currentRow, currentIndex) => (currentRow[\"cfi_submission_date\"])) : cfi_submission_date })()}}",
+      "computedValue": "{{(() => { const tableData = Table_CFI.processedTableData || []; return tableData.length > 0 ? tableData.map((currentRow, currentIndex) => (currentRow[\"cfi_submission_date\"].split(\"T\")[0])) : currentRow[\"cfi_submission_date\"].split(\"T\")[0] })()}}",
       "currencyCode": "USD",
       "decimals": 0,
       "enableFilter": true,
@@ -1001,6 +1005,40 @@
       "notation": "standard",
       "originalId": "projected_completion_date",
       "sticky": "",
+      "textSize": "0.875rem",
+      "thousandSeparator": true,
+      "validation": {},
+      "verticalAlignment": "CENTER",
+      "width": 150
+    },
+    "projected_start_date": {
+      "alias": "projected_start_date",
+      "allowCellWrapping": false,
+      "allowSameOptionsInNewRow": true,
+      "cellBackground": "",
+      "columnType": "text",
+      "computedValue": "{{(() => { const tableData = Table_CFI.processedTableData || []; return tableData.length > 0 ? tableData.map((currentRow, currentIndex) => (currentRow[\"projected_start_date\"])) : projected_start_date })()}}",
+      "currencyCode": "USD",
+      "decimals": 0,
+      "enableFilter": true,
+      "enableSort": true,
+      "fontStyle": "",
+      "horizontalAlignment": "LEFT",
+      "id": "projected_start_date",
+      "index": 22,
+      "isCellEditable": false,
+      "isCellVisible": true,
+      "isDerived": false,
+      "isDisabled": false,
+      "isDiscardVisible": true,
+      "isEditable": false,
+      "isSaveVisible": true,
+      "isVisible": false,
+      "label": "projected_start_date",
+      "notation": "standard",
+      "originalId": "projected_start_date",
+      "sticky": "",
+      "textColor": "",
       "textSize": "0.875rem",
       "thousandSeparator": true,
       "validation": {},
