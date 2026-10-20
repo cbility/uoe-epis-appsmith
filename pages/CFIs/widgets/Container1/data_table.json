@@ -46,6 +46,7 @@
     "is_legacy",
     "customColumn2",
     "projected_start_date",
+    "total_funding",
     "customColumn1",
     "customColumn3"
   ],
@@ -54,7 +55,7 @@
     "step": 62,
     "task": 245
   },
-  "columnUpdatedAt": 1792507871839,
+  "columnUpdatedAt": 1792509575429,
   "columnWidthMap": {
     "building": 211,
     "building_name": 214,
@@ -213,6 +214,9 @@
     },
     {
       "key": "primaryColumns.projected_start_date.computedValue"
+    },
+    {
+      "key": "primaryColumns.total_funding.computedValue"
     }
   ],
   "dynamicPropertyPathList": [
@@ -1187,6 +1191,40 @@
       "label": "Risk Status",
       "notation": "standard",
       "originalId": "risk_status",
+      "sticky": "",
+      "textColor": "",
+      "textSize": "0.875rem",
+      "thousandSeparator": true,
+      "validation": {},
+      "verticalAlignment": "CENTER",
+      "width": 150
+    },
+    "total_funding": {
+      "alias": "total_funding",
+      "allowCellWrapping": false,
+      "allowSameOptionsInNewRow": true,
+      "cellBackground": "",
+      "columnType": "number",
+      "computedValue": "{{(() => { const tableData = data_table.processedTableData || []; return tableData.length > 0 ? tableData.map((currentRow, currentIndex) => (currentRow[\"total_funding\"])) : total_funding })()}}",
+      "currencyCode": "USD",
+      "decimals": 0,
+      "enableFilter": true,
+      "enableSort": true,
+      "fontStyle": "",
+      "horizontalAlignment": "LEFT",
+      "id": "total_funding",
+      "index": 23,
+      "isCellEditable": false,
+      "isCellVisible": true,
+      "isDerived": false,
+      "isDisabled": false,
+      "isDiscardVisible": true,
+      "isEditable": false,
+      "isSaveVisible": true,
+      "isVisible": true,
+      "label": "total_funding",
+      "notation": "standard",
+      "originalId": "total_funding",
       "sticky": "",
       "textColor": "",
       "textSize": "0.875rem",

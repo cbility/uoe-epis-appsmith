@@ -41,7 +41,7 @@
   "responsiveBehavior": "fill",
   "rightColumn": 60,
   "shouldTruncate": false,
-  "text": "Total Budget: £{{_.sum(Table_Budget.tableData?.map(row => row.amount)).toLocaleString(\"en-GB\", {maxFractionDigits:2})}}",
+  "text": "Total Budget: £{{_.sum(Table_Budget.tableData?.map(row => row.funding_amount)).toLocaleString(\"en-GB\", {maxFractionDigits:2})}}",
   "textAlign": "RIGHT",
   "textColor": "#231F20",
   "topRow": 0,
