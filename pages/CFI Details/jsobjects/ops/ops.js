@@ -93,6 +93,10 @@ export default {
 			throw err; //rethrow so promise rejects
 		}
 	},
+	async updateProjectFunding() {
+		const fundingRow = Table_Budget.triggeredRow;
+		
+	},
 	checkForLegacyProject() {
 		// runs on page load
 		if (appsmith.store.cfi.is_legacy) {

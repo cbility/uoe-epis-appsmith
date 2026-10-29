@@ -96,6 +96,10 @@
     {
       "id": "Edit Project Assessment",
       "isDefault": false
+    },
+    {
+      "id": "Edit Project Funding",
+      "isDefault": false
     }
   ],
   "unpublishedAppLayout": {

@@ -42,10 +42,11 @@
     "parent_fund",
     "budget_holder",
     "cfi_no",
-    "customColumn1"
+    "EditActions1"
   ],
-  "columnUpdatedAt": 1786524082472,
+  "columnUpdatedAt": 1792510016293,
   "columnWidthMap": {
+    "budget_holder": 182,
     "description_of_work": 294,
     "est_savings_end": 252,
     "expected_annual_cost_savings": 252,
@@ -72,15 +73,6 @@
     },
     {
       "key": "boxShadow"
-    },
-    {
-      "key": "primaryColumns.customColumn1.borderRadius"
-    },
-    {
-      "key": "primaryColumns.customColumn1.boxShadow"
-    },
-    {
-      "key": "primaryColumns.customColumn1.isDisabled"
     },
     {
       "key": "tableData"
@@ -114,6 +106,21 @@
     },
     {
       "key": "primaryColumns.description_of_work.computedValue"
+    },
+    {
+      "key": "primaryColumns.EditActions1.saveButtonColor"
+    },
+    {
+      "key": "primaryColumns.EditActions1.saveBorderRadius"
+    },
+    {
+      "key": "primaryColumns.EditActions1.discardBorderRadius"
+    },
+    {
+      "key": "primaryColumns.EditActions1.isSaveDisabled"
+    },
+    {
+      "key": "primaryColumns.EditActions1.isDiscardDisabled"
     }
   ],
   "dynamicPropertyPathList": [
@@ -121,17 +128,16 @@
       "key": "tableData"
     },
     {
-      "key": "primaryColumns.customColumn1.isDisabled"
+      "key": "primaryColumns.EditActions1.isSaveDisabled"
     },
     {
-      "key": "primaryColumns.customColumn1.onClick"
-    }
-  ],
-  "dynamicTriggerPathList": [
+      "key": "primaryColumns.EditActions1.isDiscardDisabled"
+    },
     {
-      "key": "primaryColumns.customColumn1.onClick"
+      "key": "primaryColumns.EditActions1.onSave"
     }
   ],
+  "dynamicTriggerPathList": [],
   "enableClientSideSearch": true,
   "endOfData": false,
   "flexVerticalAlignment": "start",
@@ -159,6 +165,47 @@
   "parentId": "d3l8jpf1ag",
   "parentRowSpace": 10,
   "primaryColumns": {
+    "EditActions1": {
+      "alias": "EditActions1",
+      "allowCellWrapping": false,
+      "allowSameOptionsInNewRow": true,
+      "buttonStyle": "rgb(3, 179, 101)",
+      "columnType": "editActions",
+      "computedValue": "",
+      "currencyCode": "USD",
+      "decimals": 0,
+      "discardActionLabel": "Discard",
+      "discardBorderRadius": "{{Table_Budget.processedTableData.map((currentRow, currentIndex) => ( (appsmith.theme.borderRadius.appBorderRadius)))}}",
+      "discardButtonColor": "#F22B2B",
+      "discardButtonVariant": "TERTIARY",
+      "discardIconAlign": "left",
+      "enableFilter": true,
+      "enableSort": true,
+      "id": "EditActions1",
+      "index": 10,
+      "isCellEditable": false,
+      "isCellVisible": true,
+      "isDerived": true,
+      "isDisabled": false,
+      "isDiscardDisabled": "{{Table_Budget.processedTableData.map((currentRow, currentIndex) => ( !Table_Budget.updatedRowIndices.includes(currentIndex)))}}",
+      "isDiscardVisible": true,
+      "isEditable": false,
+      "isSaveDisabled": "{{Table_Budget.processedTableData.map((currentRow, currentIndex) => ( !Table_Budget.updatedRowIndices.includes(currentIndex)))}}",
+      "isSaveVisible": true,
+      "isVisible": true,
+      "label": "Save / Discard",
+      "notation": "standard",
+      "onSave": "{{}}",
+      "originalId": "EditActions1",
+      "saveActionLabel": "Save",
+      "saveBorderRadius": "{{Table_Budget.processedTableData.map((currentRow, currentIndex) => ( (appsmith.theme.borderRadius.appBorderRadius)))}}",
+      "saveButtonColor": "{{Table_Budget.processedTableData.map((currentRow, currentIndex) => ( (appsmith.theme.colors.primaryColor)))}}",
+      "saveIconAlign": "left",
+      "sticky": "right",
+      "thousandSeparator": true,
+      "validation": {},
+      "width": 150
+    },
     "budget_holder": {
       "alias": "budget_holder",
       "allowCellWrapping": false,
@@ -215,46 +262,6 @@
       "notation": "standard",
       "originalId": "cfi_no",
       "sticky": "",
-      "textSize": "0.875rem",
-      "thousandSeparator": true,
-      "validation": {},
-      "verticalAlignment": "CENTER",
-      "width": 150
-    },
-    "customColumn1": {
-      "alias": "Edit",
-      "allowCellWrapping": false,
-      "allowSameOptionsInNewRow": true,
-      "borderRadius": "{{Table_Budget.processedTableData.map((currentRow, currentIndex) => ( (appsmith.theme.borderRadius.appBorderRadius)))}}",
-      "boxShadow": "{{Table_Budget.processedTableData.map((currentRow, currentIndex) => ( \"none\"))}}",
-      "buttonColor": "#231F20",
-      "buttonStyle": "rgb(3, 179, 101)",
-      "buttonVariant": "SECONDARY",
-      "columnType": "iconButton",
-      "computedValue": "",
-      "currencyCode": "USD",
-      "customAlias": "",
-      "decimals": 0,
-      "enableFilter": true,
-      "enableSort": true,
-      "horizontalAlignment": "LEFT",
-      "iconName": "edit",
-      "id": "customColumn1",
-      "index": 8,
-      "isCellEditable": false,
-      "isCellVisible": true,
-      "isDerived": true,
-      "isDisabled": "{{(() => { const tableData = Table_Budget.processedTableData || []; return tableData.length > 0 ? tableData.map((currentRow, currentIndex) => (!appsmith.store.cfi.cfi_editable)) : !appsmith.store.cfi.cfi_editable })()}}",
-      "isDiscardVisible": true,
-      "isEditable": false,
-      "isSaveVisible": true,
-      "isVisible": true,
-      "label": "Edit",
-      "labelColor": "#FFFFFF",
-      "notation": "standard",
-      "onClick": "{{showAlert(\"Editing project funding has not been launched yet.\", \"error\")}}",
-      "originalId": "customColumn1",
-      "sticky": "right",
       "textSize": "0.875rem",
       "thousandSeparator": true,
       "validation": {},
@@ -367,12 +374,12 @@
       "horizontalAlignment": "LEFT",
       "id": "funding_amount",
       "index": 1,
-      "isCellEditable": false,
+      "isCellEditable": true,
       "isCellVisible": true,
       "isDerived": false,
       "isDisabled": false,
       "isDiscardVisible": true,
-      "isEditable": false,
+      "isEditable": true,
       "isSaveVisible": true,
       "isVisible": true,
       "label": "Amount",
@@ -514,6 +521,7 @@
   "responsiveBehavior": "fill",
   "rightColumn": 64,
   "searchKey": "",
+  "showInlineEditingOptionDropdown": true,
   "tableData": "{{Select_BudgetContribution.data}}",
   "textSize": "0.875rem",
   "topRow": 4,

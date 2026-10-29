@@ -1,0 +1,1 @@
+update projects.budget_contribution set funding_amount = {{Table_Budget.triggeredRow.funding_amount}}
