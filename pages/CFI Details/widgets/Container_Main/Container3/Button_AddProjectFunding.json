@@ -38,7 +38,7 @@
   "mobileRightColumn": 62,
   "mobileTopRow": 0,
   "needsErrorInfo": false,
-  "onClick": "{{showAlert(\"Adding project funding has not been launched yet.\", \"error\")}}",
+  "onClick": "{{navigateTo(\"Add Project Budget\")}}",
   "parentColumnSpace": 21.947265625,
   "parentId": "d3l8jpf1ag",
   "parentRowSpace": 10,

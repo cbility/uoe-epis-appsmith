@@ -1,1 +1,1 @@
-update projects.budget_contribution set funding_amount = {{Table_Budget.triggeredRow.funding_amount}}
+update projects.budget_contribution set funding_amount = {{Table_Budget.triggeredRow.funding_amount}} where project_work_id = {{Table_Budget.triggeredRow.project_work_id}} and funding_source_id = {{Table_Budget.triggeredRow.funding_source_id}}

@@ -1,0 +1,1 @@
+insert into projects.budget_contribution (project_work_id, funding_source_id, funding_amount) values ({{Form_CreateProjectBudget.formData.project_work_id}}, {{Form_CreateProjectBudget.formData.funding_source_id}}, {{Form_CreateProjectBudget.formData.funding_amount}})

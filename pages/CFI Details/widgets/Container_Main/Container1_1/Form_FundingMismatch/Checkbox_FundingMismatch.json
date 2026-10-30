@@ -1,17 +1,11 @@
 {
-  "accentColor": "{{appsmith.theme.colors.primaryColor}}",
+  "accentColor": "#231f20",
   "alignWidget": "LEFT",
   "animateLoading": true,
-  "borderRadius": "{{appsmith.theme.borderRadius.appBorderRadius}}",
+  "borderRadius": "0px",
   "bottomRow": 11,
   "defaultCheckedState": "{{Select_CFI.data[0].cost_differs_funding}}",
   "dynamicBindingPathList": [
-    {
-      "key": "accentColor"
-    },
-    {
-      "key": "borderRadius"
-    },
     {
       "key": "defaultCheckedState"
     }
@@ -37,6 +31,8 @@
   "key": "aid6ee0d3n",
   "label": "Total project funding does not match total project costs",
   "labelPosition": "Left",
+  "labelStyle": "",
+  "labelTextColor": "#231f20",
   "labelTooltip": "Note: unchecking this will delete any text you have entered in the box on the right",
   "leftColumn": 0,
   "maxDynamicHeight": 9000,
