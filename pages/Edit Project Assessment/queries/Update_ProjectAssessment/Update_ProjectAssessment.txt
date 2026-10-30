@@ -1,0 +1,5 @@
+update projects.project_assessment set
+emission_source_id = {{Form_UpdateProjectAssessment.formData.emission_source_id}},
+baseline_demand_per_annum = {{Form_UpdateProjectAssessment.formData.baseline_demand_per_annum}},
+
+where project_assessment_id_id = {{appsmith.store.projectAssessment.project_assessment_id}}

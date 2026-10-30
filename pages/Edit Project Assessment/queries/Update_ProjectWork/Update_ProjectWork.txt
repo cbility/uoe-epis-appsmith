@@ -1,5 +1,0 @@
-update projects.project_work set
-description_of_work = {{Form_UpdateProjectAssessment.formData.description_of_work}},
-network_area_id = {{Form_UpdateProjectAssessment.formData.network_area_id}},
-work_type_id = {{Form_UpdateProjectAssessment.formData.work_type_id}}
-where project_work_id = {{appsmith.store.projectWork.project_work_id}}

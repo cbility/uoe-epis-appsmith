@@ -5,7 +5,7 @@
   "borderColor": "#fff",
   "borderRadius": "{{appsmith.theme.borderRadius.appBorderRadius}}",
   "borderWidth": "0",
-  "bottomRow": 227,
+  "bottomRow": 215,
   "bottomRowBeforeCollapse": 90,
   "boxShadow": "{{appsmith.theme.boxShadow.appBoxShadow}}",
   "childStylesheet": {
@@ -285,6 +285,9 @@
     },
     {
       "key": "schema.__root_schema__.children.description_of_work.accentColor"
+    },
+    {
+      "key": "schema.__root_schema__.children.calculation_date.maxDate"
     }
   ],
   "dynamicHeight": "FIXED",
@@ -351,6 +354,9 @@
     },
     {
       "key": "schema.__root_schema__.children.manual_calculation.isDisabled"
+    },
+    {
+      "key": "schema.__root_schema__.children.calculation_date.maxDate"
     }
   ],
   "dynamicTriggerPathList": [
@@ -369,9 +375,9 @@
   "leftColumn": 0,
   "maxDynamicHeight": 9000,
   "minDynamicHeight": 4,
-  "onSubmit": "{{Update_ProjectWork.run().then(() => {\n  showAlert('Project work updated', 'success')\n}).catch((err) => {\n  showAlert(err.message, 'warning');\n});}}",
-  "originalBottomRow": 201,
-  "originalTopRow": 138,
+  "onSubmit": "{{Update_ProjectAssessment.run().then(() => {\n  showAlert('Project work updated', 'success')\n}).catch((err) => {\n  showAlert(err.message, 'warning');\n});}}",
+  "originalBottomRow": 215,
+  "originalTopRow": 152,
   "parentColumnSpace": 16.3125,
   "parentId": "wv2fx5f4el",
   "parentRowSpace": 10,
@@ -383,7 +389,7 @@
     "buttonColor": "#041e42",
     "buttonVariant": "SECONDARY"
   },
-  "rightColumn": 56,
+  "rightColumn": 55,
   "schema": {
     "__root_schema__": {
       "accessor": "__root_schema__",
@@ -464,20 +470,25 @@
           "borderRadius": "{{((sourceData, formData, fieldState) => ((appsmith.theme.borderRadius.appBorderRadius)))(Form_UpdateEstimates.sourceData, Form_UpdateEstimates.formData, Form_UpdateEstimates.fieldState)}}",
           "boxShadow": "none",
           "children": {},
+          "closeOnSelection": false,
+          "convertToISO": false,
           "dataType": "null",
-          "defaultValue": "{{((sourceData, formData, fieldState) => (sourceData.calculation_date))(Form_UpdateEstimates.sourceData, Form_UpdateEstimates.formData, Form_UpdateEstimates.fieldState)}}",
-          "fieldType": "Text Input",
-          "iconAlign": "left",
+          "dateFormat": "YYYY-MM-DD",
+          "defaultValue": "{{((sourceData, formData, fieldState) => (sourceData.calculation_date ?? new Date()))(Form_UpdateEstimates.sourceData, Form_UpdateEstimates.formData, Form_UpdateEstimates.fieldState)}}",
+          "fieldType": "Datepicker",
           "identifier": "calculation_date",
           "isCustomField": false,
           "isDisabled": false,
-          "isRequired": false,
-          "isSpellCheck": false,
+          "isRequired": true,
           "isVisible": true,
           "label": "Calculation Date",
           "labelTextSize": "0.875rem",
+          "maxDate": "{{((sourceData, formData, fieldState) => (new Date()))(Form_UpdateEstimates.sourceData, Form_UpdateEstimates.formData, Form_UpdateEstimates.fieldState)}}",
+          "minDate": "1920-12-31T18:30:00.000Z",
           "originalIdentifier": "calculation_date",
-          "position": 10
+          "position": 10,
+          "shortcuts": false,
+          "timePrecision": "minute"
         },
         "cost_category_id": {
           "accentColor": "{{((sourceData, formData, fieldState) => ((appsmith.theme.colors.primaryColor)))(Form_UpdateEstimates.sourceData, Form_UpdateEstimates.formData, Form_UpdateEstimates.fieldState)}}",
@@ -625,7 +636,7 @@
           "isDisabled": false,
           "isRequired": false,
           "isSpellCheck": false,
-          "isVisible": true,
+          "isVisible": false,
           "label": "Post Project Demand Per Annum",
           "labelTextSize": "0.875rem",
           "originalIdentifier": "post_project_demand_per_annum",
@@ -821,7 +832,7 @@
     "buttonVariant": "PRIMARY"
   },
   "title": "Update Project Assessment Calculations",
-  "topRow": 164,
+  "topRow": 152,
   "topRowBeforeCollapse": 6,
   "type": "JSON_FORM_WIDGET",
   "useSourceData": false,

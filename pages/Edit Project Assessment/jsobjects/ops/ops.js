@@ -78,7 +78,7 @@ export default {
 		}
 	},
 	calculateFigures() {
-		showAlert("Automatic calculation of lifetime costs and savings has not been launched yet, pending decision on average costs by David Jack.", "error")
+		showAlert("Automatic calculation of lifetime costs and savings has not been launched yet, pending decision on average costs methodology.", "error")
 		throw new Error("Not Implemented");
 
 		const newFormData = {
@@ -96,18 +96,12 @@ export default {
 		showAlert("Costs and Emissions recalculated", "success");
 	},
 	async updateProjectAssessment () {
-		// begin transaction
-		await BEGIN.run();
-		try {
-			await Update_ProjectWork_.run(); // gets data directly from form
-			// commit
-			await COMMIT.run();
-			// display success message
-			showAlert("Updated project " + data_table.selectedRow.project_code, "success")
+		try{
+			await Update_ProjectAssessment.run(); // gets data directly from forms
+			showAlert("Updated project assessment", "success")
 		} catch (err) {
 			// display error message
-			showAlert(err.message + ' Rolling back changes...', "error");
-			await ROLLBACK.run();
+			showAlert(err.message + ' Error updating project assessment...', "error");
 		}
 	},
 
