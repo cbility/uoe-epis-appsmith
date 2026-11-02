@@ -33,15 +33,15 @@
   },
   "columnOrder": [
     "cost_type",
-    "project_work_id",
-    "gross_cost",
     "net_cost",
+    "gross_cost",
     "actual_or_estimate",
     "commentary",
+    "project_work_id",
     "cost_type_order",
     "allow_null_net_costs"
   ],
-  "columnUpdatedAt": 1793614285669,
+  "columnUpdatedAt": 1793634207812,
   "columnWidthMap": {
     "actual_or_estimate": 185
   },
