@@ -5,7 +5,7 @@
   "borderColor": "#E0DEDE",
   "borderRadius": "{{appsmith.theme.borderRadius.appBorderRadius}}",
   "borderWidth": "1",
-  "bottomRow": 28,
+  "bottomRow": 29,
   "boxShadow": "{{appsmith.theme.boxShadow.appBoxShadow}}",
   "cachedTableData": {},
   "canFreezeColumn": true,
@@ -109,9 +109,6 @@
       "key": "primaryColumns.description_of_work.computedValue"
     },
     {
-      "key": "primaryColumns.EditActions1.saveButtonColor"
-    },
-    {
       "key": "primaryColumns.EditActions1.saveBorderRadius"
     },
     {
@@ -200,11 +197,11 @@
       "isVisible": true,
       "label": "Save / Discard",
       "notation": "standard",
-      "onSave": "{{Update_ProjectFunding.run().then(showAlert(\"Project budget updated.\", \"success\"), err => showAlert(\"Update failed: \" + err.message, \"error\"))}}",
+      "onSave": "{{Update_ProjectFunding.run().then(Select_BudgetContribution.run().then(()=> showAlert(\"Project budget updated.\", \"success\")), err => showAlert(\"Update failed: \" + err.message, \"error\"))}}",
       "originalId": "EditActions1",
       "saveActionLabel": "Save",
       "saveBorderRadius": "{{Table_Budget.processedTableData.map((currentRow, currentIndex) => ( (appsmith.theme.borderRadius.appBorderRadius)))}}",
-      "saveButtonColor": "{{Table_Budget.processedTableData.map((currentRow, currentIndex) => ( (appsmith.theme.colors.primaryColor)))}}",
+      "saveButtonColor": "#231F20",
       "saveIconAlign": "left",
       "sticky": "right",
       "thousandSeparator": true,
@@ -529,7 +526,7 @@
   "showInlineEditingOptionDropdown": true,
   "tableData": "{{Select_BudgetContribution.data}}",
   "textSize": "0.875rem",
-  "topRow": 4,
+  "topRow": 5,
   "totalRecordsCount": 0,
   "type": "TABLE_WIDGET_V2",
   "version": 2,
