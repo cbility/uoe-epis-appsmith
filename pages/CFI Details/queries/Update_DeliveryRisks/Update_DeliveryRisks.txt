@@ -1,0 +1,16 @@
+INSERT INTO projects.delivery_risk_question_answers (
+	cfi_no,
+	risk_question_id,
+	risk_status,
+	commentary
+)
+VALUES (
+	{{appsmith.store.cfi.cfi_no}},
+	{{Table_DeliveryRiskAnswers.triggeredRow.risk_question_id}},
+	{{Table_DeliveryRiskAnswers.triggeredRow.risk_status}},
+	{{Table_DeliveryRiskAnswers.triggeredRow.commentary}}
+)
+ON CONFLICT (cfi_no, risk_question_id) 
+DO UPDATE SET
+  risk_status = EXCLUDED.risk_status,
+  commentary = EXCLUDED.commentary;

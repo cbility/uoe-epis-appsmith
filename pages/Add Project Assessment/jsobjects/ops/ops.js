@@ -11,7 +11,7 @@ export default {
 			const newAssessment = await Insert_ProjectAssessment.run();
 			showAlert("Project Assessment created. Redirecting...", "success")
 			storeValue("projectAssessment", newAssessment);
-			navigateTo("CFI Details");
+			//navigateTo("CFI Details");
 			await COMMIT.run()
 		} catch (err) {
 			showAlert("Encountered error creating and returning to CFI details: " + err.message + "\nRolling back changes...", "error");

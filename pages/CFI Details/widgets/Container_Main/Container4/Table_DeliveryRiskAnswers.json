@@ -41,7 +41,7 @@
     "question_active",
     "EditActions1"
   ],
-  "columnUpdatedAt": 1786524082495,
+  "columnUpdatedAt": 1793614285792,
   "columnWidthMap": {
     "commentary": 572,
     "description_of_work": 294,
@@ -100,9 +100,6 @@
       "key": "primaryColumns.EditActions1.discardBorderRadius"
     },
     {
-      "key": "primaryColumns.EditActions1.isSaveDisabled"
-    },
-    {
       "key": "primaryColumns.EditActions1.isDiscardDisabled"
     },
     {
@@ -119,6 +116,9 @@
     },
     {
       "key": "primaryColumns.risk_status.isCellEditable"
+    },
+    {
+      "key": "primaryColumns.EditActions1.isSaveDisabled"
     }
   ],
   "dynamicPropertyPathList": [
@@ -136,9 +136,16 @@
     },
     {
       "key": "primaryColumns.risk_status.isCellEditable"
+    },
+    {
+      "key": "primaryColumns.EditActions1.onSave"
     }
   ],
-  "dynamicTriggerPathList": [],
+  "dynamicTriggerPathList": [
+    {
+      "key": "primaryColumns.EditActions1.onSave"
+    }
+  ],
   "enableClientSideSearch": true,
   "endOfData": false,
   "flexVerticalAlignment": "start",
@@ -188,14 +195,15 @@
       "isCellVisible": true,
       "isDerived": true,
       "isDisabled": false,
-      "isDiscardDisabled": "{{Table_DeliveryRiskAnswers.processedTableData.map((currentRow, currentIndex) => ( !Table_MasterplanningRiskAnswer.updatedRowIndices.includes(currentIndex)))}}",
+      "isDiscardDisabled": "{{(() => { const tableData = Table_DeliveryRiskAnswers.processedTableData || []; return tableData.length > 0 ? tableData.map((currentRow, currentIndex) => (!Table_DeliveryRiskAnswers.updatedRowIndices.includes(currentIndex))) : !Table_DeliveryRiskAnswers.updatedRowIndices.includes(currentIndex) })()}}",
       "isDiscardVisible": true,
       "isEditable": false,
-      "isSaveDisabled": "{{Table_DeliveryRiskAnswers.processedTableData.map((currentRow, currentIndex) => ( !Table_MasterplanningRiskAnswer.updatedRowIndices.includes(currentIndex)))}}",
+      "isSaveDisabled": "{{(() => { const tableData = Table_DeliveryRiskAnswers.processedTableData || []; return tableData.length > 0 ? tableData.map((currentRow, currentIndex) => (!Table_DeliveryRiskAnswers.updatedRowIndices.includes(currentIndex))) : !Table_DeliveryRiskAnswers.updatedRowIndices.includes(currentIndex) })()}}",
       "isSaveVisible": true,
       "isVisible": true,
       "label": "Save / Discard",
       "notation": "standard",
+      "onSave": "{{Update_DeliveryRisks.run().then(() => {showAlert(\"Updated Delivery risk question answer\", \"success\"); Select_DRiskQuestionAnswers.run()}).catch(err => showAlert(err.message, \"error\"))}}",
       "originalId": "EditActions1",
       "saveActionLabel": "Save",
       "saveBorderRadius": "{{Table_DeliveryRiskAnswers.processedTableData.map((currentRow, currentIndex) => ( (appsmith.theme.borderRadius.appBorderRadius)))}}",

@@ -11,7 +11,8 @@ insert into projects.project_assessment (
 	stated_post_project_lt_cost,
 	stated_post_project_lt_ghg_emissions,
 	calculated_by_employee_id,
-	manual_calculation
+	manual_calculation,
+	calculation_date
 )
 values (
 	{{Form_CreateProjectAssessment.formData.project_work_id}},
@@ -25,5 +26,6 @@ values (
 	{{Form_CreateEstimates.formData.stated_post_project_lt_cost}},
 	{{Form_CreateEstimates.formData.stated_post_project_lt_ghg_emissions}},
 	{{Form_CreateEstimates.formData.calculated_by_employee_id}},
-	{{Form_CreateEstimates.formData.manual_calculation}}
+	{{Form_CreateEstimates.formData.manual_calculation}},
+	{{Form_CreateEstimates.formData.calculation_date}}
 )
