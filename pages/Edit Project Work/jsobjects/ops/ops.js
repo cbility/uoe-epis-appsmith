@@ -15,6 +15,11 @@ export default {
 		}
 	},
 	
+	async calculateGrossCost() {
+		const triggeredRow = Table_ProjectCosts.triggeredRow;
+		Table_ProjectCosts.setData()
+	}
+	
 	async insertInternalProject () {
 		// begin transaction
 		await BEGIN.run();

@@ -1,58 +1,21 @@
 export default {
-	insertProjectWork () {
-		Insert_ProjectWork.run().then(
-			(inserted_rows) => {
-				showAlert('Project work created', 'success'); 
-				storeValue("projectWork", inserted_rows[0]).then(
-					() => {
-						Form_CreateEmployee.setVisibility(false);
-						Select_ProjectCosts.run().then(
-							() => Table_ProjectCosts.setVisibility(true));
-					});
-			}).catch((err) => {
-			showAlert(err.message, 'warning');
-		});
-	},
 
-	async insertInternalProject () {
-		// begin transaction
-		await BEGIN.run();
+	addSection() {
 		try {
-			// create project
-			const response = await Insert_Internal_Project.run(); // gets data directly from form
-			console.log(response);
-			const projectId = response[0].project_id;
-			// insert internal details
-			await Insert_InternalDetails.run({projectId}); // gets data directly from form
-			// commit
-			await COMMIT.run();
-			// display success message
-			showAlert("Inserted project " + Insert_Form.formData.project_code, "success")
+			options.section.push({label: Input_Section.text, value: Input_Section.text});
+			showAlert("New Section added and available to select", "success");
+			closeModal(Modal_AddSection.name);
 		} catch (err) {
-			// display error message
-			showAlert(err.message + ' Rolling back changes...', "error");
-			await ROLLBACK.run();
-			throw err; //rethrow so promise rejects
+			showAlert("Error while adding new Section: " + err.message, "error");
 		}
 	},
-
-	async deleteProject () {
-		// begin transaction
-		await BEGIN.run();
+	addDepartment() {
 		try {
-			// delete internal details
-			await Delete_InternalDetails.run(); // gets id directly from table
-			// delete project
-			await Delete_Project.run(); // gets id directly from table
-			// commit
-			await COMMIT.run();
-			// display success message
-			showAlert("Deleted project " + data_table.selectedRow.project_code, "success")
+			options.department.push({label: Input_Department.text, value: Input_Department.text});
+			showAlert("New Department added and available to select", "success");
+			closeModal(Modal_AddDepartment.name);
 		} catch (err) {
-			// display error message
-			showAlert(err.message + ' Rolling back changes...', "error");
-			await ROLLBACK.run();
-			throw err; //rethrow so promise rejects
+			showAlert("Error while adding new Department: " + err.message, "error");
 		}
 	}
 }

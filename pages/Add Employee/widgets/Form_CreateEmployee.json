@@ -5,7 +5,7 @@
   "borderColor": "#fff",
   "borderRadius": "{{appsmith.theme.borderRadius.appBorderRadius}}",
   "borderWidth": "0",
-  "bottomRow": 83,
+  "bottomRow": 71,
   "bottomRowBeforeCollapse": 58,
   "boxShadow": "{{appsmith.theme.boxShadow.appBoxShadow}}",
   "childStylesheet": {
@@ -281,7 +281,7 @@
     "buttonColor": "#041e42",
     "buttonVariant": "SECONDARY"
   },
-  "rightColumn": 64,
+  "rightColumn": 60,
   "schema": {
     "__root_schema__": {
       "accessor": "__root_schema__",
@@ -303,7 +303,7 @@
           "isCustomField": false,
           "isDisabled": false,
           "isRequired": false,
-          "isVisible": true,
+          "isVisible": false,
           "label": "Can Approve Cfis",
           "labelTextSize": "0.875rem",
           "originalIdentifier": "can_approve_cfis",
@@ -459,7 +459,7 @@
           "isDisabled": false,
           "isFilterable": true,
           "isRequired": false,
-          "isVisible": true,
+          "isVisible": false,
           "label": "Line Manager",
           "labelTextSize": "0.875rem",
           "options": "{{options.employee}}",

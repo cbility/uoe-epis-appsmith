@@ -1,6 +1,6 @@
 {
-  "gitSyncId": "6a60d6b58645f77de1f5ec75_a31974b7-83e0-403c-8175-12716bd95cb4",
-  "id": "Add Employee_ops.deleteProject",
+  "gitSyncId": "6a60d6b58645f77de1f5ec75_f0554676-190f-4aa9-85dd-b411e047244f",
+  "id": "Add Employee_ops.addDepartment",
   "pluginId": "js-plugin",
   "pluginType": "JS",
   "unpublishedAction": {
@@ -22,8 +22,8 @@
         "key": "body"
       }
     ],
-    "fullyQualifiedName": "ops.deleteProject",
-    "name": "deleteProject",
+    "fullyQualifiedName": "ops.addDepartment",
+    "name": "addDepartment",
     "pageId": "Add Employee",
     "runBehaviour": "MANUAL",
     "userSetOnLoad": false
