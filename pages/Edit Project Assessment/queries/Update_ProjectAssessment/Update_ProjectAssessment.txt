@@ -1,0 +1,17 @@
+update projects.project_assessment set
+--assessment
+emission_source_id = {{Form_UpdateProjectAssessment.formData.emission_source_id}},
+baseline_demand_per_annum = {{Form_UpdateProjectAssessment.formData.baseline_demand_per_annum}},
+baseline_measurement_type = {{Form_UpdateProjectAssessment.formData.baseline_measurement_type}},
+post_project_demand_per_annum = {{Form_UpdateProjectAssessment.formData.post_project_demand_per_annum}},
+emission_factor_data_source_id = {{Form_UpdateProjectAssessment.formData.emission_factor_data_source_id}},
+-- assessment calculation
+stated_baseline_lt_cost = {{Form_UpdateEstimates.formData.stated_baseline_lt_cost}},
+stated_baseline_lt_ghg_emissions = {{Form_UpdateEstimates.formData.stated_baseline_lt_ghg_emissions}},
+stated_post_project_lt_cost = {{Form_UpdateEstimates.formData.stated_post_project_lt_cost}},
+stated_post_project_lt_ghg_emissions = {{Form_UpdateEstimates.formData.stated_post_project_lt_ghg_emissions}},
+calculated_by_employee_id = {{Form_UpdateEstimates.formData.calculated_by_employee_id}},
+checked_by_employee_id = {{Form_UpdateEstimates.formData.checked_by_employee_id}},
+manual_calculation = {{Form_UpdateEstimates.formData.manual_calculation}}
+
+where project_assessment_id = {{appsmith.store.projectAssessment.project_assessment_id}}

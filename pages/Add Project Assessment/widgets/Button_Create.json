@@ -1,0 +1,60 @@
+{
+  "animateLoading": true,
+  "borderRadius": "{{appsmith.theme.borderRadius.appBorderRadius}}",
+  "bottomRow": 91,
+  "boxShadow": "none",
+  "buttonColor": "#041e42",
+  "buttonVariant": "PRIMARY",
+  "disabledWhenInvalid": false,
+  "dynamicBindingPathList": [
+    {
+      "key": "borderRadius"
+    },
+    {
+      "key": "isDisabled"
+    }
+  ],
+  "dynamicPropertyPathList": [
+    {
+      "key": "onClick"
+    },
+    {
+      "key": "isDisabled"
+    }
+  ],
+  "dynamicTriggerPathList": [
+    {
+      "key": "onClick"
+    }
+  ],
+  "isDefaultClickDisabled": true,
+  "isDisabled": "{{!Form_CreateProjectAssessment.isValid || !Form_CreateEstimates.isValid}}",
+  "isLoading": false,
+  "isVisible": true,
+  "key": "cixockdd6i",
+  "leftColumn": 57,
+  "minWidth": 120,
+  "mobileBottomRow": 92,
+  "mobileLeftColumn": 48,
+  "mobileRightColumn": 64,
+  "mobileTopRow": 88,
+  "needsErrorInfo": false,
+  "onClick": "{{ops.createProjectAssessment()}}",
+  "originalBottomRow": 91,
+  "originalTopRow": 87,
+  "parentColumnSpace": 24.0625,
+  "parentId": "0",
+  "parentRowSpace": 10,
+  "placement": "CENTER",
+  "recaptchaType": "V3",
+  "renderMode": "CANVAS",
+  "resetFormOnClick": false,
+  "responsiveBehavior": "hug",
+  "rightColumn": 64,
+  "text": "Create",
+  "topRow": 87,
+  "type": "BUTTON_WIDGET",
+  "version": 1,
+  "widgetId": "32zi5yk1o4",
+  "widgetName": "Button_Create"
+}

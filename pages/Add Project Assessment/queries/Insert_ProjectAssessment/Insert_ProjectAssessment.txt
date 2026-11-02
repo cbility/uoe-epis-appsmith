@@ -1,0 +1,31 @@
+insert into projects.project_assessment (
+	project_work_id,
+	emission_source_id,
+	baseline_demand_per_annum,
+	baseline_measurement_type,
+	post_project_demand_per_annum,
+	emission_factor_data_source_id,
+	--estimates
+	stated_baseline_lt_cost,
+	stated_baseline_lt_ghg_emissions,
+	stated_post_project_lt_cost,
+	stated_post_project_lt_ghg_emissions,
+	calculated_by_employee_id,
+	manual_calculation,
+	calculation_date
+)
+values (
+	{{Form_CreateProjectAssessment.formData.project_work_id}},
+	{{Form_CreateProjectAssessment.formData.emission_source_id}},
+	{{Form_CreateProjectAssessment.formData.baseline_demand_per_annum}},
+	{{Form_CreateProjectAssessment.formData.baseline_measurement_type}},
+	{{Form_CreateProjectAssessment.formData.post_project_demand_per_annum}},
+	{{Form_CreateProjectAssessment.formData.emission_factor_data_source_id}},
+	{{Form_CreateEstimates.formData.stated_baseline_lt_cost}},
+	{{Form_CreateEstimates.formData.stated_baseline_lt_ghg_emissions}},
+	{{Form_CreateEstimates.formData.stated_post_project_lt_cost}},
+	{{Form_CreateEstimates.formData.stated_post_project_lt_ghg_emissions}},
+	{{Form_CreateEstimates.formData.calculated_by_employee_id}},
+	{{Form_CreateEstimates.formData.manual_calculation}},
+	{{Form_CreateEstimates.formData.calculation_date}}
+)

@@ -23,7 +23,7 @@
   "parentId": "zi8fjakv8o",
   "parentRowSpace": 10,
   "rightColumn": 63,
-  "text": "Are you sure you want to delete {{data_table.selectedRow.project_code ? data_table.selectedRow.project_code + \": \": \"\"}}{{data_table.selectedRow.energy_project_name}}?",
+  "text": "Are you sure you want to delete the record for project work {{appsmith.store.projectWork.description_of_work}}?",
   "textAlign": "LEFT",
   "textColor": "#231F20",
   "topRow": 6,

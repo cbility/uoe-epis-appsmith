@@ -39,7 +39,7 @@
     "commentary",
     "EditActions1"
   ],
-  "columnUpdatedAt": 1786524082522,
+  "columnUpdatedAt": 1793614285828,
   "columnWidthMap": {
     "commentary": 572,
     "description_of_work": 294,
@@ -125,9 +125,16 @@
     },
     {
       "key": "primaryColumns.milestone_date.isCellEditable"
+    },
+    {
+      "key": "primaryColumns.EditActions1.onSave"
     }
   ],
-  "dynamicTriggerPathList": [],
+  "dynamicTriggerPathList": [
+    {
+      "key": "primaryColumns.EditActions1.onSave"
+    }
+  ],
   "enableClientSideSearch": true,
   "endOfData": false,
   "flexVerticalAlignment": "start",
@@ -177,14 +184,15 @@
       "isCellVisible": true,
       "isDerived": true,
       "isDisabled": false,
-      "isDiscardDisabled": "{{Table_Programme.processedTableData.map((currentRow, currentIndex) => ( !Table_MasterplanningRiskAnswer.updatedRowIndices.includes(currentIndex)))}}",
+      "isDiscardDisabled": "{{(() => { const tableData = Table_Programme.processedTableData || []; return tableData.length > 0 ? tableData.map((currentRow, currentIndex) => (!Table_Programme.updatedRowIndices.includes(currentIndex))) : !Table_Programme.updatedRowIndices.includes(currentIndex) })()}}",
       "isDiscardVisible": true,
       "isEditable": false,
-      "isSaveDisabled": "{{Table_Programme.processedTableData.map((currentRow, currentIndex) => ( !Table_MasterplanningRiskAnswer.updatedRowIndices.includes(currentIndex)))}}",
+      "isSaveDisabled": "{{(() => { const tableData = Table_Programme.processedTableData || []; return tableData.length > 0 ? tableData.map((currentRow, currentIndex) => (!Table_Programme.updatedRowIndices.includes(currentIndex))) : !Table_Programme.updatedRowIndices.includes(currentIndex) })()}}",
       "isSaveVisible": true,
       "isVisible": true,
       "label": "Save / Discard",
       "notation": "standard",
+      "onSave": "{{Update_Programme.run().then(() => Select_Programme.run().then( () => showAlert(\"Programme updated.\", \"success\")), err => showAlert(\"Programme update failed with error: \" + err.message, \"error\"))}}",
       "originalId": "EditActions1",
       "saveActionLabel": "Save",
       "saveBorderRadius": "{{Table_Programme.processedTableData.map((currentRow, currentIndex) => ( (appsmith.theme.borderRadius.appBorderRadius)))}}",
@@ -292,7 +300,7 @@
       "alias": "milestone_date",
       "allowCellWrapping": false,
       "allowSameOptionsInNewRow": true,
-      "columnType": "text",
+      "columnType": "date",
       "computedValue": "{{(() => { const tableData = Table_Programme.processedTableData || []; return tableData.length > 0 ? tableData.map((currentRow, currentIndex) => (currentRow[\"milestone_date\"])) : milestone_date })()}}",
       "currencyCode": "USD",
       "decimals": 0,
@@ -312,10 +320,13 @@
       "label": "Date",
       "notation": "standard",
       "originalId": "milestone_date",
+      "outputFormat": "YYYY-MM-DD",
       "sticky": "",
       "textSize": "0.875rem",
       "thousandSeparator": true,
-      "validation": {},
+      "validation": {
+        "isColumnEditableCellRequired": true
+      },
       "verticalAlignment": "CENTER",
       "width": 150
     },

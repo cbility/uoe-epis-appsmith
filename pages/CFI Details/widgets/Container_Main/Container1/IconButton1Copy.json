@@ -31,7 +31,7 @@
   "renderMode": "CANVAS",
   "responsiveBehavior": "hug",
   "rightColumn": 11,
-  "tooltip": "Select a project work row above to see the detailed costs.",
+  "tooltip": "Select a project work row above to see the detailed costs. Edit costs by editing the project work row.",
   "topRow": 30,
   "type": "ICON_BUTTON_WIDGET",
   "version": 1,

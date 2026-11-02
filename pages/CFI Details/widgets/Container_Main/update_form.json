@@ -5,7 +5,7 @@
   "borderColor": "#fff",
   "borderRadius": "{{appsmith.theme.borderRadius.appBorderRadius}}",
   "borderWidth": "0",
-  "bottomRow": 147,
+  "bottomRow": 114,
   "bottomRowBeforeCollapse": 90,
   "boxShadow": "{{appsmith.theme.boxShadow.appBoxShadow}}",
   "childStylesheet": {
@@ -372,6 +372,21 @@
     },
     {
       "key": "schema.__root_schema__.children.revision_notes.isDisabled"
+    },
+    {
+      "key": "schema.__root_schema__.children.projected_start_date.defaultValue"
+    },
+    {
+      "key": "schema.__root_schema__.children.projected_start_date.borderRadius"
+    },
+    {
+      "key": "schema.__root_schema__.children.projected_start_date.accentColor"
+    },
+    {
+      "key": "schema.__root_schema__.children.projected_start_date.tooltip"
+    },
+    {
+      "key": "schema.__root_schema__.children.projected_start_date.isDisabled"
     }
   ],
   "dynamicHeight": "FIXED",
@@ -465,6 +480,12 @@
     },
     {
       "key": "schema.__root_schema__.children.revision_notes.isDisabled"
+    },
+    {
+      "key": "schema.__root_schema__.children.projected_start_date.minDate"
+    },
+    {
+      "key": "schema.__root_schema__.children.projected_start_date.isDisabled"
     }
   ],
   "dynamicTriggerPathList": [
@@ -525,8 +546,7 @@
           "label": "Approver Employee Id",
           "labelTextSize": "0.875rem",
           "originalIdentifier": "approver_employee_id",
-          "position": 16,
-          "sourceData": null
+          "position": 17
         },
         "building_name": {
           "accentColor": "{{((sourceData, formData, fieldState) => ((appsmith.theme.colors.primaryColor)))(update_form.sourceData, update_form.formData, update_form.fieldState)}}",
@@ -548,7 +568,7 @@
           "labelTextSize": "0.875rem",
           "originalIdentifier": "building_name",
           "position": 7,
-          "sourceData": "MARCH BUILDING"
+          "sourceData": "MULTI LOCATION"
         },
         "building_number": {
           "accentColor": "{{((sourceData, formData, fieldState) => ((appsmith.theme.colors.primaryColor)))(update_form.sourceData, update_form.formData, update_form.fieldState)}}",
@@ -570,7 +590,7 @@
           "labelTextSize": "0.875rem",
           "originalIdentifier": "building_number",
           "position": 8,
-          "sourceData": 647
+          "sourceData": 717
         },
         "cfi_approved_date": {
           "accentColor": "{{((sourceData, formData, fieldState) => ((appsmith.theme.colors.primaryColor)))(update_form.sourceData, update_form.formData, update_form.fieldState)}}",
@@ -591,8 +611,7 @@
           "label": "Approval Date",
           "labelTextSize": "0.875rem",
           "originalIdentifier": "cfi_approved_date",
-          "position": 15,
-          "sourceData": null,
+          "position": 16,
           "tooltip": "{{((sourceData, formData, fieldState) => (descriptions.cfi.cfi_approved_date))(update_form.sourceData, update_form.formData, update_form.fieldState)}}"
         },
         "cfi_no": {
@@ -615,7 +634,7 @@
           "labelTextSize": "0.875rem",
           "originalIdentifier": "cfi_no",
           "position": 6,
-          "sourceData": 1
+          "sourceData": 301
         },
         "cfi_status_name": {
           "accentColor": "{{((sourceData, formData, fieldState) => ((appsmith.theme.colors.primaryColor)))(update_form.sourceData, update_form.formData, update_form.fieldState)}}",
@@ -637,7 +656,7 @@
           "labelTextSize": "0.875rem",
           "originalIdentifier": "cfi_status_name",
           "position": 4,
-          "sourceData": "Draft"
+          "sourceData": "1. Draft"
         },
         "cfi_storage_location": {
           "accentColor": "{{((sourceData, formData, fieldState) => ((appsmith.theme.colors.primaryColor)))(update_form.sourceData, update_form.formData, update_form.fieldState)}}",
@@ -658,8 +677,7 @@
           "label": "File Storage Location",
           "labelTextSize": "0.875rem",
           "originalIdentifier": "cfi_storage_location",
-          "position": 13,
-          "sourceData": null,
+          "position": 14,
           "tooltip": "{{((sourceData, formData, fieldState) => (descriptions.cfi.cfi_storage_location))(update_form.sourceData, update_form.formData, update_form.fieldState)}}"
         },
         "cfi_submission_date": {
@@ -681,8 +699,7 @@
           "label": "Submission Date",
           "labelTextSize": "0.875rem",
           "originalIdentifier": "cfi_submission_date",
-          "position": 14,
-          "sourceData": null,
+          "position": 15,
           "tooltip": "{{((sourceData, formData, fieldState) => (descriptions.cfi.cfi_submission_date))(update_form.sourceData, update_form.formData, update_form.fieldState)}}"
         },
         "cfi_version_number": {
@@ -721,12 +738,12 @@
           "isCustomField": false,
           "isDisabled": "{{((sourceData, formData, fieldState) => (formData.explain_cost_differs_funding || !appsmith.store.cfi.cfi_editable))(update_form.sourceData, update_form.formData, update_form.fieldState)}}",
           "isRequired": false,
-          "isVisible": true,
+          "isVisible": false,
           "label": "Cost Differs Funding",
           "labelTextSize": "0.875rem",
           "onChange": "",
           "originalIdentifier": "cost_differs_funding",
-          "position": 17,
+          "position": 18,
           "sourceData": false,
           "tooltip": "{{((sourceData, formData, fieldState) => (descriptions.cfi.cost_differs_funding))(update_form.sourceData, update_form.formData, update_form.fieldState)}}"
         },
@@ -745,12 +762,11 @@
           "isDisabled": "{{((sourceData, formData, fieldState) => (!formData.cost_differs_funding))(update_form.sourceData, update_form.formData, update_form.fieldState)}}",
           "isRequired": "{{((sourceData, formData, fieldState) => (formData.cost_differs_funding))(update_form.sourceData, update_form.formData, update_form.fieldState)}}",
           "isSpellCheck": false,
-          "isVisible": true,
+          "isVisible": false,
           "label": "Explain Cost Differs Funding",
           "labelTextSize": "0.875rem",
           "originalIdentifier": "explain_cost_differs_funding",
-          "position": 18,
-          "sourceData": null,
+          "position": 19,
           "tooltip": "{{((sourceData, formData, fieldState) => (descriptions.cfi.explain_cost_differs_funding))(update_form.sourceData, update_form.formData, update_form.fieldState)}}",
           "validation": ""
         },
@@ -773,7 +789,7 @@
           "label": "Key Risks",
           "labelTextSize": "0.875rem",
           "originalIdentifier": "key_risks",
-          "position": 12,
+          "position": 13,
           "sourceData": "",
           "tooltip": "{{((sourceData, formData, fieldState) => (descriptions.cfi.key_risks))(update_form.sourceData, update_form.formData, update_form.fieldState)}}"
         },
@@ -792,12 +808,11 @@
           "isDisabled": "{{((sourceData, formData, fieldState) => (!appsmith.store.cfi.cfi_editable))(update_form.sourceData, update_form.formData, update_form.fieldState)}}",
           "isRequired": true,
           "isSpellCheck": false,
-          "isVisible": true,
+          "isVisible": false,
           "label": "Notes/Considerations",
           "labelTextSize": "0.875rem",
           "originalIdentifier": "notes",
-          "position": 2,
-          "sourceData": null
+          "position": 2
         },
         "previous_experience": {
           "accentColor": "{{((sourceData, formData, fieldState) => ((appsmith.theme.colors.primaryColor)))(update_form.sourceData, update_form.formData, update_form.fieldState)}}",
@@ -818,8 +833,7 @@
           "label": "Previous Experience",
           "labelTextSize": "0.875rem",
           "originalIdentifier": "previous_experience",
-          "position": 19,
-          "sourceData": null,
+          "position": 20,
           "tooltip": "{{((sourceData, formData, fieldState) => (descriptions.cfi.previous_experience))(update_form.sourceData, update_form.formData, update_form.fieldState)}}"
         },
         "priority_name": {
@@ -841,9 +855,9 @@
           "labelTextSize": "0.875rem",
           "options": "{{options.priority}}",
           "originalIdentifier": "priority_name",
-          "position": 10,
+          "position": 11,
           "serverSideFiltering": false,
-          "sourceData": null,
+          "sourceData": "1. High",
           "tooltip": "{{((sourceData, formData, fieldState) => (descriptions.cfi.priority_name))(update_form.sourceData, update_form.formData, update_form.fieldState)}}"
         },
         "project_id": {
@@ -866,7 +880,7 @@
           "labelTextSize": "0.875rem",
           "originalIdentifier": "project_id",
           "position": 3,
-          "sourceData": 1
+          "sourceData": 301
         },
         "project_summary": {
           "accentColor": "{{((sourceData, formData, fieldState) => ((appsmith.theme.colors.primaryColor)))(update_form.sourceData, update_form.formData, update_form.fieldState)}}",
@@ -888,7 +902,6 @@
           "labelTextSize": "0.875rem",
           "originalIdentifier": "project_summary",
           "position": 1,
-          "sourceData": null,
           "tooltip": "{{((sourceData, formData, fieldState) => (descriptions.cfi.project_summary))(update_form.sourceData, update_form.formData, update_form.fieldState)}}"
         },
         "projected_completion_date": {
@@ -908,16 +921,42 @@
           "isDisabled": "{{((sourceData, formData, fieldState) => (!appsmith.store.cfi.cfi_editable))(update_form.sourceData, update_form.formData, update_form.fieldState)}}",
           "isRequired": true,
           "isVisible": true,
-          "label": "Projected Completion Date",
+          "label": "Expected Completion Date",
           "labelTextSize": "0.875rem",
           "maxDate": "2121-12-31T18:29:00.000Z",
           "minDate": "2017-01-01T18:30:00.000+00:00",
           "originalIdentifier": "projected_completion_date",
-          "position": 9,
+          "position": 10,
           "shortcuts": false,
-          "sourceData": null,
           "timePrecision": "None",
           "tooltip": "{{((sourceData, formData, fieldState) => (descriptions.cfi.projected_completion_date))(update_form.sourceData, update_form.formData, update_form.fieldState)}}"
+        },
+        "projected_start_date": {
+          "accentColor": "{{((sourceData, formData, fieldState) => ((appsmith.theme.colors.primaryColor)))(update_form.sourceData, update_form.formData, update_form.fieldState)}}",
+          "accessor": "projected_start_date",
+          "borderRadius": "{{((sourceData, formData, fieldState) => ((appsmith.theme.borderRadius.appBorderRadius)))(update_form.sourceData, update_form.formData, update_form.fieldState)}}",
+          "boxShadow": "none",
+          "children": {},
+          "closeOnSelection": false,
+          "convertToISO": false,
+          "dataType": "null",
+          "dateFormat": "YYYY-MM-DD",
+          "defaultValue": "{{((sourceData, formData, fieldState) => (sourceData.projected_start_date))(update_form.sourceData, update_form.formData, update_form.fieldState)}}",
+          "fieldType": "Datepicker",
+          "identifier": "projected_start_date",
+          "isCustomField": false,
+          "isDisabled": "{{((sourceData, formData, fieldState) => (!appsmith.store.cfi.cfi_editable))(update_form.sourceData, update_form.formData, update_form.fieldState)}}",
+          "isRequired": true,
+          "isVisible": true,
+          "label": "Expected Start Date",
+          "labelTextSize": "0.875rem",
+          "maxDate": "2121-12-31T18:29:00.000Z",
+          "minDate": "2016-12-31T18:30:00.000Z",
+          "originalIdentifier": "projected_start_date",
+          "position": 9,
+          "shortcuts": false,
+          "timePrecision": "minute",
+          "tooltip": "{{((sourceData, formData, fieldState) => (descriptions.cfi.projected_start_date))(update_form.sourceData, update_form.formData, update_form.fieldState)}}"
         },
         "revision_notes": {
           "accentColor": "{{((sourceData, formData, fieldState) => ((appsmith.theme.colors.primaryColor)))(update_form.sourceData, update_form.formData, update_form.fieldState)}}",
@@ -938,8 +977,7 @@
           "label": "Revision Notes",
           "labelTextSize": "0.875rem",
           "originalIdentifier": "revision_notes",
-          "position": 0,
-          "sourceData": null
+          "position": 0
         },
         "risk_status": {
           "accentColor": "{{((sourceData, formData, fieldState) => ((appsmith.theme.colors.primaryColor)))(update_form.sourceData, update_form.formData, update_form.fieldState)}}",
@@ -960,9 +998,8 @@
           "labelTextSize": "0.875rem",
           "options": "{{options.risk_status}}",
           "originalIdentifier": "risk_status",
-          "position": 11,
+          "position": 12,
           "serverSideFiltering": false,
-          "sourceData": null,
           "tooltip": "{{((sourceData, formData, fieldState) => (descriptions.cfi.risk_status))(update_form.sourceData, update_form.formData, update_form.fieldState)}}"
         }
       },
@@ -979,26 +1016,15 @@
       "originalIdentifier": "__root_schema__",
       "position": -1,
       "sourceData": {
-        "approver_employee_id": null,
-        "building_name": "MARCH BUILDING",
-        "building_number": 647,
-        "cfi_approved_date": null,
-        "cfi_no": 1,
-        "cfi_status_name": "Draft",
-        "cfi_storage_location": null,
-        "cfi_submission_date": null,
+        "building_name": "MULTI LOCATION",
+        "building_number": 717,
+        "cfi_no": 301,
+        "cfi_status_name": "1. Draft",
         "cfi_version_number": 1,
         "cost_differs_funding": false,
-        "explain_cost_differs_funding": null,
         "key_risks": "",
-        "notes": null,
-        "previous_experience": null,
-        "priority_name": null,
-        "project_id": 1,
-        "project_summary": null,
-        "projected_completion_date": null,
-        "revision_notes": null,
-        "risk_status": null
+        "priority_name": "1. High",
+        "project_id": 301
       }
     }
   },
@@ -1013,7 +1039,7 @@
     "buttonVariant": "PRIMARY"
   },
   "title": "",
-  "topRow": 20,
+  "topRow": 18,
   "topRowBeforeCollapse": 6,
   "type": "JSON_FORM_WIDGET",
   "version": 1,

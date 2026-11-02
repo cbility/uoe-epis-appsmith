@@ -1,0 +1,1 @@
+delete from projects.project_assessment where project_assessment_id = {{appsmith.store.projectAssessment.project_assessment_id}}

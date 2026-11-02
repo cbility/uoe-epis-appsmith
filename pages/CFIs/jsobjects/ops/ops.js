@@ -1,4 +1,8 @@
 export default {
+	async loadCFIs() {
+		// Manually run this query on page load so that it picks up the defaults from URL parameters
+		await Select_CFIs.run();
+	},
 	async updateProject () {
 		// begin transaction
 		await BEGIN.run();

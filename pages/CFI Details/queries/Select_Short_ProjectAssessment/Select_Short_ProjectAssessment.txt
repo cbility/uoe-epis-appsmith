@@ -1,5 +1,5 @@
 select
-	--project_assessment_id,
+	project_assessment_id,
 	--project_work_id,
 	description_of_work,
 	network_area_name, 
@@ -27,10 +27,11 @@ select
 	expected_annual_demand_savings,
 	expected_annual_cost_savings,
 	expected_annual_ghg_savings,
-	unit
-	--est_savings_start,
+	unit,
+	-- est_savings_start,
 	--est_savings_end,
-	--measured_annual_demand_savings
+	--measured_annual_demand_savings,
+	persistence_factor
 from
 	projects.project_assessment_view
 where

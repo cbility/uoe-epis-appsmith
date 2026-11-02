@@ -92,6 +92,26 @@
     {
       "id": "Add Project Work",
       "isDefault": false
+    },
+    {
+      "id": "Edit Project Assessment",
+      "isDefault": false
+    },
+    {
+      "id": "Edit Project Funding",
+      "isDefault": false
+    },
+    {
+      "id": "Add Project Budget",
+      "isDefault": false
+    },
+    {
+      "id": "Add Project Assessment",
+      "isDefault": false
+    },
+    {
+      "id": "Add Employee",
+      "isDefault": false
     }
   ],
   "unpublishedAppLayout": {

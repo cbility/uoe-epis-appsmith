@@ -1,0 +1,880 @@
+{
+  "animateLoading": true,
+  "autoGenerateForm": false,
+  "backgroundColor": "#FFFFFF",
+  "borderColor": "#fff",
+  "borderRadius": "{{appsmith.theme.borderRadius.appBorderRadius}}",
+  "borderWidth": "0",
+  "bottomRow": 62,
+  "bottomRowBeforeCollapse": 90,
+  "boxShadow": "{{appsmith.theme.boxShadow.appBoxShadow}}",
+  "childStylesheet": {
+    "ARRAY": {
+      "accentColor": "{{appsmith.theme.colors.primaryColor}}",
+      "borderRadius": "{{appsmith.theme.borderRadius.appBorderRadius}}",
+      "boxShadow": "none",
+      "cellBorderRadius": "{{appsmith.theme.borderRadius.appBorderRadius}}",
+      "cellBoxShadow": "none"
+    },
+    "CHECKBOX": {
+      "accentColor": "{{appsmith.theme.colors.primaryColor}}",
+      "borderRadius": "{{appsmith.theme.borderRadius.appBorderRadius}}"
+    },
+    "CURRENCY_INPUT": {
+      "accentColor": "{{appsmith.theme.colors.primaryColor}}",
+      "borderRadius": "{{appsmith.theme.borderRadius.appBorderRadius}}",
+      "boxShadow": "none"
+    },
+    "DATEPICKER": {
+      "accentColor": "{{appsmith.theme.colors.primaryColor}}",
+      "borderRadius": "{{appsmith.theme.borderRadius.appBorderRadius}}",
+      "boxShadow": "none"
+    },
+    "EMAIL_INPUT": {
+      "accentColor": "{{appsmith.theme.colors.primaryColor}}",
+      "borderRadius": "{{appsmith.theme.borderRadius.appBorderRadius}}",
+      "boxShadow": "none"
+    },
+    "MULTILINE_TEXT_INPUT": {
+      "accentColor": "{{appsmith.theme.colors.primaryColor}}",
+      "borderRadius": "{{appsmith.theme.borderRadius.appBorderRadius}}",
+      "boxShadow": "none"
+    },
+    "MULTISELECT": {
+      "accentColor": "{{appsmith.theme.colors.primaryColor}}",
+      "borderRadius": "{{appsmith.theme.borderRadius.appBorderRadius}}",
+      "boxShadow": "none"
+    },
+    "NUMBER_INPUT": {
+      "accentColor": "{{appsmith.theme.colors.primaryColor}}",
+      "borderRadius": "{{appsmith.theme.borderRadius.appBorderRadius}}",
+      "boxShadow": "none"
+    },
+    "OBJECT": {
+      "borderRadius": "{{appsmith.theme.borderRadius.appBorderRadius}}",
+      "boxShadow": "none",
+      "cellBorderRadius": "{{appsmith.theme.borderRadius.appBorderRadius}}",
+      "cellBoxShadow": "none"
+    },
+    "PASSWORD_INPUT": {
+      "accentColor": "{{appsmith.theme.colors.primaryColor}}",
+      "borderRadius": "{{appsmith.theme.borderRadius.appBorderRadius}}",
+      "boxShadow": "none"
+    },
+    "PHONE_NUMBER_INPUT": {
+      "accentColor": "{{appsmith.theme.colors.primaryColor}}",
+      "borderRadius": "{{appsmith.theme.borderRadius.appBorderRadius}}",
+      "boxShadow": "none"
+    },
+    "RADIO_GROUP": {
+      "accentColor": "{{appsmith.theme.colors.primaryColor}}",
+      "boxShadow": "none"
+    },
+    "SELECT": {
+      "accentColor": "{{appsmith.theme.colors.primaryColor}}",
+      "borderRadius": "{{appsmith.theme.borderRadius.appBorderRadius}}",
+      "boxShadow": "none"
+    },
+    "SWITCH": {
+      "accentColor": "{{appsmith.theme.colors.primaryColor}}",
+      "boxShadow": "none"
+    },
+    "TEXT_INPUT": {
+      "accentColor": "{{appsmith.theme.colors.primaryColor}}",
+      "borderRadius": "{{appsmith.theme.borderRadius.appBorderRadius}}",
+      "boxShadow": "none"
+    }
+  },
+  "disabledWhenInvalid": true,
+  "displayName": "JSON Form",
+  "dynamicBindingPathList": [
+    {
+      "key": "schema.__root_schema__.defaultValue"
+    },
+    {
+      "key": "sourceData"
+    },
+    {
+      "key": "schema.__root_schema__.borderRadius"
+    },
+    {
+      "key": "schema.__root_schema__.cellBorderRadius"
+    },
+    {
+      "key": "resetButtonStyles.borderRadius"
+    },
+    {
+      "key": "borderRadius"
+    },
+    {
+      "key": "boxShadow"
+    },
+    {
+      "key": "submitButtonStyles.borderRadius"
+    },
+    {
+      "key": "schema.__root_schema__.children.project_work_id.defaultValue"
+    },
+    {
+      "key": "schema.__root_schema__.children.project_work_id.borderRadius"
+    },
+    {
+      "key": "schema.__root_schema__.children.project_work_id.accentColor"
+    },
+    {
+      "key": "schema.__root_schema__.children.project_assessment_id.defaultValue"
+    },
+    {
+      "key": "schema.__root_schema__.children.project_assessment_id.borderRadius"
+    },
+    {
+      "key": "schema.__root_schema__.children.project_assessment_id.accentColor"
+    },
+    {
+      "key": "schema.__root_schema__.children.emission_source_id.defaultValue"
+    },
+    {
+      "key": "schema.__root_schema__.children.emission_source_id.borderRadius"
+    },
+    {
+      "key": "schema.__root_schema__.children.emission_source_id.accentColor"
+    },
+    {
+      "key": "schema.__root_schema__.children.baseline_demand_per_annum.defaultValue"
+    },
+    {
+      "key": "schema.__root_schema__.children.baseline_demand_per_annum.borderRadius"
+    },
+    {
+      "key": "schema.__root_schema__.children.baseline_demand_per_annum.accentColor"
+    },
+    {
+      "key": "schema.__root_schema__.children.baseline_measurement_type.defaultValue"
+    },
+    {
+      "key": "schema.__root_schema__.children.baseline_measurement_type.borderRadius"
+    },
+    {
+      "key": "schema.__root_schema__.children.baseline_measurement_type.accentColor"
+    },
+    {
+      "key": "schema.__root_schema__.children.stated_baseline_lt_cost.defaultValue"
+    },
+    {
+      "key": "schema.__root_schema__.children.stated_baseline_lt_cost.borderRadius"
+    },
+    {
+      "key": "schema.__root_schema__.children.stated_baseline_lt_cost.accentColor"
+    },
+    {
+      "key": "schema.__root_schema__.children.stated_post_project_lt_cost.defaultValue"
+    },
+    {
+      "key": "schema.__root_schema__.children.stated_post_project_lt_cost.borderRadius"
+    },
+    {
+      "key": "schema.__root_schema__.children.stated_post_project_lt_cost.accentColor"
+    },
+    {
+      "key": "schema.__root_schema__.children.calculation_date.defaultValue"
+    },
+    {
+      "key": "schema.__root_schema__.children.calculation_date.borderRadius"
+    },
+    {
+      "key": "schema.__root_schema__.children.calculation_date.accentColor"
+    },
+    {
+      "key": "schema.__root_schema__.children.post_project_demand_per_annum.defaultValue"
+    },
+    {
+      "key": "schema.__root_schema__.children.post_project_demand_per_annum.borderRadius"
+    },
+    {
+      "key": "schema.__root_schema__.children.post_project_demand_per_annum.accentColor"
+    },
+    {
+      "key": "schema.__root_schema__.children.post_project_measurement_type.borderRadius"
+    },
+    {
+      "key": "schema.__root_schema__.children.post_project_measurement_type.accentColor"
+    },
+    {
+      "key": "schema.__root_schema__.children.stated_baseline_lt_ghg_emissions.defaultValue"
+    },
+    {
+      "key": "schema.__root_schema__.children.stated_baseline_lt_ghg_emissions.borderRadius"
+    },
+    {
+      "key": "schema.__root_schema__.children.stated_baseline_lt_ghg_emissions.accentColor"
+    },
+    {
+      "key": "schema.__root_schema__.children.stated_post_project_lt_ghg_emissions.defaultValue"
+    },
+    {
+      "key": "schema.__root_schema__.children.stated_post_project_lt_ghg_emissions.borderRadius"
+    },
+    {
+      "key": "schema.__root_schema__.children.stated_post_project_lt_ghg_emissions.accentColor"
+    },
+    {
+      "key": "schema.__root_schema__.children.emission_factor_data_source_id.defaultValue"
+    },
+    {
+      "key": "schema.__root_schema__.children.emission_factor_data_source_id.borderRadius"
+    },
+    {
+      "key": "schema.__root_schema__.children.emission_factor_data_source_id.accentColor"
+    },
+    {
+      "key": "schema.__root_schema__.children.calculated_by_employee_id.defaultValue"
+    },
+    {
+      "key": "schema.__root_schema__.children.calculated_by_employee_id.borderRadius"
+    },
+    {
+      "key": "schema.__root_schema__.children.calculated_by_employee_id.accentColor"
+    },
+    {
+      "key": "schema.__root_schema__.children.emission_factor_group_id.defaultValue"
+    },
+    {
+      "key": "schema.__root_schema__.children.emission_factor_group_id.borderRadius"
+    },
+    {
+      "key": "schema.__root_schema__.children.emission_factor_group_id.accentColor"
+    },
+    {
+      "key": "schema.__root_schema__.children.cost_category_id.defaultValue"
+    },
+    {
+      "key": "schema.__root_schema__.children.cost_category_id.borderRadius"
+    },
+    {
+      "key": "schema.__root_schema__.children.cost_category_id.accentColor"
+    },
+    {
+      "key": "schema.__root_schema__.children.emission_source_id.options"
+    },
+    {
+      "key": "schema.__root_schema__.children.baseline_measurement_type.options"
+    },
+    {
+      "key": "schema.__root_schema__.children.baseline_demand_per_annum.validation"
+    },
+    {
+      "key": "schema.__root_schema__.children.post_project_measurement_type.defaultValue"
+    },
+    {
+      "key": "schema.__root_schema__.children.calculated_by_employee_id.options"
+    },
+    {
+      "key": "schema.__root_schema__.children.emission_factor_data_source_id.options"
+    },
+    {
+      "key": "schema.__root_schema__.children.emission_factor_group_id.options"
+    },
+    {
+      "key": "schema.__root_schema__.children.description_of_work.defaultValue"
+    },
+    {
+      "key": "schema.__root_schema__.children.description_of_work.borderRadius"
+    },
+    {
+      "key": "schema.__root_schema__.children.description_of_work.accentColor"
+    },
+    {
+      "key": "schema.__root_schema__.children.cost_category_id.options"
+    },
+    {
+      "key": "schema.__root_schema__.children.manual_calculation.defaultValue"
+    },
+    {
+      "key": "schema.__root_schema__.children.manual_calculation.accentColor"
+    },
+    {
+      "key": "schema.__root_schema__.children.checked_by_employee_id.defaultValue"
+    },
+    {
+      "key": "schema.__root_schema__.children.checked_by_employee_id.borderRadius"
+    },
+    {
+      "key": "schema.__root_schema__.children.checked_by_employee_id.accentColor"
+    },
+    {
+      "key": "schema.__root_schema__.children.checked_by_employee_id.options"
+    }
+  ],
+  "dynamicHeight": "FIXED",
+  "dynamicPropertyPathList": [
+    {
+      "key": "schema.__root_schema__.children.date_of_birth.defaultValue"
+    },
+    {
+      "key": "borderRadius"
+    },
+    {
+      "key": "schema.__root_schema__.children.is_internal.defaultValue"
+    },
+    {
+      "key": "schema.__root_schema__.children.is_legacy.defaultValue"
+    },
+    {
+      "key": "schema.__root_schema__.children.project_code.isRequired"
+    },
+    {
+      "key": "schema.__root_schema__.children.inception_date.isRequired"
+    },
+    {
+      "key": "schema.__root_schema__.children.inception_date.maxDate"
+    },
+    {
+      "key": "schema.__root_schema__.children.energy_risk_status.isRequired"
+    },
+    {
+      "key": "schema.__root_schema__.children.project_code.isDisabled"
+    },
+    {
+      "key": "sourceData"
+    },
+    {
+      "key": "schema.__root_schema__.children.projected_completion_date.isDisabled"
+    },
+    {
+      "key": "schema.__root_schema__.children.explain_cost_differs_funding.isDisabled"
+    },
+    {
+      "key": "onSubmit"
+    },
+    {
+      "key": "schema.__root_schema__.children.calculation_date.defaultValue"
+    },
+    {
+      "key": "schema.__root_schema__.children.manual_calculation.defaultValue"
+    }
+  ],
+  "dynamicTriggerPathList": [
+    {
+      "key": "onSubmit"
+    }
+  ],
+  "fieldLimitExceeded": false,
+  "fixedFooter": false,
+  "hideCard": false,
+  "iconSVG": "/static/media/icon.6bacf7df.svg",
+  "isLoading": false,
+  "isVisible": true,
+  "key": "h9l9ozr8op",
+  "labelTextSize": "0.875rem",
+  "leftColumn": 0,
+  "maxDynamicHeight": 9000,
+  "minDynamicHeight": 4,
+  "onSubmit": "{{ops.safeCalculateFigures()}}",
+  "originalBottomRow": 100,
+  "originalTopRow": 15,
+  "parentColumnSpace": 16.3125,
+  "parentId": "wv2fx5f4el",
+  "parentRowSpace": 10,
+  "renderMode": "CANVAS",
+  "resetButtonLabel": "",
+  "resetButtonStyles": {
+    "borderRadius": "{{appsmith.theme.borderRadius.appBorderRadius}}",
+    "boxShadow": "none",
+    "buttonColor": "#041e42",
+    "buttonVariant": "SECONDARY"
+  },
+  "rightColumn": 57,
+  "schema": {
+    "__root_schema__": {
+      "accessor": "__root_schema__",
+      "borderRadius": "{{((sourceData, formData, fieldState) => ((appsmith.theme.borderRadius.appBorderRadius)))(Form_UpdateProjectAssessment.sourceData, Form_UpdateProjectAssessment.formData, Form_UpdateProjectAssessment.fieldState)}}",
+      "boxShadow": "none",
+      "cellBorderRadius": "{{((sourceData, formData, fieldState) => ((appsmith.theme.borderRadius.appBorderRadius)))(Form_UpdateProjectAssessment.sourceData, Form_UpdateProjectAssessment.formData, Form_UpdateProjectAssessment.fieldState)}}",
+      "cellBoxShadow": "none",
+      "children": {
+        "baseline_demand_per_annum": {
+          "accentColor": "{{((sourceData, formData, fieldState) => ((appsmith.theme.colors.primaryColor)))(Form_UpdateProjectAssessment.sourceData, Form_UpdateProjectAssessment.formData, Form_UpdateProjectAssessment.fieldState)}}",
+          "accessor": "baseline_demand_per_annum",
+          "borderRadius": "{{((sourceData, formData, fieldState) => ((appsmith.theme.borderRadius.appBorderRadius)))(Form_UpdateProjectAssessment.sourceData, Form_UpdateProjectAssessment.formData, Form_UpdateProjectAssessment.fieldState)}}",
+          "boxShadow": "none",
+          "children": {},
+          "dataType": "number",
+          "defaultValue": "{{((sourceData, formData, fieldState) => (sourceData.baseline_demand_per_annum))(Form_UpdateProjectAssessment.sourceData, Form_UpdateProjectAssessment.formData, Form_UpdateProjectAssessment.fieldState)}}",
+          "errorMessage": "Demand must be positive",
+          "fieldType": "Number Input",
+          "iconAlign": "left",
+          "identifier": "baseline_demand_per_annum",
+          "isCustomField": false,
+          "isDisabled": false,
+          "isRequired": true,
+          "isSpellCheck": false,
+          "isVisible": true,
+          "label": "Baseline Demand per Annum",
+          "labelTextSize": "0.875rem",
+          "originalIdentifier": "baseline_demand_per_annum",
+          "position": 4,
+          "sourceData": 1026763,
+          "validation": "{{((sourceData, formData, fieldState) => (formData.baseline_demand_per_annum >= 0))(Form_UpdateProjectAssessment.sourceData, Form_UpdateProjectAssessment.formData, Form_UpdateProjectAssessment.fieldState)}}"
+        },
+        "baseline_measurement_type": {
+          "accentColor": "{{((sourceData, formData, fieldState) => ((appsmith.theme.colors.primaryColor)))(Form_UpdateProjectAssessment.sourceData, Form_UpdateProjectAssessment.formData, Form_UpdateProjectAssessment.fieldState)}}",
+          "accessor": "baseline_measurement_type",
+          "borderRadius": "{{((sourceData, formData, fieldState) => ((appsmith.theme.borderRadius.appBorderRadius)))(Form_UpdateProjectAssessment.sourceData, Form_UpdateProjectAssessment.formData, Form_UpdateProjectAssessment.fieldState)}}",
+          "boxShadow": "none",
+          "children": {},
+          "dataType": "string",
+          "defaultValue": "{{((sourceData, formData, fieldState) => (sourceData.baseline_measurement_type))(Form_UpdateProjectAssessment.sourceData, Form_UpdateProjectAssessment.formData, Form_UpdateProjectAssessment.fieldState)}}",
+          "fieldType": "Select",
+          "identifier": "baseline_measurement_type",
+          "isCustomField": false,
+          "isDisabled": false,
+          "isFilterable": false,
+          "isRequired": true,
+          "isVisible": true,
+          "label": "Baseline Measurement Type",
+          "labelTextSize": "0.875rem",
+          "options": "{{options.measurement_type}}",
+          "originalIdentifier": "baseline_measurement_type",
+          "position": 5,
+          "serverSideFiltering": false,
+          "sourceData": "unknown"
+        },
+        "calculated_by_employee_id": {
+          "accentColor": "{{((sourceData, formData, fieldState) => ((appsmith.theme.colors.primaryColor)))(Form_UpdateProjectAssessment.sourceData, Form_UpdateProjectAssessment.formData, Form_UpdateProjectAssessment.fieldState)}}",
+          "accessor": "calculated_by_employee_id",
+          "borderRadius": "{{((sourceData, formData, fieldState) => ((appsmith.theme.borderRadius.appBorderRadius)))(Form_UpdateProjectAssessment.sourceData, Form_UpdateProjectAssessment.formData, Form_UpdateProjectAssessment.fieldState)}}",
+          "boxShadow": "none",
+          "children": {},
+          "dataType": "number",
+          "defaultValue": "{{((sourceData, formData, fieldState) => (sourceData.calculated_by_employee_id))(Form_UpdateProjectAssessment.sourceData, Form_UpdateProjectAssessment.formData, Form_UpdateProjectAssessment.fieldState)}}",
+          "fieldType": "Select",
+          "identifier": "calculated_by_employee_id",
+          "isCustomField": false,
+          "isDisabled": false,
+          "isFilterable": false,
+          "isRequired": true,
+          "isVisible": false,
+          "label": "Calculation By",
+          "labelTextSize": "0.875rem",
+          "options": "{{options.employee}}",
+          "originalIdentifier": "calculated_by_employee_id",
+          "position": 16,
+          "serverSideFiltering": false,
+          "sourceData": 5
+        },
+        "calculation_date": {
+          "accentColor": "{{((sourceData, formData, fieldState) => ((appsmith.theme.colors.primaryColor)))(Form_UpdateProjectAssessment.sourceData, Form_UpdateProjectAssessment.formData, Form_UpdateProjectAssessment.fieldState)}}",
+          "accessor": "calculation_date",
+          "borderRadius": "{{((sourceData, formData, fieldState) => ((appsmith.theme.borderRadius.appBorderRadius)))(Form_UpdateProjectAssessment.sourceData, Form_UpdateProjectAssessment.formData, Form_UpdateProjectAssessment.fieldState)}}",
+          "boxShadow": "none",
+          "children": {},
+          "closeOnSelection": false,
+          "convertToISO": false,
+          "dataType": "null",
+          "dateFormat": "YYYY-MM-DD",
+          "defaultValue": "{{((sourceData, formData, fieldState) => (sourceData.calculation_date ?? \"\"))(Form_UpdateProjectAssessment.sourceData, Form_UpdateProjectAssessment.formData, Form_UpdateProjectAssessment.fieldState)}}",
+          "fieldType": "Datepicker",
+          "identifier": "calculation_date",
+          "isCustomField": false,
+          "isDisabled": false,
+          "isRequired": false,
+          "isVisible": false,
+          "label": "Calculation Date",
+          "labelTextSize": "0.875rem",
+          "maxDate": "2121-12-31T18:29:00.000Z",
+          "minDate": "1920-12-31T18:30:00.000Z",
+          "originalIdentifier": "calculation_date",
+          "position": 15,
+          "shortcuts": false,
+          "sourceData": null,
+          "timePrecision": "None"
+        },
+        "checked_by_employee_id": {
+          "accentColor": "{{((sourceData, formData, fieldState) => ((appsmith.theme.colors.primaryColor)))(Form_UpdateProjectAssessment.sourceData, Form_UpdateProjectAssessment.formData, Form_UpdateProjectAssessment.fieldState)}}",
+          "accessor": "checked_by_employee_id",
+          "borderRadius": "{{((sourceData, formData, fieldState) => ((appsmith.theme.borderRadius.appBorderRadius)))(Form_UpdateProjectAssessment.sourceData, Form_UpdateProjectAssessment.formData, Form_UpdateProjectAssessment.fieldState)}}",
+          "boxShadow": "none",
+          "children": {},
+          "dataType": "null",
+          "defaultValue": "{{((sourceData, formData, fieldState) => (sourceData.checked_by_employee_id))(Form_UpdateProjectAssessment.sourceData, Form_UpdateProjectAssessment.formData, Form_UpdateProjectAssessment.fieldState)}}",
+          "fieldType": "Select",
+          "identifier": "checked_by_employee_id",
+          "isCustomField": false,
+          "isDisabled": false,
+          "isFilterable": false,
+          "isRequired": false,
+          "isVisible": false,
+          "label": "Checked By",
+          "labelTextSize": "0.875rem",
+          "options": "{{options.employee}}",
+          "originalIdentifier": "checked_by_employee_id",
+          "position": 17,
+          "serverSideFiltering": false,
+          "sourceData": null
+        },
+        "cost_category_id": {
+          "accentColor": "{{((sourceData, formData, fieldState) => ((appsmith.theme.colors.primaryColor)))(Form_UpdateProjectAssessment.sourceData, Form_UpdateProjectAssessment.formData, Form_UpdateProjectAssessment.fieldState)}}",
+          "accessor": "cost_category_id",
+          "borderRadius": "{{((sourceData, formData, fieldState) => ((appsmith.theme.borderRadius.appBorderRadius)))(Form_UpdateProjectAssessment.sourceData, Form_UpdateProjectAssessment.formData, Form_UpdateProjectAssessment.fieldState)}}",
+          "boxShadow": "none",
+          "children": {},
+          "dataType": "number",
+          "defaultValue": "{{((sourceData, formData, fieldState) => (sourceData.cost_category_id))(Form_UpdateProjectAssessment.sourceData, Form_UpdateProjectAssessment.formData, Form_UpdateProjectAssessment.fieldState)}}",
+          "fieldType": "Select",
+          "identifier": "cost_category_id",
+          "isCustomField": false,
+          "isDisabled": false,
+          "isFilterable": false,
+          "isRequired": true,
+          "isVisible": false,
+          "label": "Cost Category",
+          "labelTextSize": "0.875rem",
+          "options": "{{options.cost_category}}",
+          "originalIdentifier": "cost_category_id",
+          "position": 14,
+          "serverSideFiltering": false,
+          "sourceData": 0
+        },
+        "description_of_work": {
+          "accentColor": "{{((sourceData, formData, fieldState) => ((appsmith.theme.colors.primaryColor)))(Form_UpdateProjectAssessment.sourceData, Form_UpdateProjectAssessment.formData, Form_UpdateProjectAssessment.fieldState)}}",
+          "accessor": "description_of_work",
+          "borderRadius": "{{((sourceData, formData, fieldState) => ((appsmith.theme.borderRadius.appBorderRadius)))(Form_UpdateProjectAssessment.sourceData, Form_UpdateProjectAssessment.formData, Form_UpdateProjectAssessment.fieldState)}}",
+          "boxShadow": "none",
+          "children": {},
+          "dataType": "string",
+          "defaultValue": "{{((sourceData, formData, fieldState) => (sourceData.description_of_work))(Form_UpdateProjectAssessment.sourceData, Form_UpdateProjectAssessment.formData, Form_UpdateProjectAssessment.fieldState)}}",
+          "fieldType": "Text Input",
+          "iconAlign": "left",
+          "identifier": "description_of_work",
+          "isCustomField": false,
+          "isDisabled": true,
+          "isRequired": false,
+          "isSpellCheck": false,
+          "isVisible": true,
+          "label": "Description of Work",
+          "labelTextSize": "0.875rem",
+          "originalIdentifier": "description_of_work",
+          "position": 0,
+          "sourceData": "Grant House Roof Insulation Upgrade"
+        },
+        "emission_factor_data_source_id": {
+          "accentColor": "{{((sourceData, formData, fieldState) => ((appsmith.theme.colors.primaryColor)))(Form_UpdateProjectAssessment.sourceData, Form_UpdateProjectAssessment.formData, Form_UpdateProjectAssessment.fieldState)}}",
+          "accessor": "emission_factor_data_source_id",
+          "borderRadius": "{{((sourceData, formData, fieldState) => ((appsmith.theme.borderRadius.appBorderRadius)))(Form_UpdateProjectAssessment.sourceData, Form_UpdateProjectAssessment.formData, Form_UpdateProjectAssessment.fieldState)}}",
+          "boxShadow": "none",
+          "children": {},
+          "dataType": "number",
+          "defaultValue": "{{((sourceData, formData, fieldState) => (sourceData.emission_factor_data_source_id))(Form_UpdateProjectAssessment.sourceData, Form_UpdateProjectAssessment.formData, Form_UpdateProjectAssessment.fieldState)}}",
+          "fieldType": "Select",
+          "identifier": "emission_factor_data_source_id",
+          "isCustomField": false,
+          "isDisabled": false,
+          "isFilterable": false,
+          "isRequired": true,
+          "isVisible": true,
+          "label": "Emission Factor Data Source",
+          "labelTextSize": "0.875rem",
+          "options": "{{options.emission_factor_data_source}}",
+          "originalIdentifier": "emission_factor_data_source_id",
+          "position": 12,
+          "serverSideFiltering": false,
+          "sourceData": 0
+        },
+        "emission_factor_group_id": {
+          "accentColor": "{{((sourceData, formData, fieldState) => ((appsmith.theme.colors.primaryColor)))(Form_UpdateProjectAssessment.sourceData, Form_UpdateProjectAssessment.formData, Form_UpdateProjectAssessment.fieldState)}}",
+          "accessor": "emission_factor_group_id",
+          "borderRadius": "{{((sourceData, formData, fieldState) => ((appsmith.theme.borderRadius.appBorderRadius)))(Form_UpdateProjectAssessment.sourceData, Form_UpdateProjectAssessment.formData, Form_UpdateProjectAssessment.fieldState)}}",
+          "boxShadow": "none",
+          "children": {},
+          "dataType": "number",
+          "defaultValue": "{{((sourceData, formData, fieldState) => (sourceData.emission_factor_group_id))(Form_UpdateProjectAssessment.sourceData, Form_UpdateProjectAssessment.formData, Form_UpdateProjectAssessment.fieldState)}}",
+          "fieldType": "Select",
+          "identifier": "emission_factor_group_id",
+          "isCustomField": false,
+          "isDisabled": false,
+          "isFilterable": false,
+          "isRequired": true,
+          "isVisible": false,
+          "label": "Emission Factor Group",
+          "labelTextSize": "0.875rem",
+          "options": "{{options.emission_factor_group}}",
+          "originalIdentifier": "emission_factor_group_id",
+          "position": 13,
+          "serverSideFiltering": false,
+          "sourceData": 0
+        },
+        "emission_source_id": {
+          "accentColor": "{{((sourceData, formData, fieldState) => ((appsmith.theme.colors.primaryColor)))(Form_UpdateProjectAssessment.sourceData, Form_UpdateProjectAssessment.formData, Form_UpdateProjectAssessment.fieldState)}}",
+          "accessor": "emission_source_id",
+          "borderRadius": "{{((sourceData, formData, fieldState) => ((appsmith.theme.borderRadius.appBorderRadius)))(Form_UpdateProjectAssessment.sourceData, Form_UpdateProjectAssessment.formData, Form_UpdateProjectAssessment.fieldState)}}",
+          "boxShadow": "none",
+          "children": {},
+          "dataType": "number",
+          "defaultValue": "{{((sourceData, formData, fieldState) => (sourceData.emission_source_id))(Form_UpdateProjectAssessment.sourceData, Form_UpdateProjectAssessment.formData, Form_UpdateProjectAssessment.fieldState)}}",
+          "fieldType": "Select",
+          "identifier": "emission_source_id",
+          "isCustomField": false,
+          "isDisabled": false,
+          "isFilterable": false,
+          "isRequired": true,
+          "isVisible": true,
+          "label": "Utility",
+          "labelTextSize": "0.875rem",
+          "options": "{{options.utility}}",
+          "originalIdentifier": "emission_source_id",
+          "position": 3,
+          "serverSideFiltering": false,
+          "sourceData": 6
+        },
+        "manual_calculation": {
+          "accentColor": "{{((sourceData, formData, fieldState) => ((appsmith.theme.colors.primaryColor)))(Form_UpdateProjectAssessment.sourceData, Form_UpdateProjectAssessment.formData, Form_UpdateProjectAssessment.fieldState)}}",
+          "accessor": "manual_calculation",
+          "alignWidget": "LEFT",
+          "boxShadow": "none",
+          "children": {},
+          "dataType": "boolean",
+          "defaultValue": "{{((sourceData, formData, fieldState) => (sourceData.manual_calculation))(Form_UpdateProjectAssessment.sourceData, Form_UpdateProjectAssessment.formData, Form_UpdateProjectAssessment.fieldState)}}",
+          "fieldType": "Switch",
+          "identifier": "manual_calculation",
+          "isCustomField": false,
+          "isDisabled": false,
+          "isRequired": false,
+          "isVisible": false,
+          "label": "Manual Calculation",
+          "labelTextSize": "0.875rem",
+          "originalIdentifier": "manual_calculation",
+          "position": 18,
+          "sourceData": true
+        },
+        "post_project_demand_per_annum": {
+          "accentColor": "{{((sourceData, formData, fieldState) => ((appsmith.theme.colors.primaryColor)))(Form_UpdateProjectAssessment.sourceData, Form_UpdateProjectAssessment.formData, Form_UpdateProjectAssessment.fieldState)}}",
+          "accessor": "post_project_demand_per_annum",
+          "borderRadius": "{{((sourceData, formData, fieldState) => ((appsmith.theme.borderRadius.appBorderRadius)))(Form_UpdateProjectAssessment.sourceData, Form_UpdateProjectAssessment.formData, Form_UpdateProjectAssessment.fieldState)}}",
+          "boxShadow": "none",
+          "children": {},
+          "dataType": "number",
+          "defaultValue": "{{((sourceData, formData, fieldState) => (sourceData.post_project_demand_per_annum))(Form_UpdateProjectAssessment.sourceData, Form_UpdateProjectAssessment.formData, Form_UpdateProjectAssessment.fieldState)}}",
+          "fieldType": "Number Input",
+          "iconAlign": "left",
+          "identifier": "post_project_demand_per_annum",
+          "isCustomField": false,
+          "isDisabled": false,
+          "isRequired": true,
+          "isSpellCheck": false,
+          "isVisible": true,
+          "label": "Post-Project Demand per Annum Estimate",
+          "labelTextSize": "0.875rem",
+          "originalIdentifier": "post_project_demand_per_annum",
+          "position": 8,
+          "sourceData": 1007822
+        },
+        "post_project_measurement_type": {
+          "accentColor": "{{((sourceData, formData, fieldState) => ((appsmith.theme.colors.primaryColor)))(Form_UpdateProjectAssessment.sourceData, Form_UpdateProjectAssessment.formData, Form_UpdateProjectAssessment.fieldState)}}",
+          "accessor": "post_project_measurement_type",
+          "borderRadius": "{{((sourceData, formData, fieldState) => ((appsmith.theme.borderRadius.appBorderRadius)))(Form_UpdateProjectAssessment.sourceData, Form_UpdateProjectAssessment.formData, Form_UpdateProjectAssessment.fieldState)}}",
+          "boxShadow": "none",
+          "children": {},
+          "dataType": "string",
+          "defaultValue": "{{((sourceData, formData, fieldState) => (null))(Form_UpdateProjectAssessment.sourceData, Form_UpdateProjectAssessment.formData, Form_UpdateProjectAssessment.fieldState)}}",
+          "fieldType": "Text Input",
+          "iconAlign": "left",
+          "identifier": "post_project_measurement_type",
+          "isCustomField": false,
+          "isDisabled": false,
+          "isRequired": false,
+          "isSpellCheck": false,
+          "isVisible": false,
+          "label": "Post Project Measurement Type",
+          "labelTextSize": "0.875rem",
+          "originalIdentifier": "post_project_measurement_type",
+          "position": 11,
+          "sourceData": "unknown"
+        },
+        "project_assessment_id": {
+          "accentColor": "{{((sourceData, formData, fieldState) => ((appsmith.theme.colors.primaryColor)))(Form_UpdateProjectAssessment.sourceData, Form_UpdateProjectAssessment.formData, Form_UpdateProjectAssessment.fieldState)}}",
+          "accessor": "project_assessment_id",
+          "borderRadius": "{{((sourceData, formData, fieldState) => ((appsmith.theme.borderRadius.appBorderRadius)))(Form_UpdateProjectAssessment.sourceData, Form_UpdateProjectAssessment.formData, Form_UpdateProjectAssessment.fieldState)}}",
+          "boxShadow": "none",
+          "children": {},
+          "dataType": "number",
+          "defaultValue": "{{((sourceData, formData, fieldState) => (sourceData.project_assessment_id))(Form_UpdateProjectAssessment.sourceData, Form_UpdateProjectAssessment.formData, Form_UpdateProjectAssessment.fieldState)}}",
+          "fieldType": "Number Input",
+          "iconAlign": "left",
+          "identifier": "project_assessment_id",
+          "isCustomField": false,
+          "isDisabled": false,
+          "isRequired": false,
+          "isSpellCheck": false,
+          "isVisible": false,
+          "label": "Project Assessment Id",
+          "labelTextSize": "0.875rem",
+          "originalIdentifier": "project_assessment_id",
+          "position": 2,
+          "sourceData": 1409
+        },
+        "project_work_id": {
+          "accentColor": "{{((sourceData, formData, fieldState) => ((appsmith.theme.colors.primaryColor)))(Form_UpdateProjectAssessment.sourceData, Form_UpdateProjectAssessment.formData, Form_UpdateProjectAssessment.fieldState)}}",
+          "accessor": "project_work_id",
+          "borderRadius": "{{((sourceData, formData, fieldState) => ((appsmith.theme.borderRadius.appBorderRadius)))(Form_UpdateProjectAssessment.sourceData, Form_UpdateProjectAssessment.formData, Form_UpdateProjectAssessment.fieldState)}}",
+          "boxShadow": "none",
+          "children": {},
+          "dataType": "number",
+          "defaultValue": "{{((sourceData, formData, fieldState) => (sourceData.project_work_id))(Form_UpdateProjectAssessment.sourceData, Form_UpdateProjectAssessment.formData, Form_UpdateProjectAssessment.fieldState)}}",
+          "fieldType": "Number Input",
+          "iconAlign": "left",
+          "identifier": "project_work_id",
+          "isCustomField": false,
+          "isDisabled": false,
+          "isRequired": false,
+          "isSpellCheck": false,
+          "isVisible": false,
+          "label": "Project Work Id",
+          "labelTextSize": "0.875rem",
+          "originalIdentifier": "project_work_id",
+          "position": 1,
+          "sourceData": 282
+        },
+        "stated_baseline_lt_cost": {
+          "accentColor": "{{((sourceData, formData, fieldState) => ((appsmith.theme.colors.primaryColor)))(Form_UpdateProjectAssessment.sourceData, Form_UpdateProjectAssessment.formData, Form_UpdateProjectAssessment.fieldState)}}",
+          "accessor": "stated_baseline_lt_cost",
+          "borderRadius": "{{((sourceData, formData, fieldState) => ((appsmith.theme.borderRadius.appBorderRadius)))(Form_UpdateProjectAssessment.sourceData, Form_UpdateProjectAssessment.formData, Form_UpdateProjectAssessment.fieldState)}}",
+          "boxShadow": "none",
+          "children": {},
+          "currencyCountryCode": "GBP",
+          "dataType": "number",
+          "decimalsInCurrency": 2,
+          "defaultValue": "{{((sourceData, formData, fieldState) => (sourceData.stated_baseline_lt_cost))(Form_UpdateProjectAssessment.sourceData, Form_UpdateProjectAssessment.formData, Form_UpdateProjectAssessment.fieldState)}}",
+          "fieldType": "Currency Input",
+          "identifier": "stated_baseline_lt_cost",
+          "isCustomField": false,
+          "isDisabled": false,
+          "isRequired": true,
+          "isSpellCheck": false,
+          "isVisible": false,
+          "label": "Baseline Lifetime Cost Estimate",
+          "labelTextSize": "0.875rem",
+          "originalIdentifier": "stated_baseline_lt_cost",
+          "position": 6,
+          "sourceData": 2134203.7
+        },
+        "stated_baseline_lt_ghg_emissions": {
+          "accentColor": "{{((sourceData, formData, fieldState) => ((appsmith.theme.colors.primaryColor)))(Form_UpdateProjectAssessment.sourceData, Form_UpdateProjectAssessment.formData, Form_UpdateProjectAssessment.fieldState)}}",
+          "accessor": "stated_baseline_lt_ghg_emissions",
+          "borderRadius": "{{((sourceData, formData, fieldState) => ((appsmith.theme.borderRadius.appBorderRadius)))(Form_UpdateProjectAssessment.sourceData, Form_UpdateProjectAssessment.formData, Form_UpdateProjectAssessment.fieldState)}}",
+          "boxShadow": "none",
+          "children": {},
+          "dataType": "number",
+          "defaultValue": "{{((sourceData, formData, fieldState) => (sourceData.stated_baseline_lt_ghg_emissions))(Form_UpdateProjectAssessment.sourceData, Form_UpdateProjectAssessment.formData, Form_UpdateProjectAssessment.fieldState)}}",
+          "fieldType": "Number Input",
+          "iconAlign": "left",
+          "identifier": "stated_baseline_lt_ghg_emissions",
+          "isCustomField": false,
+          "isDisabled": false,
+          "isRequired": true,
+          "isSpellCheck": false,
+          "isVisible": false,
+          "label": "Baseline Lifetime GHG Estimate (TCO2e)",
+          "labelTextSize": "0.875rem",
+          "originalIdentifier": "stated_baseline_lt_ghg_emissions",
+          "position": 7,
+          "sourceData": 0
+        },
+        "stated_post_project_lt_cost": {
+          "accentColor": "{{((sourceData, formData, fieldState) => ((appsmith.theme.colors.primaryColor)))(Form_UpdateProjectAssessment.sourceData, Form_UpdateProjectAssessment.formData, Form_UpdateProjectAssessment.fieldState)}}",
+          "accessor": "stated_post_project_lt_cost",
+          "borderRadius": "{{((sourceData, formData, fieldState) => ((appsmith.theme.borderRadius.appBorderRadius)))(Form_UpdateProjectAssessment.sourceData, Form_UpdateProjectAssessment.formData, Form_UpdateProjectAssessment.fieldState)}}",
+          "boxShadow": "none",
+          "children": {},
+          "currencyCountryCode": "GBP",
+          "dataType": "number",
+          "decimalsInCurrency": 2,
+          "defaultValue": "{{((sourceData, formData, fieldState) => (sourceData.stated_post_project_lt_cost))(Form_UpdateProjectAssessment.sourceData, Form_UpdateProjectAssessment.formData, Form_UpdateProjectAssessment.fieldState)}}",
+          "fieldType": "Currency Input",
+          "identifier": "stated_post_project_lt_cost",
+          "isCustomField": false,
+          "isDisabled": false,
+          "isRequired": true,
+          "isSpellCheck": false,
+          "isVisible": false,
+          "label": "Post-Project Lifetime Cost Estimate",
+          "labelTextSize": "0.875rem",
+          "originalIdentifier": "stated_post_project_lt_cost",
+          "position": 9,
+          "sourceData": 2094833.42
+        },
+        "stated_post_project_lt_ghg_emissions": {
+          "accentColor": "{{((sourceData, formData, fieldState) => ((appsmith.theme.colors.primaryColor)))(Form_UpdateProjectAssessment.sourceData, Form_UpdateProjectAssessment.formData, Form_UpdateProjectAssessment.fieldState)}}",
+          "accessor": "stated_post_project_lt_ghg_emissions",
+          "borderRadius": "{{((sourceData, formData, fieldState) => ((appsmith.theme.borderRadius.appBorderRadius)))(Form_UpdateProjectAssessment.sourceData, Form_UpdateProjectAssessment.formData, Form_UpdateProjectAssessment.fieldState)}}",
+          "boxShadow": "none",
+          "children": {},
+          "dataType": "number",
+          "defaultValue": "{{((sourceData, formData, fieldState) => (sourceData.stated_post_project_lt_ghg_emissions))(Form_UpdateProjectAssessment.sourceData, Form_UpdateProjectAssessment.formData, Form_UpdateProjectAssessment.fieldState)}}",
+          "fieldType": "Number Input",
+          "iconAlign": "left",
+          "identifier": "stated_post_project_lt_ghg_emissions",
+          "isCustomField": false,
+          "isDisabled": false,
+          "isRequired": false,
+          "isSpellCheck": false,
+          "isVisible": false,
+          "label": "Post-Project Lifetime GHG Estimate (TCO2e)",
+          "labelTextSize": "0.875rem",
+          "originalIdentifier": "stated_post_project_lt_ghg_emissions",
+          "position": 10,
+          "sourceData": 0
+        }
+      },
+      "dataType": "object",
+      "defaultValue": "{{((sourceData, formData, fieldState) => (sourceData))(Form_UpdateProjectAssessment.sourceData, Form_UpdateProjectAssessment.formData, Form_UpdateProjectAssessment.fieldState)}}",
+      "fieldType": "Object",
+      "identifier": "__root_schema__",
+      "isCustomField": false,
+      "isDisabled": false,
+      "isRequired": false,
+      "isVisible": true,
+      "label": "",
+      "labelTextSize": "0.875rem",
+      "originalIdentifier": "__root_schema__",
+      "position": -1,
+      "sourceData": {
+        "baseline_demand_per_annum": 1026763,
+        "baseline_measurement_type": "unknown",
+        "calculated_by_employee_id": 5,
+        "calculation_date": null,
+        "checked_by_employee_id": null,
+        "cost_category_id": 0,
+        "description_of_work": "Grant House Roof Insulation Upgrade",
+        "emission_factor_data_source_id": 0,
+        "emission_factor_group_id": 0,
+        "emission_source_id": 6,
+        "manual_calculation": true,
+        "post_project_demand_per_annum": 1007822,
+        "post_project_measurement_type": "unknown",
+        "project_assessment_id": 1409,
+        "project_work_id": 282,
+        "stated_baseline_lt_cost": 2134203.7,
+        "stated_baseline_lt_ghg_emissions": 0,
+        "stated_post_project_lt_cost": 2094833.42,
+        "stated_post_project_lt_ghg_emissions": 0
+      }
+    }
+  },
+  "scrollContents": false,
+  "showReset": false,
+  "sourceData": "{{Select_ProjectAssessment.data[0]}}",
+  "submitButtonLabel": "Calculate",
+  "submitButtonStyles": {
+    "borderRadius": "{{appsmith.theme.borderRadius.appBorderRadius}}",
+    "boxShadow": "none",
+    "buttonColor": "#5e6c9e",
+    "buttonVariant": "PRIMARY"
+  },
+  "title": "Update Project Assessment",
+  "topRow": 0,
+  "topRowBeforeCollapse": 6,
+  "type": "JSON_FORM_WIDGET",
+  "version": 1,
+  "widgetId": "y5cjzuxnb3",
+  "widgetName": "Form_UpdateProjectAssessment"
+}

@@ -4,7 +4,7 @@
   "borderColor": "#E0DEDE",
   "borderRadius": "{{appsmith.theme.borderRadius.appBorderRadius}}",
   "borderWidth": "1",
-  "bottomRow": 67,
+  "bottomRow": 73,
   "boxShadow": "{{appsmith.theme.boxShadow.appBoxShadow}}",
   "cachedTableData": {},
   "canFreezeColumn": true,
@@ -41,7 +41,7 @@
     "cost_type_order",
     "allow_null_net_costs"
   ],
-  "columnUpdatedAt": 1786540325522,
+  "columnUpdatedAt": 1793614285669,
   "columnWidthMap": {
     "actual_or_estimate": 185
   },
@@ -125,8 +125,8 @@
   "mobileRightColumn": 60,
   "mobileTopRow": 9,
   "needsErrorInfo": false,
-  "originalBottomRow": 61,
-  "originalTopRow": 36,
+  "originalBottomRow": 73,
+  "originalTopRow": 34,
   "parentColumnSpace": 21.494140625,
   "parentId": "62cm09off5",
   "parentRowSpace": 10,

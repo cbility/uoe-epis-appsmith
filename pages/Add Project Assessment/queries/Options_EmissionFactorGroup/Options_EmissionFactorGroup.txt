@@ -1,0 +1,1 @@
+select * from projects.emission_factor_group where emission_factor_group_id > 0 order by emission_factor_group_id;

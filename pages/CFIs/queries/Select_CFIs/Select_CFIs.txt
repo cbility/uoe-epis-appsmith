@@ -2,3 +2,4 @@ SELECT * FROM projects.cfi_view cfi
 WHERE {{
   MultiSelectProject.selectedOptionValues.length === 0 ? "1=1" : "project_id IN (" + MultiSelectProject.selectedOptionValues.join(",") + ")"
 }}
+order by cfi_status_name, priority_name

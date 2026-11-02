@@ -1,0 +1,20 @@
+{
+  "gitSyncId": "6a60d6b58645f77de1f5ec75_baa07d62-e86b-40a4-8569-c9392a1b9036",
+  "id": "Edit Project Funding_descriptions",
+  "unpublishedCollection": {
+    "name": "descriptions",
+    "pageId": "Edit Project Funding",
+    "pluginId": "js-plugin",
+    "pluginType": "JS",
+    "variables": [
+      {
+        "name": "cfi",
+        "value": "_.zipObject(Descriptions_CFI.data?.map(row => row.column_name), Descriptions_CFI.data.map(row => row.comment))"
+      },
+      {
+        "name": "projects",
+        "value": "_.zipObject(Descriptions_ProjectsView.data?.map(row => row.column_name), Descriptions_ProjectsView.data.map(row => row.comment))"
+      }
+    ]
+  }
+}

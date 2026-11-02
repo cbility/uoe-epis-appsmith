@@ -39,15 +39,17 @@
     "customColumn2",
     "EditActions1"
   ],
-  "columnUpdatedAt": 1786524082510,
+  "columnUpdatedAt": 1793614285812,
   "columnWidthMap": {
     "commentary": 572,
     "description_of_work": 294,
+    "employee_id": 399,
     "est_savings_end": 252,
     "expected_annual_cost_savings": 252,
     "expected_annual_demand_savings": 281,
     "expected_annual_ghg_savings": 319.625,
     "measured_annual_demand_savings": 285.625,
+    "project_delivery_role": 213,
     "risk_question": 485,
     "utility": 189
   },
@@ -128,9 +130,16 @@
     },
     {
       "key": "primaryColumns.employee_id.isCellEditable"
+    },
+    {
+      "key": "primaryColumns.EditActions1.onSave"
     }
   ],
-  "dynamicTriggerPathList": [],
+  "dynamicTriggerPathList": [
+    {
+      "key": "primaryColumns.EditActions1.onSave"
+    }
+  ],
   "enableClientSideSearch": true,
   "endOfData": false,
   "flexVerticalAlignment": "start",
@@ -180,14 +189,15 @@
       "isCellVisible": true,
       "isDerived": true,
       "isDisabled": false,
-      "isDiscardDisabled": "{{Table_ProjectTeam.processedTableData.map((currentRow, currentIndex) => ( !Table_MasterplanningRiskAnswer.updatedRowIndices.includes(currentIndex)))}}",
+      "isDiscardDisabled": "{{(() => { const tableData = Table_ProjectTeam.processedTableData || []; return tableData.length > 0 ? tableData.map((currentRow, currentIndex) => (!Table_ProjectTeam.updatedRowIndices.includes(currentIndex))) : !Table_ProjectTeam.updatedRowIndices.includes(currentIndex) })()}}",
       "isDiscardVisible": true,
       "isEditable": false,
-      "isSaveDisabled": "{{Table_ProjectTeam.processedTableData.map((currentRow, currentIndex) => ( !Table_MasterplanningRiskAnswer.updatedRowIndices.includes(currentIndex)))}}",
+      "isSaveDisabled": "{{(() => { const tableData = Table_ProjectTeam.processedTableData || []; return tableData.length > 0 ? tableData.map((currentRow, currentIndex) => (!Table_ProjectTeam.updatedRowIndices.includes(currentIndex))) : !Table_ProjectTeam.updatedRowIndices.includes(currentIndex) })()}}",
       "isSaveVisible": true,
       "isVisible": true,
       "label": "Save / Discard",
       "notation": "standard",
+      "onSave": "{{Update_ProjectTeam.run().then(() => Select_ProjectTeam.run().then( () => showAlert(\"Project Team member updated.\", \"success\")), err => showAlert(\"Project Team member update failed with error: \" + err.message, \"error\"))}}",
       "originalId": "EditActions1",
       "saveActionLabel": "Save",
       "saveBorderRadius": "{{Table_ProjectTeam.processedTableData.map((currentRow, currentIndex) => ( (appsmith.theme.borderRadius.appBorderRadius)))}}",

@@ -5,7 +5,7 @@
   "borderColor": "#E0DEDE",
   "borderRadius": "{{appsmith.theme.borderRadius.appBorderRadius}}",
   "borderWidth": "1",
-  "bottomRow": 30,
+  "bottomRow": 29,
   "boxShadow": "{{appsmith.theme.boxShadow.appBoxShadow}}",
   "cachedTableData": {},
   "canFreezeColumn": true,
@@ -51,7 +51,7 @@
     "total_annual_ghg_savings",
     "customColumn1"
   ],
-  "columnUpdatedAt": 1786524082426,
+  "columnUpdatedAt": 1793614285640,
   "columnWidthMap": {
     "customColumn2": 198,
     "customColumn3": 174,
@@ -284,7 +284,7 @@
       "label": "Edit",
       "labelColor": "#FFFFFF",
       "notation": "standard",
-      "onClick": "{{storeValue(\"projectWork\", currentRow).then(navigateTo(\"Edit Project Work\"))}}",
+      "onClick": "{{storeValue(\"projectWork\", Table_ProjectWork.triggeredRow).then(navigateTo(\"Edit Project Work\"))}}",
       "originalId": "customColumn1",
       "sticky": "right",
       "textSize": "0.875rem",

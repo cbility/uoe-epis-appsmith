@@ -6,7 +6,7 @@
   "borderRadius": "{{appsmith.theme.borderRadius.appBorderRadius}}",
   "borderWidth": "0",
   "bottomRow": 58,
-  "bottomRowBeforeCollapse": 90,
+  "bottomRowBeforeCollapse": 58,
   "boxShadow": "{{appsmith.theme.boxShadow.appBoxShadow}}",
   "childStylesheet": {
     "ARRAY": {
@@ -238,8 +238,8 @@
   "maxDynamicHeight": 9000,
   "minDynamicHeight": 4,
   "onSubmit": "{{ops.insertProjectWork()}}",
-  "originalBottomRow": 90,
-  "originalTopRow": 6,
+  "originalBottomRow": 58,
+  "originalTopRow": 5,
   "parentColumnSpace": 16.3125,
   "parentId": "0",
   "parentRowSpace": 10,
@@ -429,7 +429,7 @@
   },
   "title": "Add new Project Work",
   "topRow": 5,
-  "topRowBeforeCollapse": 6,
+  "topRowBeforeCollapse": 5,
   "type": "JSON_FORM_WIDGET",
   "version": 1,
   "widgetId": "y5cjzuxnb3",

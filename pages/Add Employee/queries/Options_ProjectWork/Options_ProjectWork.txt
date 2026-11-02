@@ -1,0 +1,12 @@
+select
+	w.project_work_id,
+	w.description_of_work,
+	w.work_type_id,
+	w.network_area_id
+	--w.legacy_funding_source,
+	-- (select sum(a.expected_annual_cost_savings) from projects.project_assessment_view a where a.project_work_id = w.project_work_id) as total_annual_cost_savings,
+	-- (select sum(a.expected_annual_ghg_savings) from projects.project_assessment_view a where a.project_work_id = w.project_work_id) as total_annual_ghg_savings
+from
+	projects.project_work w
+where
+	w.cfi_no = {{appsmith.store.cfi.cfi_no}};

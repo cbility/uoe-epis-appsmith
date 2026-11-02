@@ -38,9 +38,9 @@
   "mobileRightColumn": 62,
   "mobileTopRow": 0,
   "needsErrorInfo": false,
-  "onClick": "{{showAlert(\"Adding project funding has not been launched yet.\", \"error\")}}",
+  "onClick": "{{navigateTo(\"Add Project Budget\")}}",
   "parentColumnSpace": 21.947265625,
-  "parentId": "0pfjkrp8lu",
+  "parentId": "d3l8jpf1ag",
   "parentRowSpace": 10,
   "renderMode": "CANVAS",
   "responsiveBehavior": "hug",
@@ -49,6 +49,6 @@
   "topRow": 0,
   "type": "ICON_BUTTON_WIDGET",
   "version": 1,
-  "widgetId": "bsz5es3zbm",
+  "widgetId": "tfgbytjb4o",
   "widgetName": "Button_AddProjectFunding"
 }

@@ -1,0 +1,32 @@
+{
+  "gitSyncId": "6a60d6b58645f77de1f5ec75_2958ccb6-5426-4eb2-a0c6-1be6743952a8",
+  "id": "Add Employee_options",
+  "unpublishedCollection": {
+    "name": "options",
+    "pageId": "Add Employee",
+    "pluginId": "js-plugin",
+    "pluginType": "JS",
+    "variables": [
+      {
+        "name": "project_work",
+        "value": "Options_ProjectWork.data.map(row => ({\n  label: row.description_of_work,\n  value: row.project_work_id\n}))"
+      },
+      {
+        "name": "funding_source",
+        "value": "Options_FundingSource.data.map(row => ({\n  label: row.fund_name,\n  value: row.funding_source_id\n}))"
+      },
+      {
+        "name": "employee",
+        "value": "Options_Employee.data.map(row => ({\n  label: row.full_name + \" | \" + row.role,\n  value: row.employee_id\n}))"
+      },
+      {
+        "name": "department",
+        "value": "Options_Department.data.map(row => ({\n  label: row.department,\n  value: row.department\n}))"
+      },
+      {
+        "name": "section",
+        "value": "Options_Section.data.map(row => ({\n  label: row.section,\n  value: row.section\n}))"
+      }
+    ]
+  }
+}

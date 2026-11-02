@@ -25,7 +25,7 @@
     "dynamicBindingPathList": [],
     "name": "Options_Employee",
     "pageId": "CFI Details",
-    "runBehaviour": "MANUAL",
-    "userSetOnLoad": false
+    "runBehaviour": "AUTOMATIC",
+    "userSetOnLoad": true
   }
 }

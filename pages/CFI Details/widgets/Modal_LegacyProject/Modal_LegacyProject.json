@@ -75,6 +75,7 @@
   "renderMode": "CANVAS",
   "rightColumn": 36,
   "shouldScrollContents": true,
+  "tabOrder": 1,
   "topRow": 297,
   "type": "MODAL_WIDGET",
   "version": 2,
