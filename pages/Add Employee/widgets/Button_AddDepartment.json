@@ -10,7 +10,11 @@
       "key": "borderRadius"
     }
   ],
-  "dynamicTriggerPathList": [],
+  "dynamicTriggerPathList": [
+    {
+      "key": "onClick"
+    }
+  ],
   "iconName": "plus",
   "isDisabled": false,
   "isLoading": false,
@@ -23,6 +27,7 @@
   "mobileRightColumn": 64,
   "mobileTopRow": 45,
   "needsErrorInfo": false,
+  "onClick": "{{showModal(Modal_AddDepartment.name);}}",
   "parentColumnSpace": 20.3125,
   "parentId": "0",
   "parentRowSpace": 10,
