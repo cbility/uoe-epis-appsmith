@@ -1,0 +1,28 @@
+{
+  "gitSyncId": "6a60d6b58645f77de1f5ec75_f3f96fac-9c9e-43b8-b2f5-6c6473d17c68",
+  "id": "Add Project Assessment_ops",
+  "unpublishedCollection": {
+    "name": "ops",
+    "pageId": "Add Project Assessment",
+    "pluginId": "js-plugin",
+    "pluginType": "JS",
+    "variables": [
+      {
+        "name": "assessmentEstimates",
+        "value": "{}"
+      },
+      {
+        "name": "annualBaselineDemandGraph",
+        "value": "[]"
+      },
+      {
+        "name": "annualPostprojectDemandGraph",
+        "value": "[]"
+      },
+      {
+        "name": "annualDemandSavingsGraph",
+        "value": "[]"
+      }
+    ]
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "gitSyncId": "6a60d6b58645f77de1f5ec75_775b082e-fff7-48f0-a6c6-d4d2ec5b1f84",
+  "id": "Add Project Assessment_descriptions",
+  "unpublishedCollection": {
+    "name": "descriptions",
+    "pageId": "Add Project Assessment",
+    "pluginId": "js-plugin",
+    "pluginType": "JS",
+    "variables": [
+      {
+        "name": "cfi",
+        "value": "_.zipObject(Descriptions_CFI.data?.map(row => row.column_name), Descriptions_CFI.data.map(row => row.comment))"
+      },
+      {
+        "name": "projects",
+        "value": "_.zipObject(Descriptions_ProjectsView.data?.map(row => row.column_name), Descriptions_ProjectsView.data.map(row => row.comment))"
+      }
+    ]
+  }
+}

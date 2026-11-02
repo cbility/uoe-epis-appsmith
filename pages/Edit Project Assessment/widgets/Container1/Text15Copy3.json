@@ -1,7 +1,7 @@
 {
   "animateLoading": true,
   "borderRadius": "{{appsmith.theme.borderRadius.appBorderRadius}}",
-  "bottomRow": 172,
+  "bottomRow": 159,
   "dynamicBindingPathList": [
     {
       "key": "truncateButtonColor"
@@ -24,7 +24,7 @@
   "isLoading": false,
   "isVisible": true,
   "key": "3slg4dox50",
-  "leftColumn": 55,
+  "leftColumn": 54,
   "maxDynamicHeight": 9000,
   "minDynamicHeight": 4,
   "minWidth": 450,
@@ -33,23 +33,23 @@
   "mobileRightColumn": 63,
   "mobileTopRow": 44,
   "needsErrorInfo": false,
-  "originalBottomRow": 172,
-  "originalTopRow": 168,
+  "originalBottomRow": 159,
+  "originalTopRow": 155,
   "overflow": "NONE",
   "parentColumnSpace": 24.0625,
   "parentId": "wv2fx5f4el",
   "parentRowSpace": 10,
   "renderMode": "CANVAS",
   "responsiveBehavior": "fill",
-  "rightColumn": 62,
+  "rightColumn": 63,
   "shouldTruncate": false,
   "text": "£{{Form_UpdateEstimates.formData.stated_baseline_lt_cost?.toLocaleString(\"en-GB\", {maximumFractionDigits: 2}) ?? 0}}",
   "textAlign": "LEFT",
   "textColor": "#231F20",
-  "topRow": 168,
+  "topRow": 155,
   "truncateButtonColor": "{{appsmith.theme.colors.primaryColor}}",
   "type": "TEXT_WIDGET",
   "version": 1,
-  "widgetId": "ct0m2mshic",
+  "widgetId": "ncvqpebk3n",
   "widgetName": "Text15Copy3"
 }

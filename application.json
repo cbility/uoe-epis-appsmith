@@ -104,6 +104,10 @@
     {
       "id": "Add Project Budget",
       "isDefault": false
+    },
+    {
+      "id": "Add Project Assessment",
+      "isDefault": false
     }
   ],
   "unpublishedAppLayout": {

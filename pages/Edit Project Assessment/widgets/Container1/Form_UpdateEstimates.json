@@ -5,7 +5,7 @@
   "borderColor": "#fff",
   "borderRadius": "{{appsmith.theme.borderRadius.appBorderRadius}}",
   "borderWidth": "0",
-  "bottomRow": 215,
+  "bottomRow": 206,
   "bottomRowBeforeCollapse": 90,
   "boxShadow": "{{appsmith.theme.boxShadow.appBoxShadow}}",
   "childStylesheet": {
@@ -288,6 +288,21 @@
     },
     {
       "key": "schema.__root_schema__.children.calculation_date.maxDate"
+    },
+    {
+      "key": "schema.__root_schema__.children.checked_by_employee_id.defaultValue"
+    },
+    {
+      "key": "schema.__root_schema__.children.checked_by_employee_id.borderRadius"
+    },
+    {
+      "key": "schema.__root_schema__.children.checked_by_employee_id.accentColor"
+    },
+    {
+      "key": "schema.__root_schema__.children.calculated_by_employee_id.options"
+    },
+    {
+      "key": "schema.__root_schema__.children.checked_by_employee_id.options"
     }
   ],
   "dynamicHeight": "FIXED",
@@ -376,8 +391,8 @@
   "maxDynamicHeight": 9000,
   "minDynamicHeight": 4,
   "onSubmit": "{{Update_ProjectAssessment.run().then(() => {\n  showAlert('Project work updated', 'success')\n}).catch((err) => {\n  showAlert(err.message, 'warning');\n});}}",
-  "originalBottomRow": 215,
-  "originalTopRow": 152,
+  "originalBottomRow": 206,
+  "originalTopRow": 139,
   "parentColumnSpace": 16.3125,
   "parentId": "wv2fx5f4el",
   "parentRowSpace": 10,
@@ -389,7 +404,7 @@
     "buttonColor": "#041e42",
     "buttonVariant": "SECONDARY"
   },
-  "rightColumn": 55,
+  "rightColumn": 54,
   "schema": {
     "__root_schema__": {
       "accessor": "__root_schema__",
@@ -417,8 +432,8 @@
           "label": "Baseline Demand Per Annum",
           "labelTextSize": "0.875rem",
           "originalIdentifier": "baseline_demand_per_annum",
-          "position": 8,
-          "sourceData": 3648365
+          "position": 6,
+          "sourceData": 1026763
         },
         "baseline_measurement_type": {
           "accentColor": "{{((sourceData, formData, fieldState) => ((appsmith.theme.colors.primaryColor)))(Form_UpdateEstimates.sourceData, Form_UpdateEstimates.formData, Form_UpdateEstimates.fieldState)}}",
@@ -439,7 +454,7 @@
           "label": "Baseline Measurement Type",
           "labelTextSize": "0.875rem",
           "originalIdentifier": "baseline_measurement_type",
-          "position": 9,
+          "position": 8,
           "sourceData": "unknown"
         },
         "calculated_by_employee_id": {
@@ -450,18 +465,19 @@
           "children": {},
           "dataType": "number",
           "defaultValue": "{{((sourceData, formData, fieldState) => (sourceData.calculated_by_employee_id))(Form_UpdateEstimates.sourceData, Form_UpdateEstimates.formData, Form_UpdateEstimates.fieldState)}}",
-          "fieldType": "Number Input",
-          "iconAlign": "left",
+          "fieldType": "Select",
           "identifier": "calculated_by_employee_id",
           "isCustomField": false,
           "isDisabled": false,
-          "isRequired": false,
-          "isSpellCheck": false,
-          "isVisible": false,
-          "label": "Calculated By Employee Id",
+          "isFilterable": false,
+          "isRequired": true,
+          "isVisible": true,
+          "label": "Calculated By",
           "labelTextSize": "0.875rem",
+          "options": "{{options.employee}}",
           "originalIdentifier": "calculated_by_employee_id",
           "position": 14,
+          "serverSideFiltering": false,
           "sourceData": 5
         },
         "calculation_date": {
@@ -488,7 +504,31 @@
           "originalIdentifier": "calculation_date",
           "position": 10,
           "shortcuts": false,
+          "sourceData": null,
           "timePrecision": "minute"
+        },
+        "checked_by_employee_id": {
+          "accentColor": "{{((sourceData, formData, fieldState) => ((appsmith.theme.colors.primaryColor)))(Form_UpdateEstimates.sourceData, Form_UpdateEstimates.formData, Form_UpdateEstimates.fieldState)}}",
+          "accessor": "checked_by_employee_id",
+          "borderRadius": "{{((sourceData, formData, fieldState) => ((appsmith.theme.borderRadius.appBorderRadius)))(Form_UpdateEstimates.sourceData, Form_UpdateEstimates.formData, Form_UpdateEstimates.fieldState)}}",
+          "boxShadow": "none",
+          "children": {},
+          "dataType": "null",
+          "defaultValue": "{{((sourceData, formData, fieldState) => (sourceData.checked_by_employee_id))(Form_UpdateEstimates.sourceData, Form_UpdateEstimates.formData, Form_UpdateEstimates.fieldState)}}",
+          "fieldType": "Select",
+          "identifier": "checked_by_employee_id",
+          "isCustomField": false,
+          "isDisabled": false,
+          "isFilterable": false,
+          "isRequired": false,
+          "isVisible": true,
+          "label": "Checked By",
+          "labelTextSize": "0.875rem",
+          "options": "{{options.employee}}",
+          "originalIdentifier": "checked_by_employee_id",
+          "position": 15,
+          "serverSideFiltering": false,
+          "sourceData": null
         },
         "cost_category_id": {
           "accentColor": "{{((sourceData, formData, fieldState) => ((appsmith.theme.colors.primaryColor)))(Form_UpdateEstimates.sourceData, Form_UpdateEstimates.formData, Form_UpdateEstimates.fieldState)}}",
@@ -509,7 +549,7 @@
           "label": "Cost Category Id",
           "labelTextSize": "0.875rem",
           "originalIdentifier": "cost_category_id",
-          "position": 16,
+          "position": 17,
           "sourceData": 0
         },
         "description_of_work": {
@@ -531,8 +571,8 @@
           "label": "Description Of Work",
           "labelTextSize": "0.875rem",
           "originalIdentifier": "description_of_work",
-          "position": 17,
-          "sourceData": "JCMB Data Centre - energy upgrades"
+          "position": 18,
+          "sourceData": "Grant House Roof Insulation Upgrade"
         },
         "emission_factor_data_source_id": {
           "accentColor": "{{((sourceData, formData, fieldState) => ((appsmith.theme.colors.primaryColor)))(Form_UpdateEstimates.sourceData, Form_UpdateEstimates.formData, Form_UpdateEstimates.fieldState)}}",
@@ -575,7 +615,7 @@
           "label": "Emission Factor Group Id",
           "labelTextSize": "0.875rem",
           "originalIdentifier": "emission_factor_group_id",
-          "position": 15,
+          "position": 16,
           "sourceData": 0
         },
         "emission_source_id": {
@@ -597,8 +637,8 @@
           "label": "Emission Source Id",
           "labelTextSize": "0.875rem",
           "originalIdentifier": "emission_source_id",
-          "position": 7,
-          "sourceData": 1
+          "position": 5,
+          "sourceData": 6
         },
         "manual_calculation": {
           "accentColor": "{{((sourceData, formData, fieldState) => ((appsmith.theme.colors.primaryColor)))(Form_UpdateEstimates.sourceData, Form_UpdateEstimates.formData, Form_UpdateEstimates.fieldState)}}",
@@ -618,7 +658,7 @@
           "labelTextSize": "0.875rem",
           "originalIdentifier": "manual_calculation",
           "position": 0,
-          "sourceData": false,
+          "sourceData": true,
           "tooltip": "Click the \"Calculate\" button above to recalculate costs and emissions."
         },
         "post_project_demand_per_annum": {
@@ -641,7 +681,7 @@
           "labelTextSize": "0.875rem",
           "originalIdentifier": "post_project_demand_per_annum",
           "position": 11,
-          "sourceData": 3262662
+          "sourceData": 1007822
         },
         "post_project_measurement_type": {
           "accentColor": "{{((sourceData, formData, fieldState) => ((appsmith.theme.colors.primaryColor)))(Form_UpdateEstimates.sourceData, Form_UpdateEstimates.formData, Form_UpdateEstimates.fieldState)}}",
@@ -684,8 +724,8 @@
           "label": "Project Assessment Id",
           "labelTextSize": "0.875rem",
           "originalIdentifier": "project_assessment_id",
-          "position": 6,
-          "sourceData": 259
+          "position": 3,
+          "sourceData": 1409
         },
         "project_work_id": {
           "accentColor": "{{((sourceData, formData, fieldState) => ((appsmith.theme.colors.primaryColor)))(Form_UpdateEstimates.sourceData, Form_UpdateEstimates.formData, Form_UpdateEstimates.fieldState)}}",
@@ -706,8 +746,8 @@
           "label": "Project Work Id",
           "labelTextSize": "0.875rem",
           "originalIdentifier": "project_work_id",
-          "position": 5,
-          "sourceData": 52
+          "position": 1,
+          "sourceData": 282
         },
         "stated_baseline_lt_cost": {
           "accentColor": "{{((sourceData, formData, fieldState) => ((appsmith.theme.colors.primaryColor)))(Form_UpdateProjectAssessment.sourceData, Form_UpdateProjectAssessment.formData, Form_UpdateProjectAssessment.fieldState)}}",
@@ -729,8 +769,8 @@
           "label": "Baseline Lifetime Cost Estimate",
           "labelTextSize": "0.875rem",
           "originalIdentifier": "stated_baseline_lt_cost",
-          "position": 6,
-          "sourceData": 1
+          "position": 2,
+          "sourceData": 2134203.7
         },
         "stated_baseline_lt_ghg_emissions": {
           "accentColor": "{{((sourceData, formData, fieldState) => ((appsmith.theme.colors.primaryColor)))(Form_UpdateProjectAssessment.sourceData, Form_UpdateProjectAssessment.formData, Form_UpdateProjectAssessment.fieldState)}}",
@@ -751,8 +791,8 @@
           "label": "Baseline Lifetime GHG Estimate (TCO2e)",
           "labelTextSize": "0.875rem",
           "originalIdentifier": "stated_baseline_lt_ghg_emissions",
-          "position": 7,
-          "sourceData": 1
+          "position": 4,
+          "sourceData": 0
         },
         "stated_post_project_lt_cost": {
           "accentColor": "{{((sourceData, formData, fieldState) => ((appsmith.theme.colors.primaryColor)))(Form_UpdateProjectAssessment.sourceData, Form_UpdateProjectAssessment.formData, Form_UpdateProjectAssessment.fieldState)}}",
@@ -774,8 +814,8 @@
           "label": "Post-Project Lifetime Cost Estimate",
           "labelTextSize": "0.875rem",
           "originalIdentifier": "stated_post_project_lt_cost",
-          "position": 9,
-          "sourceData": 1
+          "position": 7,
+          "sourceData": 2094833.42
         },
         "stated_post_project_lt_ghg_emissions": {
           "accentColor": "{{((sourceData, formData, fieldState) => ((appsmith.theme.colors.primaryColor)))(Form_UpdateProjectAssessment.sourceData, Form_UpdateProjectAssessment.formData, Form_UpdateProjectAssessment.fieldState)}}",
@@ -796,8 +836,8 @@
           "label": "Post-Project Lifetime GHG Estimate (TCO2e)",
           "labelTextSize": "0.875rem",
           "originalIdentifier": "stated_post_project_lt_ghg_emissions",
-          "position": 10,
-          "sourceData": 1
+          "position": 9,
+          "sourceData": 0
         }
       },
       "dataType": "object",
@@ -813,11 +853,25 @@
       "originalIdentifier": "__root_schema__",
       "position": -1,
       "sourceData": {
-        "manual_calculation": false,
-        "stated_baseline_lt_cost": 1,
-        "stated_baseline_lt_ghg_emissions": 1,
-        "stated_post_project_lt_cost": 1,
-        "stated_post_project_lt_ghg_emissions": 1
+        "baseline_demand_per_annum": 1026763,
+        "baseline_measurement_type": "unknown",
+        "calculated_by_employee_id": 5,
+        "calculation_date": null,
+        "checked_by_employee_id": null,
+        "cost_category_id": 0,
+        "description_of_work": "Grant House Roof Insulation Upgrade",
+        "emission_factor_data_source_id": 0,
+        "emission_factor_group_id": 0,
+        "emission_source_id": 6,
+        "manual_calculation": true,
+        "post_project_demand_per_annum": 1007822,
+        "post_project_measurement_type": "unknown",
+        "project_assessment_id": 1409,
+        "project_work_id": 282,
+        "stated_baseline_lt_cost": 2134203.7,
+        "stated_baseline_lt_ghg_emissions": 0,
+        "stated_post_project_lt_cost": 2094833.42,
+        "stated_post_project_lt_ghg_emissions": 0
       }
     }
   },
@@ -832,11 +886,11 @@
     "buttonVariant": "PRIMARY"
   },
   "title": "Update Project Assessment Calculations",
-  "topRow": 152,
+  "topRow": 139,
   "topRowBeforeCollapse": 6,
   "type": "JSON_FORM_WIDGET",
   "useSourceData": false,
   "version": 1,
-  "widgetId": "389yis37db",
+  "widgetId": "7pwmpqs3mh",
   "widgetName": "Form_UpdateEstimates"
 }

@@ -9,11 +9,26 @@
   "dynamicBindingPathList": [
     {
       "key": "borderRadius"
+    },
+    {
+      "key": "isDisabled"
     }
   ],
-  "dynamicTriggerPathList": [],
+  "dynamicPropertyPathList": [
+    {
+      "key": "onClick"
+    },
+    {
+      "key": "isDisabled"
+    }
+  ],
+  "dynamicTriggerPathList": [
+    {
+      "key": "onClick"
+    }
+  ],
   "isDefaultClickDisabled": true,
-  "isDisabled": false,
+  "isDisabled": "{{!Form_UpdateProjectAssessment.isValid || !Form_UpdateEstimates.isValid}}",
   "isLoading": false,
   "isVisible": true,
   "key": "cixockdd6i",
@@ -24,6 +39,7 @@
   "mobileRightColumn": 64,
   "mobileTopRow": 88,
   "needsErrorInfo": false,
+  "onClick": "{{Update_ProjectAssessment.run().then(() => showAlert(\"Project Assessment updated\", \"success\"), err => showAlert(\"Update failed with error: \" + err.message, \"error\"))}}",
   "parentColumnSpace": 24.0625,
   "parentId": "0",
   "parentRowSpace": 10,

@@ -3,7 +3,7 @@
   "allowScroll": false,
   "animateLoading": true,
   "borderRadius": "{{appsmith.theme.borderRadius.appBorderRadius}}",
-  "bottomRow": 77,
+  "bottomRow": 73,
   "bottomRowBeforeCollapse": 30,
   "boxShadow": "{{appsmith.theme.boxShadow.appBoxShadow}}",
   "chartData": {
@@ -115,7 +115,7 @@
   "rightColumn": 64,
   "setAdaptiveYMin": false,
   "showDataPointLabel": false,
-  "topRow": 52,
+  "topRow": 48,
   "topRowBeforeCollapse": 0,
   "type": "CHART_WIDGET",
   "version": 1,

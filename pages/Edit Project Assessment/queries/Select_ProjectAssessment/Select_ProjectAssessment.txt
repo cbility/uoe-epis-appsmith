@@ -13,6 +13,7 @@ select
 	a.stated_post_project_lt_ghg_emissions,
 	a.emission_factor_data_source_id,
 	a.calculated_by_employee_id,
+	a.checked_by_employee_id,
 	a.emission_factor_group_id,
 	a.cost_category_id,
 	w.description_of_work,

@@ -38,7 +38,7 @@
   "mobileRightColumn": 62,
   "mobileTopRow": 0,
   "needsErrorInfo": false,
-  "onClick": "{{showAlert(\"Adding project assessments has not been launched yet.\", \"error\")}}",
+  "onClick": "{{navigateTo(\"Add Project Assessment\")}}",
   "parentColumnSpace": 21.947265625,
   "parentId": "06e6wnlbqw",
   "parentRowSpace": 10,
