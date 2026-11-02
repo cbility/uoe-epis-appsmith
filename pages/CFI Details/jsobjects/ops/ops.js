@@ -1,7 +1,7 @@
 export default {
 	checkNoUnsavedChanges () {
-		const formData = update_form.formData;
-		const sourceData = update_form.sourceData;
+		const formData = Form_UpdateCFI.formData;
+		const sourceData = Form_UpdateCFI.sourceData;
 		console.log(formData);
 		for (const key of Object.keys(formData)) {
 			if (key === "projected_completion_date" && ((sourceData[key] ?? "") === formData[key])) {
@@ -23,7 +23,7 @@ export default {
 		const totalCost = Select_ProjectCosts.data.reduce((sum, currentRow) => sum + currentRow.gross_cost, 0);
 
 		if (totalCost != totalFunding) {
-			showAlert("Total funding £" + totalFunding.toFixed(2) + " is not equal to total cost £" + totalCost.toFixed(2) +". Please either correct this or check the box in 'Does funding match costs?'.", "warning");
+			showAlert("Total funding £" + totalFunding.toLocaleString(2, {minimumFractionDigits: 2}) + " is not equal to total cost £" + totalCost.toLocaleString(2, {minimumFractionDigits: 2}) +". Please either correct this or check the box in 'Does funding match costs?'.", "warning");
 			return false;
 		} else {
 			return true;
