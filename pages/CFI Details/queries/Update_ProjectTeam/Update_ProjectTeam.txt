@@ -1,0 +1,13 @@
+INSERT INTO projects.project_delivery_team (
+	cfi_no,
+	employee_id,
+	project_delivery_role
+)
+VALUES (
+	{{appsmith.store.cfi.cfi_no}},
+	{{Table_ProjectTeam.triggeredRow.employee_id}},
+	{{Table_ProjectTeam.triggeredRow.project_delivery_role}}
+)
+ON CONFLICT (cfi_no, project_delivery_role) 
+DO UPDATE SET
+  employee_id = EXCLUDED.employee_id

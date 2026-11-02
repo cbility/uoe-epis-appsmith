@@ -1,0 +1,16 @@
+INSERT INTO projects.project_programme (
+	cfi_no,
+	milestone,
+	milestone_date,
+	commentary
+)
+VALUES (
+	{{appsmith.store.cfi.cfi_no}},
+	{{Table_Programme.triggeredRow.milestone}},
+	{{Table_Programme.triggeredRow.milestone_date}},
+	{{Table_Programme.triggeredRow.commentary}}
+)
+ON CONFLICT (cfi_no, milestone) 
+DO UPDATE SET
+  milestone_date = EXCLUDED.milestone_date,
+	commentary = EXCLUDED.commentary
