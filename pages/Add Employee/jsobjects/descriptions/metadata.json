@@ -1,0 +1,20 @@
+{
+  "gitSyncId": "6a60d6b58645f77de1f5ec75_cc181525-ffd7-4861-a866-e66e31cf035e",
+  "id": "Add Employee_descriptions",
+  "unpublishedCollection": {
+    "name": "descriptions",
+    "pageId": "Add Employee",
+    "pluginId": "js-plugin",
+    "pluginType": "JS",
+    "variables": [
+      {
+        "name": "cfi",
+        "value": "_.zipObject(Descriptions_CFI.data?.map(row => row.column_name), Descriptions_CFI.data.map(row => row.comment))"
+      },
+      {
+        "name": "projects",
+        "value": "_.zipObject(Descriptions_ProjectsView.data?.map(row => row.column_name), Descriptions_ProjectsView.data.map(row => row.comment))"
+      }
+    ]
+  }
+}

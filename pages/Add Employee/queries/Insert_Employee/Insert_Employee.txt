@@ -1,0 +1,3 @@
+insert into projects.employee 
+(first_name, last_name, role, email, department, section, can_approve_cfis, line_manager_employee_id) values (
+	{{Form_CreateEmployee.formData.first_name}}, {{Form_CreateEmployee.formData.last_name}}, {{Form_CreateEmployee.formData.role}}, {{Form_CreateEmployee.formData.email}}, {{Form_CreateEmployee.formData.department}}, {{Form_CreateEmployee.formData.section}}, {{Form_CreateEmployee.formData.can_approve_cfis}}, {{Form_CreateEmployee.formData.line_manager_employee_id}})

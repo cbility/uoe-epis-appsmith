@@ -1,0 +1,1 @@
+SELECT * FROM projects.employee where employee_id > 0 order by employee_id desc
