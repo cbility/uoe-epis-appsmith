@@ -1,6 +1,6 @@
 {
-  "gitSyncId": "6a60d6b58645f77de1f5ec75_21feeda7-db4b-470f-bbd8-1f2cafeaea00",
-  "id": "Add Employee_ops.insertInternalProject",
+  "gitSyncId": "6a60d6b58645f77de1f5ec75_12fee667-235f-4ba8-85fb-07c0e99cea14",
+  "id": "Add Employee_ops.addSection",
   "pluginId": "js-plugin",
   "pluginType": "JS",
   "unpublishedAction": {
@@ -22,8 +22,8 @@
         "key": "body"
       }
     ],
-    "fullyQualifiedName": "ops.insertInternalProject",
-    "name": "insertInternalProject",
+    "fullyQualifiedName": "ops.addSection",
+    "name": "addSection",
     "pageId": "Add Employee",
     "runBehaviour": "MANUAL",
     "userSetOnLoad": false

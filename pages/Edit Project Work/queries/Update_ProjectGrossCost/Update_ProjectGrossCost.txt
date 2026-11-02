@@ -1,0 +1,25 @@
+INSERT INTO projects.project_cost (
+	project_work_id,
+	cost_type,
+	gross_cost,
+	net_cost,
+	actual_or_estimate,
+	commentary,
+	allow_null_net_costs
+)
+VALUES (
+	{{appsmith.store.projectWork.project_work_id}},
+	{{Table_ProjectCosts.triggeredRow.cost_type}},
+	{{Table_ProjectCosts.triggeredRow.net_cost * 1.2}}, -- set gross cost to net cost + 20%
+	{{Table_ProjectCosts.triggeredRow.net_cost}},
+	{{Table_ProjectCosts.triggeredRow.actual_or_estimate}},
+	{{Table_ProjectCosts.triggeredRow.commentary}},
+	false
+)
+ON CONFLICT (project_work_id, cost_type) 
+DO UPDATE SET
+  gross_cost = EXCLUDED.gross_cost,
+  net_cost = EXCLUDED.net_cost,
+  actual_or_estimate = EXCLUDED.actual_or_estimate,
+  commentary = EXCLUDED.commentary,
+  allow_null_net_costs = false;

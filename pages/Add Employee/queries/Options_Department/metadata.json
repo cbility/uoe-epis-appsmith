@@ -25,7 +25,7 @@
     "dynamicBindingPathList": [],
     "name": "Options_Department",
     "pageId": "Add Employee",
-    "runBehaviour": "MANUAL",
-    "userSetOnLoad": false
+    "runBehaviour": "ON_PAGE_LOAD",
+    "userSetOnLoad": true
   }
 }

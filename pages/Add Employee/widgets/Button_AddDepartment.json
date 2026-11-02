@@ -1,0 +1,43 @@
+{
+  "animateLoading": true,
+  "borderRadius": "{{appsmith.theme.borderRadius.appBorderRadius}}",
+  "bottomRow": 49,
+  "boxShadow": "none",
+  "buttonColor": "#041e42",
+  "buttonVariant": "PRIMARY",
+  "dynamicBindingPathList": [
+    {
+      "key": "borderRadius"
+    }
+  ],
+  "dynamicTriggerPathList": [
+    {
+      "key": "onClick"
+    }
+  ],
+  "iconName": "plus",
+  "isDisabled": false,
+  "isLoading": false,
+  "isVisible": true,
+  "key": "wado0xae5f",
+  "leftColumn": 60,
+  "minWidth": 50,
+  "mobileBottomRow": 49,
+  "mobileLeftColumn": 60,
+  "mobileRightColumn": 64,
+  "mobileTopRow": 45,
+  "needsErrorInfo": false,
+  "onClick": "{{showModal(Modal_AddDepartment.name);}}",
+  "parentColumnSpace": 20.3125,
+  "parentId": "0",
+  "parentRowSpace": 10,
+  "renderMode": "CANVAS",
+  "responsiveBehavior": "hug",
+  "rightColumn": 64,
+  "tooltip": "Add new department",
+  "topRow": 45,
+  "type": "ICON_BUTTON_WIDGET",
+  "version": 1,
+  "widgetId": "el8l9e82t6",
+  "widgetName": "Button_AddDepartment"
+}
