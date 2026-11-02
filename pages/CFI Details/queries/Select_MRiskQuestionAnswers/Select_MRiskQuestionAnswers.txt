@@ -1,4 +1,8 @@
+with qas as (
+select * from projects.masterplanning_risk_question_answers where cfi_no = {{appsmith.store.cfi.cfi_no}}
+)
+
 SELECT * FROM projects.masterplanning_risk_questions q
-left join projects.masterplanning_risk_question_answers a using (risk_question_id)
-WHERE cfi_no = {{appsmith.store.cfi.cfi_no}} or (cfi_no is null and q.question_active)
+left join qas a using (risk_question_id)
+WHERE cfi_no is not null or q.question_active
 ORDER BY risk_question_id;
