@@ -29,7 +29,7 @@ export default {
 					if (Form_UpdateCFI.formData[requiredField] == null || Form_UpdateCFI.formData[requiredField] === "") {
 						return requiredField + " is required and is empty. You need to fill out this field before you can submit the CFI."
 					}
-					return "You cannot submit the CFI because the form is not valid. Please go back and check for errors."
+					return "You cannot submit the CFI because the form is not valid. Please go back and check for required fields that have not been filled."
 				}
 			} else {
 				// CFI is not editable

@@ -5,17 +5,25 @@ export default {
 		console.log(formData);
 		for (const key of Object.keys(formData)) {
 			if (key === "projected_completion_date" && ((sourceData[key] ?? "") === formData[key])) {
-				// for some reason appsmith coalesces null timestamps to empty strings in date fields
+				// for some reason appsmith coalesces null timestamps to empty strings in date fields so we can't check them
 				continue;
 			}
+			// for each field check it is unedited or empty
 			if (sourceData[key] === formData[key] || formData[key] === undefined) {
 				continue;
 			} else {
-				const err = `CFI form has been updated - ${key} is different to the saved version. Please either save or reset the form before submitting.`;
+				const err = `One or more forms have been updated and not saved - ${key} is different to the saved version. Please either save or reset the form before submitting.`;
 				showAlert(err, "error");
 				throw new Error(err);
 			}
 		}
+		//also check for the funding match checkbox
+		if (Checkbox_FundingMismatch.isChecked !== Select_CFI.data[0].cost_differs_funding) {
+			const err = `The checkbox in "Does funding match costs?" has a different value from the saved CFI. Please ensure you have clicked "Save" in "Does funding match costs?".`;
+			showAlert(err, "error");
+			throw new Error(err);
+		}
+		// if no problems return true
 		return true;
 	},
 	checkFundingMismatchCheck() {
@@ -23,6 +31,9 @@ export default {
 		const totalCost = Select_ProjectCosts.data.reduce((sum, currentRow) => sum + currentRow.gross_cost, 0);
 
 		if (totalCost != totalFunding) {
+			if (Checkbox_FundingMismatch.isChecked) {
+				return true;
+			}
 			showAlert("Total funding £" + totalFunding.toLocaleString(2, {minimumFractionDigits: 2}) + " is not equal to total cost £" + totalCost.toLocaleString(2, {minimumFractionDigits: 2}) +". Please either correct this or check the box in 'Does funding match costs?'.", "warning");
 			return false;
 		} else {

@@ -40,7 +40,7 @@
   "iconAlign": "left",
   "iconName": "tick-circle",
   "isDefaultClickDisabled": true,
-  "isDisabled": "{{!Form_UpdateCFI.isValid}}",
+  "isDisabled": "{{!Form_UpdateCFI.isValid || !Input_whyFundingMismatch.isValid}}",
   "isLoading": false,
   "isVisible": "{{appsmith.store.cfi.cfi_editable}}",
   "key": "z9u10ednte",

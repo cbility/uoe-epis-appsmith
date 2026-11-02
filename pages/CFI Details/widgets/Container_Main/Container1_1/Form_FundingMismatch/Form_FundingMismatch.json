@@ -83,7 +83,7 @@
   "renderMode": "CANVAS",
   "responsiveBehavior": "fill",
   "rightColumn": 64,
-  "shouldScrollContents": true,
+  "shouldScrollContents": false,
   "topRow": 4,
   "type": "FORM_WIDGET",
   "widgetId": "mggqv761lp",
