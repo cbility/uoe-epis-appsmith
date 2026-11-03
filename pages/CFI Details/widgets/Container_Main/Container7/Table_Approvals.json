@@ -32,6 +32,7 @@
     }
   },
   "columnOrder": [
+    "approval_type",
     "cfi_no",
     "approver_employee_id",
     "approval_date",
@@ -46,11 +47,11 @@
     "role",
     "department",
     "section",
-    "approval_type",
     "EditActions1"
   ],
-  "columnUpdatedAt": 1793720185435,
+  "columnUpdatedAt": 1793723395092,
   "columnWidthMap": {
+    "approval_type": 128,
     "commentary": 306,
     "description_of_work": 294,
     "est_savings_end": 252,
@@ -59,7 +60,7 @@
     "expected_annual_ghg_savings": 319.625,
     "measured_annual_demand_savings": 285.625,
     "risk_question": 485,
-    "role": 346,
+    "role": 274,
     "utility": 189
   },
   "compactMode": "DEFAULT",
@@ -279,7 +280,7 @@
       "isEditable": false,
       "isSaveVisible": true,
       "isVisible": true,
-      "label": "approval_type",
+      "label": "Record Type",
       "notation": "standard",
       "originalId": "approval_type",
       "sticky": "",

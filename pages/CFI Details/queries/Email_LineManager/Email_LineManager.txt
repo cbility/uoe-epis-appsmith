@@ -22,7 +22,7 @@
     <div class="container">
         <p>Dear {{user.details.line_manager_first_name}},</p>
 
-        <p>A new CFI is awaiting your review on EPIS.</p>
+        <p>A new Case For Investment relating to <strong>{{appsmith.store.cfi.project_name}}</strong> is awaiting your review on EPIS.</p>
 
         <p>Please review and either approve or decline the CFI using the link below:</p>
 

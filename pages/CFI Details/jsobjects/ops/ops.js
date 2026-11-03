@@ -1,6 +1,7 @@
 export default {
 	async reselectCFI() {
 		const new_cfi = await Reselect_CFI.run();
+		await Select_Approvals.run();
 		storeValue("cfi", new_cfi[0]);
 		await Select_CFI.run();
 
@@ -19,12 +20,12 @@ export default {
 				showAlert("CFI approval recorded - this CFI is now approved.", "success");
 			}
 			await COMMIT.run();
-
-			await this.reselectCFI();
 		} catch (err) {
 			showAlert("Error while approving CFI: " + err.message + ". Rolling back...", "error")
 			await ROLLBACK.run()
+			throw err; // rethrow so promise rejects
 		}
+		await this.reselectCFI();
 	},
 	async declineCFI() {
 		try {
@@ -37,6 +38,7 @@ export default {
 		} catch (err) {
 			showAlert("Error while declining CFI: " + err.message + ". Rolling back...", "error")
 			await ROLLBACK.run()
+			throw err; // rethrow so promise rejects
 		}
 	},
 	async submitCFI() {
@@ -51,6 +53,7 @@ export default {
 		} catch (err) {
 			showAlert("Error while submitting CFI: " + err.message + ". Rolling back...", "error");
 			await ROLLBACK.run();
+			throw err; // rethrow so promise rejects
 		}
 	},
 	checkNoUnsavedChanges () {
@@ -72,7 +75,7 @@ export default {
 			}
 		}
 		//also check for the funding match checkbox
-		if (Checkbox_FundingMismatch.isChecked !== Select_CFI.data[0].cost_differs_funding) {
+		if (Input_whyFundingMismatch.text !== Select_CFI.data[0].explain_cost_differs_funding) {
 			const err = `The checkbox in "Does funding match costs?" has a different value from the saved CFI. Please ensure you have clicked "Save" in "Does funding match costs?".`;
 			showAlert(err, "error");
 			throw new Error(err);
