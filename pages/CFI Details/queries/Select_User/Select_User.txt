@@ -1,3 +1,6 @@
-SELECT * from projects.employee
-where email = {{appsmith.user.email}}
+SELECT 
+*,
+(select email from projects.employee m where m.employee_id = e.line_manager_employee_id) as line_manager_email
+from projects.employee e
+where e.email = {{appsmith.user.email}}
 limit 1;

@@ -1,12 +1,47 @@
 export default {
+	async reselectCFI() {
+		const new_cfi = await Reselect_CFI.run();
+		storeValue("cfi", new_cfi[0]);
+		await Select_CFI.run();
+
+	},
+	async approveCFI() {
+		try {
+			await BEGIN.run();
+			await Insert_CFIApproval.run();
+			if (Switch_Escalate.isSwitchedOn) {
+				// send email to line manager
+			} else {
+				// mark CFI as approved
+				await Approve_CFI.run();
+			}
+			await COMMIT.run();
+			showAlert("CFI approved successfully", "success");
+			await this.reselectCFI();
+		} catch (err) {
+			showAlert("Error while approving CFI: " + err.message + ". Rolling back...", "error")
+			await ROLLBACK.run()
+		}
+	},
+	async declineCFI() {
+		try {
+			await BEGIN.run();
+			await Insert_CFIDeclinal.run();
+			await Decline_CFI.run();
+			await COMMIT.run();
+			showAlert("CFI declined successfully.", "success");
+			await this.reselectCFI();
+		} catch (err) {
+			showAlert("Error while declining CFI: " + err.message + ". Rolling back...", "error")
+			await ROLLBACK.run()
+		}
+	},
 	async submitCFI() {
 		try {
 			await Submit_CFI.run();
-			const new_cfi = await Reselect_CFI.run();
-			storeValue("cfi", new_cfi[0]);
+			await this.reselectCFI();
 			closeModal(Modal_Submit.name);
 			showAlert("CFI submitted for review.", "success");
-			await Select_CFI.run();
 		} catch (err) {
 			showAlert("Error while submitting CFI: " + err.message, "error");
 		}

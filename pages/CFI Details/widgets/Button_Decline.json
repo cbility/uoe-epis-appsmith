@@ -1,0 +1,66 @@
+{
+  "animateLoading": true,
+  "borderRadius": "{{appsmith.theme.borderRadius.appBorderRadius}}",
+  "bottomRow": 96,
+  "boxShadow": "none",
+  "buttonColor": "#d50032",
+  "buttonVariant": "PRIMARY",
+  "disabledWhenInvalid": false,
+  "dynamicBindingPathList": [
+    {
+      "key": "borderRadius"
+    },
+    {
+      "key": "isVisible"
+    },
+    {
+      "key": "isDisabled"
+    }
+  ],
+  "dynamicPropertyPathList": [
+    {
+      "key": "onClick"
+    },
+    {
+      "key": "isVisible"
+    },
+    {
+      "key": "isDisabled"
+    }
+  ],
+  "dynamicTriggerPathList": [
+    {
+      "key": "onClick"
+    }
+  ],
+  "iconAlign": "left",
+  "iconName": "cross",
+  "isDefaultClickDisabled": true,
+  "isDisabled": "{{appsmith.store.cfi.cfi_status !== \"Submitted/In Review\" && !user.details.can_approve_cfis && !(user.details.employee_id in Select_Approvals.data.map(row => row.approver_employee_id)) }}",
+  "isLoading": false,
+  "isVisible": "{{!appsmith.store.cfi.cfi_editable //&& appsmith.store.cfi}}",
+  "key": "3umt8edmvl",
+  "leftColumn": 15,
+  "minWidth": 120,
+  "mobileBottomRow": 37,
+  "mobileLeftColumn": 46,
+  "mobileRightColumn": 62,
+  "mobileTopRow": 33,
+  "needsErrorInfo": false,
+  "onClick": "{{showModal(Modal_Decline.name);}}",
+  "originalBottomRow": 40,
+  "originalTopRow": 36,
+  "parentId": "0",
+  "placement": "CENTER",
+  "recaptchaType": "V3",
+  "renderMode": "CANVAS",
+  "resetFormOnClick": false,
+  "responsiveBehavior": "hug",
+  "rightColumn": 24,
+  "text": "Decline CFI",
+  "topRow": 92,
+  "type": "BUTTON_WIDGET",
+  "version": 1,
+  "widgetId": "34d8g3xg5v",
+  "widgetName": "Button_Decline"
+}

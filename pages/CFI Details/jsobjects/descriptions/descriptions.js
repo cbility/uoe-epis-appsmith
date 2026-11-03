@@ -3,7 +3,7 @@ export default {
 	projects: _.zipObject(Descriptions_ProjectsView.data?.map(row => row.column_name), Descriptions_ProjectsView.data.map(row => row.comment)),
 	getApprovalButtonTooltip() {
 		if (Button_Approve.isDisabled) {
-			if (appsmith.store.cfi.cfi_status_name !== "Submitted/In Review") {
+			if (appsmith.store.cfi.cfi_status_name !== "2. Submitted/In Review") {
 				// CFI is not up for approval
 				return "This CFI has status '" + appsmith.store.cfi.cfi_status_name + "', so cannot be approved";
 			} else {

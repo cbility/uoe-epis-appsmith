@@ -61,6 +61,7 @@
   "columnWidthMap": {
     "building": 230,
     "cfi_approved_date": 203,
+    "cfi_status_name": 182,
     "cfi_submission_date": 244,
     "cfi_version_number": 202
   },
