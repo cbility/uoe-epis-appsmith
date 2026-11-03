@@ -5,7 +5,7 @@
   "pluginType": "DB",
   "unpublishedAction": {
     "actionConfiguration": {
-      "body": "SELECT \n*,\n(select email from projects.employee m where m.employee_id = e.line_manager_employee_id) as line_manager_email\nfrom projects.employee e\nwhere e.email = {{appsmith.user.email}}\nlimit 1;",
+      "body": "SELECT \n*,\n(select email from projects.employee m where m.employee_id = e.line_manager_employee_id) as line_manager_email,\n(select first_name from projects.employee m where m.employee_id = e.line_manager_employee_id) as line_manager_first_name\nfrom projects.employee e\nwhere e.email = {{appsmith.user.email}}\nlimit 1;",
       "encodeParamsToggle": true,
       "paginationType": "NONE",
       "pluginSpecifiedTemplates": [
