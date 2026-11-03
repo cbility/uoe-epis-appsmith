@@ -1,4 +1,16 @@
 export default {
+	async submitCFI() {
+		try {
+			await Submit_CFI.run();
+			const new_cfi = await Reselect_CFI.run();
+			storeValue("cfi", new_cfi[0]);
+			closeModal(Modal_Submit.name);
+			showAlert("CFI submitted for review.", "success");
+			await Select_CFI.run();
+		} catch (err) {
+			showAlert("Error while submitting CFI: " + err.message, "error");
+		}
+	},
 	checkNoUnsavedChanges () {
 		const formData = Form_UpdateCFI.formData;
 		const sourceData = Form_UpdateCFI.sourceData;
