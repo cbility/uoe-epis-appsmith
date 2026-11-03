@@ -5,7 +5,7 @@
   "pluginType": "DB",
   "unpublishedAction": {
     "actionConfiguration": {
-      "body": "SELECT * FROM projects.project_delivery_role\nleft join projects.project_delivery_team a using (project_delivery_role)\nWHERE cfi_no = {{appsmith.store.cfi.cfi_no}} or (cfi_no is null)\nORDER BY project_delivery_role;",
+      "body": "with team as (\nselect * from projects.project_delivery_team where cfi_no = {{appsmith.store.cfi.cfi_no}}\n)\n\nSELECT * FROM projects.project_delivery_role\nleft join team t using (project_delivery_role)\nORDER BY project_delivery_role;",
       "encodeParamsToggle": true,
       "paginationType": "NONE",
       "pluginSpecifiedTemplates": [

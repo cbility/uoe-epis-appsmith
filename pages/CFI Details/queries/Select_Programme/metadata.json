@@ -5,7 +5,7 @@
   "pluginType": "DB",
   "unpublishedAction": {
     "actionConfiguration": {
-      "body": "SELECT * FROM projects.project_milestone m\nleft join projects.project_programme p using (milestone)\nWHERE cfi_no = {{appsmith.store.cfi.cfi_no}} or (cfi_no is null)\nORDER BY m.milestone_order;",
+      "body": "with programme as (\nselect * from projects.project_programme where cfi_no = {{appsmith.store.cfi.cfi_no}}\n)\n\nSELECT * FROM projects.project_milestone m\nleft join programme using (milestone)\nORDER BY m.milestone_order;",
       "encodeParamsToggle": true,
       "paginationType": "NONE",
       "pluginSpecifiedTemplates": [

@@ -5,7 +5,7 @@
   "borderColor": "#fff",
   "borderRadius": "{{appsmith.theme.borderRadius.appBorderRadius}}",
   "borderWidth": "0",
-  "bottomRow": 197,
+  "bottomRow": 206,
   "bottomRowBeforeCollapse": 90,
   "boxShadow": "{{appsmith.theme.boxShadow.appBoxShadow}}",
   "childStylesheet": {
@@ -167,6 +167,9 @@
       "key": "schema.__root_schema__.children.manual_calculation.isDisabled"
     },
     {
+      "key": "sourceData"
+    },
+    {
       "key": "schema.__root_schema__.children.project_work_id.defaultValue"
     },
     {
@@ -300,9 +303,6 @@
     },
     {
       "key": "schema.__root_schema__.children.checked_by_employee_id.options"
-    },
-    {
-      "key": "sourceData"
     }
   ],
   "dynamicHeight": "FIXED",
@@ -391,8 +391,8 @@
   "maxDynamicHeight": 9000,
   "minDynamicHeight": 4,
   "onSubmit": "{{Update_ProjectAssessment.run().then(() => {\n  showAlert('Project work updated', 'success')\n}).catch((err) => {\n  showAlert(err.message, 'warning');\n});}}",
-  "originalBottomRow": 197,
-  "originalTopRow": 138,
+  "originalBottomRow": 206,
+  "originalTopRow": 139,
   "parentColumnSpace": 16.3125,
   "parentId": "fedgy3o7uj",
   "parentRowSpace": 10,
@@ -404,7 +404,7 @@
     "buttonColor": "#041e42",
     "buttonVariant": "SECONDARY"
   },
-  "rightColumn": 54,
+  "rightColumn": 53,
   "schema": {
     "__root_schema__": {
       "accessor": "__root_schema__",
@@ -520,7 +520,7 @@
           "isDisabled": false,
           "isFilterable": false,
           "isRequired": false,
-          "isVisible": false,
+          "isVisible": true,
           "label": "Checked By",
           "labelTextSize": "0.875rem",
           "options": "{{options.employee}}",
@@ -828,7 +828,7 @@
           "identifier": "stated_post_project_lt_ghg_emissions",
           "isCustomField": false,
           "isDisabled": "{{((sourceData, formData, fieldState) => (!formData.manual_calculation))(Form_CreateEstimates.sourceData, Form_CreateEstimates.formData, Form_CreateEstimates.fieldState)}}",
-          "isRequired": true,
+          "isRequired": false,
           "isSpellCheck": false,
           "isVisible": true,
           "label": "Post-Project Lifetime GHG Estimate (TCO2e)",
@@ -881,12 +881,12 @@
     "buttonColor": "#041e42",
     "buttonVariant": "PRIMARY"
   },
-  "title": "Project Assessment Calculations",
-  "topRow": 138,
+  "title": "Update Project Assessment Calculations",
+  "topRow": 139,
   "topRowBeforeCollapse": 6,
   "type": "JSON_FORM_WIDGET",
   "useSourceData": false,
   "version": 1,
-  "widgetId": "au88ors406",
+  "widgetId": "e4psot4a85",
   "widgetName": "Form_CreateEstimates"
 }

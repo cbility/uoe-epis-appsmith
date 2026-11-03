@@ -26,7 +26,7 @@
   ],
   "isDisabled": false,
   "isLoading": false,
-  "isRequired": true,
+  "isRequired": false,
   "isVisible": true,
   "key": "aid6ee0d3n",
   "label": "Total project funding does not match total project costs",

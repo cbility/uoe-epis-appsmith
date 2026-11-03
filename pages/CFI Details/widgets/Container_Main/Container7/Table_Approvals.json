@@ -46,9 +46,10 @@
     "role",
     "department",
     "section",
+    "approval_type",
     "EditActions1"
   ],
-  "columnUpdatedAt": 1793614285842,
+  "columnUpdatedAt": 1793720185435,
   "columnWidthMap": {
     "commentary": 306,
     "description_of_work": 294,
@@ -139,6 +140,9 @@
     },
     {
       "key": "primaryColumns.commentary.computedValue"
+    },
+    {
+      "key": "primaryColumns.approval_type.computedValue"
     }
   ],
   "dynamicPropertyPathList": [
@@ -247,6 +251,37 @@
       "notation": "standard",
       "originalId": "approval_date",
       "outputFormat": "YYYY-MM-DD",
+      "sticky": "",
+      "textSize": "0.875rem",
+      "thousandSeparator": true,
+      "validation": {},
+      "verticalAlignment": "CENTER",
+      "width": 150
+    },
+    "approval_type": {
+      "alias": "approval_type",
+      "allowCellWrapping": false,
+      "allowSameOptionsInNewRow": true,
+      "columnType": "text",
+      "computedValue": "{{(() => { const tableData = Table_Approvals.processedTableData || []; return tableData.length > 0 ? tableData.map((currentRow, currentIndex) => (currentRow[\"approval_type\"])) : approval_type })()}}",
+      "currencyCode": "USD",
+      "decimals": 0,
+      "enableFilter": true,
+      "enableSort": true,
+      "horizontalAlignment": "LEFT",
+      "id": "approval_type",
+      "index": 4,
+      "isCellEditable": false,
+      "isCellVisible": true,
+      "isDerived": false,
+      "isDisabled": false,
+      "isDiscardVisible": true,
+      "isEditable": false,
+      "isSaveVisible": true,
+      "isVisible": true,
+      "label": "approval_type",
+      "notation": "standard",
+      "originalId": "approval_type",
       "sticky": "",
       "textSize": "0.875rem",
       "thousandSeparator": true,

@@ -1,0 +1,15 @@
+insert into projects.cfi_approvals
+(
+	approver_employee_id,
+	cfi_no,
+	approval_date,
+	commentary,
+	approval_type
+)
+values(
+	{{user.details.employee_id}}, 
+	{{appsmith.store.cfi.cfi_no}}, 
+	CURRENT_TIMESTAMP, 
+	{{Input_DeclinalComment.text}},
+	'Declined'
+);

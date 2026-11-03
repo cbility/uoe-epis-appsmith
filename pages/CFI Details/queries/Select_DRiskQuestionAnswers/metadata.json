@@ -5,7 +5,7 @@
   "pluginType": "DB",
   "unpublishedAction": {
     "actionConfiguration": {
-      "body": "SELECT * FROM projects.delivery_risk_questions q\nleft join projects.delivery_risk_question_answers a using (risk_question_id)\nWHERE cfi_no = {{appsmith.store.cfi.cfi_no}} or (cfi_no is null and q.question_active)\nORDER BY risk_question_id;",
+      "body": "with qas as (\nselect * from projects.delivery_risk_question_answers where cfi_no = {{appsmith.store.cfi.cfi_no}}\n)\n\nSELECT * FROM projects.delivery_risk_questions q\nleft join qas a using (risk_question_id)\nWHERE cfi_no is not null or q.question_active\nORDER BY risk_question_id;",
       "encodeParamsToggle": true,
       "paginationType": "NONE",
       "pluginSpecifiedTemplates": [

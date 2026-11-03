@@ -1,4 +1,7 @@
+with programme as (
+select * from projects.project_programme where cfi_no = {{appsmith.store.cfi.cfi_no}}
+)
+
 SELECT * FROM projects.project_milestone m
-left join projects.project_programme p using (milestone)
-WHERE cfi_no = {{appsmith.store.cfi.cfi_no}} or (cfi_no is null)
+left join programme using (milestone)
 ORDER BY m.milestone_order;

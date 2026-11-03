@@ -3,7 +3,7 @@
   "animateLoading": true,
   "autoFocus": false,
   "borderRadius": "{{appsmith.theme.borderRadius.appBorderRadius}}",
-  "bottomRow": 27,
+  "bottomRow": 31,
   "boxShadow": "none",
   "defaultText": "",
   "dynamicBindingPathList": [
@@ -14,7 +14,7 @@
       "key": "borderRadius"
     }
   ],
-  "dynamicHeight": "AUTO_HEIGHT",
+  "dynamicHeight": "FIXED",
   "dynamicTriggerPathList": [],
   "iconAlign": "left",
   "inputType": "MULTI_LINE_TEXT",
@@ -38,8 +38,6 @@
   "mobileRightColumn": 38,
   "mobileTopRow": 9,
   "needsErrorInfo": false,
-  "originalBottomRow": 27,
-  "originalTopRow": 17,
   "parentColumnSpace": 6.9375,
   "parentId": "3djo5oqd5d",
   "parentRowSpace": 10,

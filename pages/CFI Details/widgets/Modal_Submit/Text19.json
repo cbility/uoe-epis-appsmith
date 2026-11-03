@@ -1,7 +1,7 @@
 {
   "animateLoading": true,
   "borderRadius": "{{appsmith.theme.borderRadius.appBorderRadius}}",
-  "bottomRow": 23,
+  "bottomRow": 17,
   "dynamicBindingPathList": [
     {
       "key": "truncateButtonColor"
@@ -30,7 +30,7 @@
   "mobileRightColumn": 41,
   "mobileTopRow": 8,
   "needsErrorInfo": false,
-  "originalBottomRow": 23,
+  "originalBottomRow": 17,
   "originalTopRow": 6,
   "overflow": "NONE",
   "parentColumnSpace": 6.9375,
@@ -40,7 +40,7 @@
   "responsiveBehavior": "fill",
   "rightColumn": 63,
   "shouldTruncate": false,
-  "text": "Are you sure you are ready to submit this CFI for approval?\n\nAfter submission you will no longer be able to edit the CFI. To make any changes you will have to create and submit a new copy.\n\nIt is recommended to double check that there are no outstanding unsaved changes before submitting.",
+  "text": "Are you sure you are ready to submit this CFI for approval?\n\nAfter submission you will no longer be able to edit the CFI. To make any changes you will have to create and submit a new version.",
   "textAlign": "LEFT",
   "textColor": "#231F20",
   "topRow": 6,

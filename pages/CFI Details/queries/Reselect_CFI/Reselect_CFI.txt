@@ -1,0 +1,2 @@
+-- reselects CFI from the cfi_view view when it is resubmitted, so it can be re-stored in the appsmith store
+select * from projects.cfi_view where cfi_no = {{appsmith.store.cfi.cfi_no}}

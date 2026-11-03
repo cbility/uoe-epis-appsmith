@@ -3,7 +3,7 @@ export default {
 	projects: _.zipObject(Descriptions_ProjectsView.data?.map(row => row.column_name), Descriptions_ProjectsView.data.map(row => row.comment)),
 	getApprovalButtonTooltip() {
 		if (Button_Approve.isDisabled) {
-			if (appsmith.store.cfi.cfi_status_name !== "Submitted/In Review") {
+			if (appsmith.store.cfi.cfi_status_name !== "2. Submitted/In Review") {
 				// CFI is not up for approval
 				return "This CFI has status '" + appsmith.store.cfi.cfi_status_name + "', so cannot be approved";
 			} else {
@@ -24,12 +24,12 @@ export default {
 		if (Button_Submit.isDisabled) {
 			if (appsmith.store.cfi.cfi_editable) {
 				// CFI is editable and submit button is disabled, so the form must be invalid
-				console.log(Object.keys(update_form.fieldState));
-				for (const requiredField of Object.keys(update_form.fieldState).filter(_field => update_form.fieldState[_field].isRequired)) {
-					if (update_form.formData[requiredField] == null || update_form.formData[requiredField] === "") {
+				console.log(Object.keys(Form_UpdateCFI.fieldState));
+				for (const requiredField of Object.keys(Form_UpdateCFI.fieldState).filter(_field => Form_UpdateCFI.fieldState[_field].isRequired)) {
+					if (Form_UpdateCFI.formData[requiredField] == null || Form_UpdateCFI.formData[requiredField] === "") {
 						return requiredField + " is required and is empty. You need to fill out this field before you can submit the CFI."
 					}
-					return "You cannot submit the CFI because the update form is not valid. Please go back and check for errors."
+					return "You cannot submit the CFI because the form is not valid. Please go back and check for required fields that have not been filled."
 				}
 			} else {
 				// CFI is not editable

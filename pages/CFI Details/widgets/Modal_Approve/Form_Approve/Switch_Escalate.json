@@ -2,17 +2,21 @@
   "accentColor": "#dd4b34",
   "alignWidget": "LEFT",
   "animateLoading": true,
-  "bottomRow": 31,
+  "bottomRow": 36,
   "boxShadow": "none",
   "defaultSwitchState": true,
-  "dynamicBindingPathList": [],
+  "dynamicBindingPathList": [
+    {
+      "key": "label"
+    }
+  ],
   "dynamicHeight": "AUTO_HEIGHT",
   "dynamicTriggerPathList": [],
   "isDisabled": false,
   "isLoading": false,
   "isVisible": true,
   "key": "m0dg385hmr",
-  "label": "Require further review from line manager",
+  "label": "Require further review from line manager ({{user.details.line_manager_email}})",
   "labelPosition": "Left",
   "leftColumn": 1,
   "maxDynamicHeight": 9000,
@@ -30,7 +34,7 @@
   "renderMode": "CANVAS",
   "responsiveBehavior": "fill",
   "rightColumn": 63,
-  "topRow": 27,
+  "topRow": 31,
   "type": "SWITCH_WIDGET",
   "version": 1,
   "widgetId": "22nn1ad0s1",

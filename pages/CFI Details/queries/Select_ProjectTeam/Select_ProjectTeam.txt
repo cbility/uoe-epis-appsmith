@@ -1,4 +1,7 @@
+with team as (
+select * from projects.project_delivery_team where cfi_no = {{appsmith.store.cfi.cfi_no}}
+)
+
 SELECT * FROM projects.project_delivery_role
-left join projects.project_delivery_team a using (project_delivery_role)
-WHERE cfi_no = {{appsmith.store.cfi.cfi_no}} or (cfi_no is null)
+left join team t using (project_delivery_role)
 ORDER BY project_delivery_role;
