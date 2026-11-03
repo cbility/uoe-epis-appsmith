@@ -11,12 +11,15 @@ export default {
 			await Insert_CFIApproval.run();
 			if (Switch_Escalate.isSwitchedOn) {
 				// send email to line manager
+				await Email_LineManager.run();
+				showAlert("CFI approval recorded and escalated to " + user.details.line_manager_email, "success");
 			} else {
 				// mark CFI as approved
 				await Approve_CFI.run();
+				showAlert("CFI approval recorded - this CFI is now approved.", "success");
 			}
 			await COMMIT.run();
-			showAlert("CFI approved successfully", "success");
+
 			await this.reselectCFI();
 		} catch (err) {
 			showAlert("Error while approving CFI: " + err.message + ". Rolling back...", "error")
@@ -38,12 +41,16 @@ export default {
 	},
 	async submitCFI() {
 		try {
+			await BEGIN.run();
 			await Submit_CFI.run();
 			await this.reselectCFI();
+			await Email_LineManager.run();
+			await COMMIT.run();
 			closeModal(Modal_Submit.name);
-			showAlert("CFI submitted for review.", "success");
+			showAlert("CFI successfully submitted for review. An email has been sent to " + user.details.line_manager_email, "success");
 		} catch (err) {
-			showAlert("Error while submitting CFI: " + err.message, "error");
+			showAlert("Error while submitting CFI: " + err.message + ". Rolling back...", "error");
+			await ROLLBACK.run();
 		}
 	},
 	checkNoUnsavedChanges () {

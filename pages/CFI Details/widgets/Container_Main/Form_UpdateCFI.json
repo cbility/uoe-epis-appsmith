@@ -986,7 +986,7 @@
           "boxShadow": "none",
           "children": {},
           "dataType": "null",
-          "defaultValue": "{{((sourceData, formData, fieldState) => (sourceData.internal_risk_status))(Form_UpdateCFI.sourceData, Form_UpdateCFI.formData, Form_UpdateCFI.fieldState)}}",
+          "defaultValue": "{{((sourceData, formData, fieldState) => (sourceData.risk_status))(Form_UpdateCFI.sourceData, Form_UpdateCFI.formData, Form_UpdateCFI.fieldState)}}",
           "fieldType": "Select",
           "identifier": "risk_status",
           "isCustomField": false,
