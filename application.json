@@ -112,6 +112,10 @@
     {
       "id": "Add Employee",
       "isDefault": false
+    },
+    {
+      "id": "CFI Redirect",
+      "isDefault": false
     }
   ],
   "unpublishedAppLayout": {

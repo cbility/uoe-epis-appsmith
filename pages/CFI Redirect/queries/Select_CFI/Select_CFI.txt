@@ -1,0 +1,1 @@
+select * from projects.cfi_view where cfi_no = {{appsmith.URL.queryParams.cfi_no}}
