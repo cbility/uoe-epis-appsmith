@@ -9,6 +9,7 @@ set
 	risk_status = {{Form_UpdateCFI.formData.risk_status}},
 	project_summary = {{Form_UpdateCFI.formData.project_summary}},
 	previous_experience = {{Form_UpdateCFI.formData.previous_experience}},
-	revision_notes = {{Form_UpdateCFI.formData.revision_notes}}
+	revision_notes = {{Form_UpdateCFI.formData.revision_notes}},
+	m_and_v_plan_employee_id = {{Form_UpdateCFI.formData.m_and_v_plan_employee_id}}
 where
 	cfi_no = {{appsmith.store.cfi.cfi_no}}

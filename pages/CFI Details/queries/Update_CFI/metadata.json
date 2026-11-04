@@ -5,7 +5,7 @@
   "pluginType": "DB",
   "unpublishedAction": {
     "actionConfiguration": {
-      "body": "update\n\tprojects.cfi\nset\n\tprojected_completion_date = {{Form_UpdateCFI.formData.projected_completion_date}},\n\tprojected_start_date = {{Form_UpdateCFI.formData.projected_start_date}},\n\tpriority_name = {{Form_UpdateCFI.formData.priority_name}},\n\tcfi_storage_location = {{Form_UpdateCFI.formData.cfi_storage_location}},\n\tkey_risks = {{Form_UpdateCFI.formData.key_risks}},\n\trisk_status = {{Form_UpdateCFI.formData.risk_status}},\n\tproject_summary = {{Form_UpdateCFI.formData.project_summary}},\n\tprevious_experience = {{Form_UpdateCFI.formData.previous_experience}},\n\trevision_notes = {{Form_UpdateCFI.formData.revision_notes}}\nwhere\n\tcfi_no = {{appsmith.store.cfi.cfi_no}}",
+      "body": "update\n\tprojects.cfi\nset\n\tprojected_completion_date = {{Form_UpdateCFI.formData.projected_completion_date}},\n\tprojected_start_date = {{Form_UpdateCFI.formData.projected_start_date}},\n\tpriority_name = {{Form_UpdateCFI.formData.priority_name}},\n\tcfi_storage_location = {{Form_UpdateCFI.formData.cfi_storage_location}},\n\tkey_risks = {{Form_UpdateCFI.formData.key_risks}},\n\trisk_status = {{Form_UpdateCFI.formData.risk_status}},\n\tproject_summary = {{Form_UpdateCFI.formData.project_summary}},\n\tprevious_experience = {{Form_UpdateCFI.formData.previous_experience}},\n\trevision_notes = {{Form_UpdateCFI.formData.revision_notes}},\n\tm_and_v_plan_employee_id = {{Form_UpdateCFI.formData.m_and_v_plan_employee_id}}\nwhere\n\tcfi_no = {{appsmith.store.cfi.cfi_no}}",
       "encodeParamsToggle": true,
       "paginationType": "NONE",
       "pluginSpecifiedTemplates": [
