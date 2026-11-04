@@ -56,7 +56,7 @@ export default {
 			throw err; // rethrow so promise rejects
 		}
 	},
-	checkNoUnsavedChanges () {
+	checkNoUnsavedChanges() {
 		const formData = Form_UpdateCFI.formData;
 		const sourceData = Form_UpdateCFI.sourceData;
 		console.log(formData);
@@ -76,7 +76,7 @@ export default {
 		}
 		//also check for the funding match checkbox
 		if (Input_whyFundingMismatch.text !== Select_CFI.data[0].explain_cost_differs_funding) {
-			const err = `The checkbox in "Does funding match costs?" has a different value from the saved CFI. Please ensure you have clicked "Save" in "Does funding match costs?".`;
+			const err = `The text in "Does funding match costs?" has a different value from the saved CFI. Please ensure you have clicked "Save" in "Does funding match costs?".`;
 			showAlert(err, "error");
 			throw new Error(err);
 		}
@@ -91,7 +91,7 @@ export default {
 			if (Checkbox_FundingMismatch.isChecked) {
 				return true;
 			}
-			showAlert("Total funding £" + totalFunding.toLocaleString(2, {minimumFractionDigits: 2}) + " is not equal to total cost £" + totalCost.toLocaleString(2, {minimumFractionDigits: 2}) +". Please either correct this or check the box in 'Does funding match costs?'.", "warning");
+			showAlert("Total funding £" + totalFunding.toLocaleString(2, { minimumFractionDigits: 2 }) + " is not equal to total cost £" + totalCost.toLocaleString(2, { minimumFractionDigits: 2 }) + ". Please either correct this or check the box in 'Does funding match costs?'.", "warning");
 			return false;
 		} else {
 			return true;
@@ -113,7 +113,7 @@ export default {
 			default:
 				emoji = "⚠";
 		}
-		return `${emoji} ${payback_period.toLocaleString("en-GB", {maximumFractionDigits: 1})} years`;
+		return `${emoji} ${payback_period.toLocaleString("en-GB", { maximumFractionDigits: 1 })} years`;
 	},
 	async updateCFI() {
 		if (!appsmith.store.cfi.cfi_editable) {
@@ -129,7 +129,7 @@ export default {
 			// update project details
 			await COMMIT.run();
 			// display success message
-			showAlert("Updated CFI ", "success")
+			showAlert("Successfully updated CFI.", "success")
 		} catch (err) {
 			// display error message
 			showAlert(err.message + ' Rolling back changes...', "error");
@@ -152,7 +152,7 @@ export default {
 			// update cfi
 			await Update_CFICostFundingMatch.run(); // gets data directly from form
 			// display success message
-			showAlert("Updated CFI ", "success")
+			showAlert("Successfully updated CFI.", "success")
 			// refresh data
 			await Select_CFI.run();
 		} catch (err) {
