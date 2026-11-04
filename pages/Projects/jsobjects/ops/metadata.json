@@ -6,6 +6,11 @@
     "pageId": "Projects",
     "pluginId": "js-plugin",
     "pluginType": "JS",
-    "variables": []
+    "variables": [
+      {
+        "name": "legacy_projects_filtered_out",
+        "value": "false"
+      }
+    ]
   }
 }

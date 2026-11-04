@@ -4,5 +4,6 @@ WHERE {{
 	"project_id IN (" + MultiSelectProject.selectedOptionValues.join(",") + ")" 
 	: "1=1"
 }}
+{{ops.legacy_projects_filtered_out ? "AND is_legacy IS NULL" : ""}}
 ORDER BY project_id DESC;
 

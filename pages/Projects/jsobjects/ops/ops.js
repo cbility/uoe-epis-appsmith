@@ -1,4 +1,5 @@
 export default {
+	legacy_projects_filtered_out: false,
 	async loadProjects() {
 		// runs on page load - fixes issue where the auto-population of the project multi select from url parameters does not cause the project select query to filter
 		await Select_Project.run()
