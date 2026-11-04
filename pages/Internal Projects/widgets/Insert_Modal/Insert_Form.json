@@ -257,6 +257,9 @@
     },
     {
       "key": "schema.__root_schema__.children.energy_project_manager.tooltip"
+    },
+    {
+      "key": "schema.__root_schema__.children.project_code.tooltip"
     }
   ],
   "dynamicHeight": "FIXED",
@@ -610,7 +613,8 @@
           "labelTextSize": "0.875rem",
           "originalIdentifier": "project_code",
           "position": 3,
-          "sourceData": "0700C6"
+          "sourceData": "0700C6",
+          "tooltip": "{{((sourceData, formData, fieldState) => (descriptions.projects_view.internal_project_code))(Insert_Form.sourceData, Insert_Form.formData, Insert_Form.fieldState)}}"
         },
         "project_id": {
           "accentColor": "{{((sourceData, formData, fieldState) => ((appsmith.theme.colors.primaryColor)))(update_form.sourceData, update_form.formData, update_form.fieldState)}}",
@@ -690,7 +694,7 @@
     "buttonColor": "{{appsmith.theme.colors.primaryColor}}",
     "buttonVariant": "PRIMARY"
   },
-  "title": "Create new Internal Project",
+  "title": "Create new Project",
   "topRow": 0,
   "type": "JSON_FORM_WIDGET",
   "version": 1,

@@ -1,0 +1,7 @@
+SELECT 
+*,
+(select email from projects.employee m where m.employee_id = e.line_manager_employee_id) as line_manager_email,
+(select first_name from projects.employee m where m.employee_id = e.line_manager_employee_id) as line_manager_first_name
+from projects.employee e
+where e.email = {{appsmith.user.email}}
+limit 1;

@@ -1,0 +1,2 @@
+-- reselects CFI from the cfi_view view when it is submitted, so it can be stored in the appsmith store before redirect
+select * from projects.cfi_view where cfi_no = {{this.params.cfi_no}}

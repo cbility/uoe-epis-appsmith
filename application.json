@@ -116,6 +116,10 @@
     {
       "id": "CFI Redirect",
       "isDefault": false
+    },
+    {
+      "id": "Add CFI",
+      "isDefault": false
     }
   ],
   "unpublishedAppLayout": {

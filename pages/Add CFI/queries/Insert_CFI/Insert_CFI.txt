@@ -1,0 +1,34 @@
+insert into
+	projects.cfi
+	(
+		project_id,
+		building_number,
+		building_name,
+		projected_completion_date,
+		projected_start_date,
+		priority_name,
+		cfi_storage_location,
+		key_risks,
+		risk_status,
+		project_summary,
+		previous_experience,
+		cfi_status_name,
+		cfi_version_number
+	)
+values
+(
+	{{Select_Project.selectedOptionValue}},
+	{{Select_Building.selectedOptionValue}},
+	{{Select_Building.selectedOptionLabel}},
+	{{Form_CreateCFI.formData.projected_completion_date}},
+	{{Form_CreateCFI.formData.projected_start_date}},
+	{{Form_CreateCFI.formData.priority_name}},
+	{{Form_CreateCFI.formData.cfi_storage_location}},
+	{{Form_CreateCFI.formData.key_risks}},
+	{{Form_CreateCFI.formData.risk_status}},
+	{{Form_CreateCFI.formData.project_summary}},
+	{{Form_CreateCFI.formData.previous_experience}},
+	'1. Draft',
+	1
+)
+returning cfi_no

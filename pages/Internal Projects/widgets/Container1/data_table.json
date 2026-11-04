@@ -303,7 +303,7 @@
       "isSaveVisible": true,
       "isVisible": true,
       "label": "CFIs",
-      "menuButtonLabel": "{{(() => { const tableData = data_table.processedTableData || []; return tableData.length > 0 ? tableData.map((currentRow, currentIndex) => (currentRow.cfi_count)) : currentRow.cfi_count })()}}",
+      "menuButtonLabel": "{{(() => { const tableData = data_table.processedTableData || []; return tableData.length > 0 ? tableData.map((currentRow, currentIndex) => (String(currentRow.cfi_count))) : String(currentRow.cfi_count) })()}}",
       "menuColor": "#2E3D49",
       "menuItems": {
         "menuItemcfhj3vl8ds": {

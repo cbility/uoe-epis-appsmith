@@ -1,0 +1,1 @@
+SELECT * FROM projects.cfi where project_id = {{Select_Project.selectedOptionValue || 0}}

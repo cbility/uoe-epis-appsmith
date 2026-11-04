@@ -1,0 +1,60 @@
+{
+  "animateLoading": true,
+  "borderRadius": "{{appsmith.theme.borderRadius.appBorderRadius}}",
+  "bottomRow": 93,
+  "boxShadow": "none",
+  "buttonColor": "#041e42",
+  "buttonVariant": "PRIMARY",
+  "disabledWhenInvalid": false,
+  "dynamicBindingPathList": [
+    {
+      "key": "borderRadius"
+    },
+    {
+      "key": "isDisabled"
+    }
+  ],
+  "dynamicPropertyPathList": [
+    {
+      "key": "isDisabled"
+    },
+    {
+      "key": "onClick"
+    }
+  ],
+  "dynamicTriggerPathList": [
+    {
+      "key": "onClick"
+    }
+  ],
+  "isDefaultClickDisabled": true,
+  "isDisabled": "{{!Select_Project.isValid || !Select_Building.isValid}}",
+  "isLoading": false,
+  "isVisible": true,
+  "key": "iijy25o7zp",
+  "leftColumn": 55,
+  "minWidth": 120,
+  "mobileBottomRow": 57,
+  "mobileLeftColumn": 47,
+  "mobileRightColumn": 63,
+  "mobileTopRow": 53,
+  "needsErrorInfo": false,
+  "onClick": "{{ops.createCFI()}}",
+  "originalBottomRow": 102,
+  "originalTopRow": 98,
+  "parentColumnSpace": 18.095703125,
+  "parentId": "0",
+  "parentRowSpace": 10,
+  "placement": "CENTER",
+  "recaptchaType": "V3",
+  "renderMode": "CANVAS",
+  "resetFormOnClick": false,
+  "responsiveBehavior": "hug",
+  "rightColumn": 64,
+  "text": "Create CFI",
+  "topRow": 89,
+  "type": "BUTTON_WIDGET",
+  "version": 1,
+  "widgetId": "huo882babp",
+  "widgetName": "Button_CreateCFI"
+}
