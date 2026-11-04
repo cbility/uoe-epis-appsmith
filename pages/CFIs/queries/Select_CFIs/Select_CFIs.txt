@@ -3,4 +3,4 @@ WHERE {{
   MultiSelectProject.selectedOptionValues.length === 0 ? "1=1" : "project_id IN (" + MultiSelectProject.selectedOptionValues.join(",") + ")"
 }}
 {{ops.legacy_projects_filtered_out ? "AND is_legacy IS NULL" : ""}}
-order by cfi_status_name, priority_name
+order by cfi_status_name, priority_name, cfi_no desc
