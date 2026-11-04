@@ -6,20 +6,19 @@ export default {
 		try {
 			const result = await Insert_CFI.run(); // gets data directly from form
 			const cfi_no = result[0].cfi_no;
-			console.log(result);
-			console.log(cfi_no);
 			showAlert("Successfully created CFI. Redirecting...", "success");
-			const cfi_result = await Select_CFI.run({cfi_no});
+			const cfi_result = await Reselect_CFI.run({cfi_no});
 			const cfi = cfi_result[0];
 			storeValue("cfi", cfi)
-			//navigateTo("CFI Details")
+			navigateTo("CFI Details")
 			await COMMIT.run();
 		} catch (err) {
 			// display error message
 			showAlert(err.message + ' Rolling back changes...', "error");
 			await ROLLBACK.run();
-			throw err; //rethrow so promise rejects
+			throw err;
 		}
+
 	},
 
 	async validateSelectedProject() {
