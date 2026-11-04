@@ -47,15 +47,16 @@
     "customColumn2",
     "projected_start_date",
     "total_funding",
-    "customColumn1",
-    "customColumn3"
+    "customColumn3",
+    "customColumn4",
+    "customColumn1"
   ],
   "columnSizeMap": {
     "status": 75,
     "step": 62,
     "task": 245
   },
-  "columnUpdatedAt": 1792509575429,
+  "columnUpdatedAt": 1793806705798,
   "columnWidthMap": {
     "building": 211,
     "building_name": 214,
@@ -65,13 +66,15 @@
     "cfi_version_number": 196,
     "customColumn1": 85,
     "customColumn3": 73,
+    "customColumn4": 78,
     "energy_project_name": 437.9375,
     "energy_status": 160,
     "inception_date": 156.125,
     "myproject_link": 145,
     "myproject_project_name": 275,
     "project": 253,
-    "project_code": 125
+    "project_code": 125,
+    "total_funding": 182
   },
   "customIsLoading": false,
   "defaultPageSize": 0,
@@ -217,6 +220,15 @@
     },
     {
       "key": "primaryColumns.total_funding.computedValue"
+    },
+    {
+      "key": "primaryColumns.customColumn4.boxShadow"
+    },
+    {
+      "key": "primaryColumns.customColumn4.borderRadius"
+    },
+    {
+      "key": "primaryColumns.customColumn4.menuColor"
     }
   ],
   "dynamicPropertyPathList": [
@@ -806,6 +818,45 @@
       "verticalAlignment": "CENTER",
       "width": 150
     },
+    "customColumn4": {
+      "alias": "Clone",
+      "allowCellWrapping": false,
+      "allowSameOptionsInNewRow": true,
+      "borderRadius": "{{data_table.processedTableData.map((currentRow, currentIndex) => ( (appsmith.theme.borderRadius.appBorderRadius)))}}",
+      "boxShadow": "{{data_table.processedTableData.map((currentRow, currentIndex) => ( \"none\"))}}",
+      "buttonColor": "#004F71",
+      "buttonStyle": "rgb(3, 179, 101)",
+      "columnType": "iconButton",
+      "computedValue": "",
+      "currencyCode": "USD",
+      "customAlias": "",
+      "decimals": 0,
+      "enableFilter": true,
+      "enableSort": true,
+      "horizontalAlignment": "LEFT",
+      "iconName": "duplicate",
+      "id": "customColumn4",
+      "index": 10,
+      "isCellEditable": false,
+      "isCellVisible": true,
+      "isDerived": true,
+      "isDisabled": false,
+      "isDiscardVisible": true,
+      "isEditable": false,
+      "isSaveVisible": true,
+      "isVisible": true,
+      "label": "Clone",
+      "labelColor": "#FFFFFF",
+      "menuColor": "{{data_table.processedTableData.map((currentRow, currentIndex) => ( (appsmith.theme.colors.primaryColor)))}}",
+      "notation": "standard",
+      "originalId": "customColumn4",
+      "sticky": "right",
+      "textSize": "0.875rem",
+      "thousandSeparator": true,
+      "validation": {},
+      "verticalAlignment": "CENTER",
+      "width": 150
+    },
     "explain_cost_differs_funding": {
       "alias": "explain_cost_differs_funding",
       "allowCellWrapping": false,
@@ -1221,7 +1272,7 @@
       "isDiscardVisible": true,
       "isEditable": false,
       "isSaveVisible": true,
-      "isVisible": true,
+      "isVisible": false,
       "label": "total_funding",
       "notation": "standard",
       "originalId": "total_funding",
