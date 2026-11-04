@@ -5,7 +5,7 @@
   "pluginType": "DB",
   "unpublishedAction": {
     "actionConfiguration": {
-      "body": "insert into projects.cfi_approvals\n(\n\tapprover_employee_id,\n\tcfi_no,\n\tapproval_date,\n\tcommentary,\n\tapproval_type\n)\nvalues(\n\t{{user.details.employee_id}}, \n\t{{appsmith.store.cfi.cfi_no}}, \n\tCURRENT_TIMESTAMP, \n\t{{Input_DeclinalComment.text}},\n\t'Declined'\n);",
+      "body": "insert into projects.cfi_approvals\n(\n\tapprover_employee_id,\n\tcfi_no,\n\tapproval_date,\n\tcommentary,\n\tapproval_type\n)\nvalues(\n\t{{user.details.employee_id}}, \n\t{{appsmith.store.cfi.cfi_no}}, \n\tCURRENT_TIMESTAMP, \n\t{{Input_DeclinalComment.text}},\n\t'Declinal'\n);",
       "encodeParamsToggle": true,
       "paginationType": "NONE",
       "pluginSpecifiedTemplates": [

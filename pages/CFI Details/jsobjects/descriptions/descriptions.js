@@ -9,7 +9,7 @@ export default {
 			} else {
 				if (user.details.can_approve_cfis) {
 					// User can approve CFIs but button is disabled, so they must already have approved it
-					return "You are logged in as " + user.details.email + " and already approved this CFI on " + Select_Approvals.data.find(row => row.approver_employee_id = user.details.employee_id).approval_date ?? "a previous date"
+					return "You are logged in as " + user.details.email + " and already recorded an approval against this CFI on " + Select_Approvals.data.find(row => row.approver_employee_id = user.details.employee_id).approval_date ?? "a previous date"
 				} else {
 					// user can't approve CFIs
 					return "You are logged in as " + user.details.email + ", who is not allowed to approve CFIs"
@@ -18,6 +18,25 @@ export default {
 		} else {
 			// button is enabled
 			"Approve this CFI"
+		}
+	},
+	getDeclineButtonTooltip() {
+		if (Button_Approve.isDisabled) {
+			if (appsmith.store.cfi.cfi_status_name !== "2. Submitted/In Review") {
+				// CFI is not up for declinal
+				return "This CFI has status '" + appsmith.store.cfi.cfi_status_name + "', so cannot be declined";
+			} else {
+				if (user.details.can_approve_cfis) {
+					// User can approve CFIs but button is disabled, so they must already have approved it
+					return "You are logged in as " + user.details.email + " and already recorded an approval against this CFI on " + Select_Approvals.data.find(row => row.approver_employee_id = user.details.employee_id).approval_date ?? "a previous date"
+				} else {
+					// user can't approve CFIs
+					return "You are logged in as " + user.details.email + ", who is not allowed to decline CFIs"
+				}
+			}
+		} else {
+			// button is enabled
+			"Decline this CFI"
 		}
 	},
 	getSubmissionButtonTooltip() {

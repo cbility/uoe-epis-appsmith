@@ -15,6 +15,9 @@
     },
     {
       "key": "isDisabled"
+    },
+    {
+      "key": "tooltip"
     }
   ],
   "dynamicPropertyPathList": [
@@ -58,6 +61,7 @@
   "responsiveBehavior": "hug",
   "rightColumn": 24,
   "text": "Decline CFI",
+  "tooltip": "{{descriptions.getDeclineButtonTooltip() }}",
   "topRow": 89,
   "type": "BUTTON_WIDGET",
   "version": 1,

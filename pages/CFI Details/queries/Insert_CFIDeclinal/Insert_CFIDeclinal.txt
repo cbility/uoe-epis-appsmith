@@ -11,5 +11,5 @@ values(
 	{{appsmith.store.cfi.cfi_no}}, 
 	CURRENT_TIMESTAMP, 
 	{{Input_DeclinalComment.text}},
-	'Declined'
+	'Declinal'
 );
