@@ -33,9 +33,9 @@
   },
   "columnOrder": [
     "cost_type",
+    "actual_or_estimate",
     "net_cost",
     "gross_cost",
-    "actual_or_estimate",
     "customColumn1",
     "commentary",
     "cost_type_order",
@@ -43,7 +43,7 @@
     "allow_null_net_costs",
     "EditActions1"
   ],
-  "columnUpdatedAt": 1793626393351,
+  "columnUpdatedAt": 1793877980966,
   "columnWidthMap": {
     "actual_or_estimate": 195,
     "commentary": 552,
