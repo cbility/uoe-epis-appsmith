@@ -5,7 +5,7 @@
   "boxShadow": "none",
   "buttonColor": "#041e42",
   "buttonVariant": "SECONDARY",
-  "disabledWhenInvalid": true,
+  "disabledWhenInvalid": false,
   "dynamicBindingPathList": [
     {
       "key": "borderRadius"

@@ -7,9 +7,6 @@
       "key": "truncateButtonColor"
     },
     {
-      "key": "fontFamily"
-    },
-    {
       "key": "borderRadius"
     },
     {
@@ -18,7 +15,7 @@
   ],
   "dynamicHeight": "AUTO_HEIGHT",
   "dynamicTriggerPathList": [],
-  "fontFamily": "{{appsmith.theme.fontFamily.appFont}}",
+  "fontFamily": "System Default",
   "fontSize": "1rem",
   "fontStyle": "",
   "isLoading": false,
@@ -43,7 +40,7 @@
   "responsiveBehavior": "fill",
   "rightColumn": 60,
   "shouldTruncate": false,
-  "text": "Total Budget: £{{_.sum(Table_Budget.tableData?.map(row => row.funding_amount)).toLocaleString(\"en-GB\", {maxFractionDigits:2})}}",
+  "text": "Total Budget: £{{_.sum(Table_Budget.tableData?.map(row => row.funding_amount)).toLocaleString(\"en-GB\", {maximumFractionDigits:2, minimumFractionDigits:2})}}",
   "textAlign": "RIGHT",
   "textColor": "#231F20",
   "topRow": 0,

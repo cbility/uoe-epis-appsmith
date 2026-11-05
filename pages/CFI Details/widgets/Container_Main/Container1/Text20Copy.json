@@ -7,9 +7,6 @@
       "key": "truncateButtonColor"
     },
     {
-      "key": "fontFamily"
-    },
-    {
       "key": "borderRadius"
     },
     {
@@ -18,7 +15,7 @@
   ],
   "dynamicHeight": "AUTO_HEIGHT",
   "dynamicTriggerPathList": [],
-  "fontFamily": "{{appsmith.theme.fontFamily.appFont}}",
+  "fontFamily": "System Default",
   "fontSize": "1rem",
   "fontStyle": "",
   "isLoading": false,
@@ -43,7 +40,7 @@
   "responsiveBehavior": "fill",
   "rightColumn": 61,
   "shouldTruncate": false,
-  "text": "Total Project CapEx: £{{_.sum(Table_ProjectWork.tableData?.map(row => row.total_cost)).toLocaleString(\"en-GB\", {maxFractionDigits:2})}}",
+  "text": "Total Project CapEx: £{{_.sum(Table_ProjectWork.tableData?.map(row => row.total_cost)).toLocaleString(\"en-GB\", {minimumFractionDigits:2, maximumFractionDigits:2})}}",
   "textAlign": "RIGHT",
   "textColor": "#231F20",
   "topRow": 0,

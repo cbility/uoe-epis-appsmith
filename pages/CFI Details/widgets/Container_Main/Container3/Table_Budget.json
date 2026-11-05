@@ -370,7 +370,7 @@
       "columnType": "currency",
       "computedValue": "{{(() => { const tableData = Table_Budget.processedTableData || []; return tableData.length > 0 ? tableData.map((currentRow, currentIndex) => (currentRow[\"funding_amount\"])) : funding_amount })()}}",
       "currencyCode": "GBP",
-      "decimals": 0,
+      "decimals": 2,
       "enableFilter": true,
       "enableSort": true,
       "horizontalAlignment": "LEFT",
