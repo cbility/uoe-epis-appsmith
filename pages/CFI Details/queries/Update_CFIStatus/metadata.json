@@ -1,11 +1,11 @@
 {
-  "gitSyncId": "6a60d6b58645f77de1f5ec75_e43574fe-8cd7-42bf-8547-83145ae986ae",
-  "id": "CFI Details_Decline_CFI",
+  "gitSyncId": "6a60d6b58645f77de1f5ec75_40e4d5e0-b216-4980-9a83-d91c7d094200",
+  "id": "CFI Details_Update_CFIStatus",
   "pluginId": "postgres-plugin",
   "pluginType": "DB",
   "unpublishedAction": {
     "actionConfiguration": {
-      "body": "update projects.cfi set cfi_status_name = '4. Declined' where cfi_no = {{appsmith.store.cfi.cfi_no}}",
+      "body": "update projects.cfi set cfi_status_name = {{this.params.cfi_status_name}} where cfi_no = {{appsmith.store.cfi.cfi_no}}",
       "encodeParamsToggle": true,
       "paginationType": "NONE",
       "pluginSpecifiedTemplates": [
@@ -27,7 +27,7 @@
         "key": "body"
       }
     ],
-    "name": "Decline_CFI",
+    "name": "Update_CFIStatus",
     "pageId": "CFI Details",
     "runBehaviour": "MANUAL",
     "userSetOnLoad": false

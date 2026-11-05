@@ -15,8 +15,9 @@ export default {
 				await Email_LineManager.run();
 				showAlert("CFI approval recorded and escalated to " + user.details.line_manager_email, "success");
 			} else {
-				// mark CFI as approved
-				await Approve_CFI.run();
+				// supersede any existing approved cfi and mark this CFI as approved
+				await Supersede_CFI.run({cfi_status_name: "3. Approved"});
+				await Update_CFIStatus.run({cfi_status_name: "3. Approved"});
 				showAlert("CFI approval recorded - this CFI is now approved.", "success");
 			}
 			await COMMIT.run();
@@ -31,7 +32,9 @@ export default {
 		try {
 			await BEGIN.run();
 			await Insert_CFIDeclinal.run();
-			await Decline_CFI.run();
+			// supersede any existing declined cfis for this project and mark cfi as declined
+			await Supersede_CFI.run({cfi_status_name: "4. Declined"});
+			await Update_CFIStatus.run({cfi_status_name: "4. Declined"});
 			await COMMIT.run();
 			showAlert("CFI declined successfully.", "success");
 			await this.reselectCFI();
@@ -44,6 +47,8 @@ export default {
 	async submitCFI() {
 		try {
 			await BEGIN.run();
+			// supersede any existing submitted cfi for this project and mark cfi as submitted
+			await Supersede_CFI.run({cfi_status_name: "2. Submitted/In Review"});
 			await Submit_CFI.run();
 			await this.reselectCFI();
 			await Email_LineManager.run();

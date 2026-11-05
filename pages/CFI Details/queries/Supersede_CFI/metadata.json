@@ -1,11 +1,11 @@
 {
-  "gitSyncId": "6a60d6b58645f77de1f5ec75_40e4d5e0-b216-4980-9a83-d91c7d094200",
-  "id": "CFI Details_Approve_CFI",
+  "gitSyncId": "6a60d6b58645f77de1f5ec75_cc367d93-39eb-42f9-8146-d6aef683b9ad",
+  "id": "CFI Details_Supersede_CFI",
   "pluginId": "postgres-plugin",
   "pluginType": "DB",
   "unpublishedAction": {
     "actionConfiguration": {
-      "body": "update projects.cfi set cfi_status_name = '3. Approved' where cfi_no = {{appsmith.store.cfi.cfi_no}}",
+      "body": "update projects.cfi set cfi_status_name = '5. Superseded' where project_id = {{appsmith.store.cfi.project_id}} and cfi_status_name = {{this.params.cfi_status_name}}",
       "encodeParamsToggle": true,
       "paginationType": "NONE",
       "pluginSpecifiedTemplates": [
@@ -27,7 +27,7 @@
         "key": "body"
       }
     ],
-    "name": "Approve_CFI",
+    "name": "Supersede_CFI",
     "pageId": "CFI Details",
     "runBehaviour": "MANUAL",
     "userSetOnLoad": false

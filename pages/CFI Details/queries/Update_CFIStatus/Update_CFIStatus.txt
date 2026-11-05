@@ -1,0 +1,1 @@
+update projects.cfi set cfi_status_name = {{this.params.cfi_status_name}} where cfi_no = {{appsmith.store.cfi.cfi_no}}

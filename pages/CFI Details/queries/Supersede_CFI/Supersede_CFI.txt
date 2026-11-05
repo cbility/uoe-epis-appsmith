@@ -1,0 +1,1 @@
+update projects.cfi set cfi_status_name = '5. Superseded' where project_id = {{appsmith.store.cfi.project_id}} and cfi_status_name = {{this.params.cfi_status_name}}

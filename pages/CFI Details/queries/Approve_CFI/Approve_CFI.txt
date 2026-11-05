@@ -1,1 +1,0 @@
-update projects.cfi set cfi_status_name = '3. Approved' where cfi_no = {{appsmith.store.cfi.cfi_no}}
