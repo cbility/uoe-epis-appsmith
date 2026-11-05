@@ -87,7 +87,8 @@ export default {
 		// check total funding and costs for each project work and display warning if any do not match
 		for (const projectWork of Select_ProjectWork.data) {
 			const totalFunding = Select_BudgetContribution.data.filter(row => row.project_work_id === projectWork.project_work_id).reduce((sum, currentRow) => sum + currentRow.funding_amount, 0);
-			const totalCost = Select_AllProjectCosts.data.filter(row => row.project_work_id === projectWork.project_work_id).reduce((sum, currentRow) => sum + currentRow.gross_cost, 0);
+			const allCosts = await Select_AllProjectCosts.run()
+			const totalCost = allCosts.filter(row => row.project_work_id === projectWork.project_work_id).reduce((sum, currentRow) => sum + currentRow.gross_cost, 0);
 			if (totalFunding != totalCost) {
 				const errorText = "Total funding for project work '" + projectWork.description_of_work + "' of £" + totalFunding.toLocaleString(2, { minimumFractionDigits: 2 }) + " is not equal to total cost of £" + totalCost.toLocaleString(2, { minimumFractionDigits: 2 }) ;
 				if (!Checkbox_FundingMismatch.isChecked) {
