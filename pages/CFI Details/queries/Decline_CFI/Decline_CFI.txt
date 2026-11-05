@@ -1,1 +1,1 @@
-update projects.cfi set cfi_status_name = '5. Declined' where cfi_no = {{appsmith.store.cfi.cfi_no}}
+update projects.cfi set cfi_status_name = '4. Declined' where cfi_no = {{appsmith.store.cfi.cfi_no}}
