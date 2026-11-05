@@ -1,0 +1,7 @@
+-- selects all project costs for this cfi so they can be compared with the project funding
+select c.*
+from
+	projects.project_cost c
+left join projects.project_work w
+  using (project_work_id)
+where w.cfi_no = {{appsmith.store.cfi.cfi_no}}

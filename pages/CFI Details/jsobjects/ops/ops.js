@@ -83,19 +83,27 @@ export default {
 		// if no problems return true
 		return true;
 	},
-	checkFundingMismatchCheck() {
-		const totalFunding = Select_BudgetContribution.data.reduce((sum, currentRow) => sum + currentRow.funding_amount, 0);
-		const totalCost = Select_ProjectCosts.data.reduce((sum, currentRow) => sum + currentRow.gross_cost, 0);
-
-		if (totalCost != totalFunding) {
-			if (Checkbox_FundingMismatch.isChecked) {
-				return true;
+	async checkFundingMismatchCheck() {
+		// check total funding and costs for each project work and display warning if any do not match
+		for (const projectWork of Select_ProjectWork.data) {
+			const totalFunding = Select_BudgetContribution.data.filter(row => row.project_work_id === projectWork.project_work_id).reduce((sum, currentRow) => sum + currentRow.funding_amount, 0);
+			const totalCost = Select_AllProjectCosts.data.filter(row => row.project_work_id === projectWork.project_work_id).reduce((sum, currentRow) => sum + currentRow.gross_cost, 0);
+			if (totalFunding != totalCost) {
+				const errorText = "Total funding for project work '" + projectWork.description_of_work + "' of £" + totalFunding.toLocaleString(2, { minimumFractionDigits: 2 }) + " is not equal to total cost of £" + totalCost.toLocaleString(2, { minimumFractionDigits: 2 }) ;
+				if (!Checkbox_FundingMismatch.isChecked) {
+					// show alert and continue
+					showAlert("Note: " + errorText + ". This is acceptable because you have unchecked the box in 'Does funding match costs?'.", "warning");
+					// show the warning for at least 0.5s
+					await new Promise(r => setTimeout(r, 2500));
+					continue;
+				}
+				showAlert(errorText + ". Please either correct this or uncheck the box in 'Does funding match costs?'.", "error");
+				// don't continue
+				return false;
 			}
-			showAlert("Total funding £" + totalFunding.toLocaleString(2, { minimumFractionDigits: 2 }) + " is not equal to total cost £" + totalCost.toLocaleString(2, { minimumFractionDigits: 2 }) + ". Please either correct this or check the box in 'Does funding match costs?'.", "warning");
-			return false;
-		} else {
-			return true;
 		}
+		// if we made it here then all funding and costs match, or all alerts have been displayed
+		return true;
 	},
 	calculatePaybackPeriod(total_cost, total_annual_cost_savings) {
 		if (!total_annual_cost_savings) return null;
