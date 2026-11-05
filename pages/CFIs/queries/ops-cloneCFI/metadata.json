@@ -1,6 +1,6 @@
 {
-  "gitSyncId": "6a60d6b58645f77de1f5ec75_57770075-616c-411e-b0f3-9a61fe0732a8",
-  "id": "CFIs_ops.deleteProject",
+  "gitSyncId": "6a60d6b58645f77de1f5ec75_7533b704-147b-43e5-bae8-d259175b8a5a",
+  "id": "CFIs_ops.cloneCFI",
   "pluginId": "js-plugin",
   "pluginType": "JS",
   "unpublishedAction": {
@@ -22,8 +22,8 @@
         "key": "body"
       }
     ],
-    "fullyQualifiedName": "ops.deleteProject",
-    "name": "deleteProject",
+    "fullyQualifiedName": "ops.cloneCFI",
+    "name": "cloneCFI",
     "pageId": "CFIs",
     "runBehaviour": "MANUAL",
     "userSetOnLoad": false

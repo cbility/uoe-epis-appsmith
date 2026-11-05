@@ -1,4 +1,5 @@
 {
+  "backgroundColor": "#ffffff",
   "borderRadius": "{{appsmith.theme.borderRadius.appBorderRadius}}",
   "bottomRow": 52,
   "boxShadow": "none",
@@ -7,7 +8,7 @@
   "children": [
     {
       "borderRadius": "0px",
-      "bottomRow": 280,
+      "bottomRow": 350,
       "boxShadow": "none",
       "canExtend": true,
       "detachFromLayout": true,
@@ -18,7 +19,7 @@
       "isVisible": "true",
       "labelTextSize": "0.875rem",
       "leftColumn": 0,
-      "minHeight": 284,
+      "minHeight": 356,
       "parentColumnSpace": 1,
       "parentId": "wbef1roqrh",
       "parentRowSpace": 1,
@@ -39,7 +40,7 @@
   ],
   "dynamicHeight": "FIXED",
   "dynamicTriggerPathList": [],
-  "height": 284,
+  "height": 356,
   "isLoading": false,
   "labelTextSize": "0.875rem",
   "leftColumn": 21,

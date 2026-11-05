@@ -1,0 +1,1 @@
+SELECT * FROM projects.delivery_risk_question_answers where cfi_no = {{this.params.cfi_no}}

@@ -1,0 +1,1 @@
+SELECT * FROM projects.project_programme where cfi_no = {{this.params.cfi_no}}

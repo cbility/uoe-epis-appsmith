@@ -1,6 +1,6 @@
 {
   "borderRadius": "0px",
-  "bottomRow": 21,
+  "bottomRow": 30,
   "boxShadow": "none",
   "dynamicBindingPathList": [
     {
@@ -23,7 +23,7 @@
   "parentId": "nemqtvwzq6",
   "parentRowSpace": 10,
   "rightColumn": 63,
-  "text": "Cloning this CFI will create a new CFI for {{data_table.triggeredRow.project_text}} with Status \"1. Draft\" and version number \"{{data_table.triggeredRow.cfi_version_number + 1}}\".\n\nYou will be able to edit and re-submit the new CFI.\n\nPlease click the Confirm button below to create and edit the new CFI.\n",
+  "text": "Cloning this CFI will create a new CFI for {{data_table.triggeredRow.project_text}} with Status \"1. Draft\" and version number \"{{data_table.triggeredRow.cfi_version_number + 1}}\".\n\nYou will be able to edit and re-submit the new CFI.\n\nPlease click the Confirm button below to create and edit the new CFI.\n\nPlease note: you will note be able to clone a CFI if there is an existing draft CFI for the project in question.\n",
   "textAlign": "LEFT",
   "textColor": "#231F20",
   "topRow": 5,

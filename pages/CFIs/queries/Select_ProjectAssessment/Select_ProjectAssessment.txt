@@ -1,0 +1,1 @@
+SELECT * FROM projects.project_assessment where project_work_id in ({{this.params.project_work_ids.join(", ")}})

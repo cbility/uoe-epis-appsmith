@@ -1,6 +1,6 @@
 {
   "borderRadius": "{{appsmith.theme.borderRadius.appBorderRadius}}",
-  "bottomRow": 27,
+  "bottomRow": 34,
   "boxShadow": "none",
   "buttonColor": "#2E3D49",
   "buttonVariant": "TERTIARY",
@@ -26,7 +26,7 @@
   "recaptchaType": "V3",
   "rightColumn": 43,
   "text": "Cancel",
-  "topRow": 23,
+  "topRow": 30,
   "type": "BUTTON_WIDGET",
   "version": 1,
   "widgetId": "my965zyym2",

@@ -33,19 +33,21 @@
   },
   "columnOrder": [
     "cost_type",
+    "net_cost",
+    "gross_cost",
+    "actual_or_estimate",
+    "customColumn1",
+    "commentary",
     "cost_type_order",
     "project_work_id",
-    "gross_cost",
-    "net_cost",
-    "actual_or_estimate",
-    "commentary",
     "allow_null_net_costs",
     "EditActions1"
   ],
-  "columnUpdatedAt": 1786540063767,
+  "columnUpdatedAt": 1793626393351,
   "columnWidthMap": {
-    "actual_or_estimate": 224,
-    "commentary": 552
+    "actual_or_estimate": 195,
+    "commentary": 552,
+    "customColumn1": 173
   },
   "compactMode": "SHORT",
   "customIsLoading": false,
@@ -110,6 +112,12 @@
     },
     {
       "key": "primaryColumns.EditActions1.isSaveDisabled"
+    },
+    {
+      "key": "primaryColumns.customColumn1.boxShadow"
+    },
+    {
+      "key": "primaryColumns.customColumn1.borderRadius"
     }
   ],
   "dynamicPropertyPathList": [
@@ -124,11 +132,17 @@
     },
     {
       "key": "primaryColumns.EditActions1.onSave"
+    },
+    {
+      "key": "primaryColumns.customColumn1.onClick"
     }
   ],
   "dynamicTriggerPathList": [
     {
       "key": "primaryColumns.EditActions1.onSave"
+    },
+    {
+      "key": "primaryColumns.customColumn1.onClick"
     }
   ],
   "enableClientSideSearch": true,
@@ -152,8 +166,6 @@
   "mobileRightColumn": 34,
   "mobileTopRow": 65,
   "needsErrorInfo": false,
-  "originalBottomRow": 90,
-  "originalTopRow": 58,
   "parentColumnSpace": 24.0625,
   "parentId": "0",
   "parentRowSpace": 10,
@@ -357,6 +369,46 @@
       "verticalAlignment": "CENTER",
       "width": 150
     },
+    "customColumn1": {
+      "alias": "Calculate Gross Cost",
+      "allowCellWrapping": false,
+      "allowSameOptionsInNewRow": true,
+      "borderRadius": "{{Table_ProjectCosts.processedTableData.map((currentRow, currentIndex) => ( (appsmith.theme.borderRadius.appBorderRadius)))}}",
+      "boxShadow": "{{Table_ProjectCosts.processedTableData.map((currentRow, currentIndex) => ( \"none\"))}}",
+      "buttonColor": "#041e42",
+      "buttonStyle": "rgb(3, 179, 101)",
+      "buttonVariant": "PRIMARY",
+      "columnType": "iconButton",
+      "computedValue": "",
+      "currencyCode": "USD",
+      "customAlias": "",
+      "decimals": 0,
+      "enableFilter": true,
+      "enableSort": true,
+      "horizontalAlignment": "LEFT",
+      "iconName": "calculator",
+      "id": "customColumn1",
+      "index": 9,
+      "isCellEditable": false,
+      "isCellVisible": true,
+      "isDerived": true,
+      "isDisabled": false,
+      "isDiscardVisible": true,
+      "isEditable": false,
+      "isSaveVisible": true,
+      "isVisible": true,
+      "label": "Calculate Gross Cost",
+      "labelColor": "#FFFFFF",
+      "notation": "standard",
+      "onClick": "{{Update_ProjectGrossCost.run().then(() => {\n  showAlert('Project gross cost set to net cost + 20%', 'success'); Select_ProjectCosts.run();\n}).catch((err) => {\n  showAlert(err.message, 'error');\n});}}",
+      "originalId": "customColumn1",
+      "sticky": "",
+      "textSize": "0.875rem",
+      "thousandSeparator": true,
+      "validation": {},
+      "verticalAlignment": "CENTER",
+      "width": 150
+    },
     "gross_cost": {
       "alias": "gross_cost",
       "allowCellWrapping": false,
@@ -467,6 +519,6 @@
   "type": "TABLE_WIDGET_V2",
   "version": 2,
   "verticalAlignment": "CENTER",
-  "widgetId": "m6s5tvyq3l",
+  "widgetId": "v4em6cgji2",
   "widgetName": "Table_ProjectCosts"
 }

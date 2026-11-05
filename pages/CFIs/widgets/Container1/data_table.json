@@ -246,6 +246,9 @@
     },
     {
       "key": "primaryColumns.customColumn3.iconName"
+    },
+    {
+      "key": "primaryColumns.customColumn4.onClick"
     }
   ],
   "dynamicTriggerPathList": [
@@ -269,6 +272,9 @@
     },
     {
       "key": "primaryColumns.customColumn3.onClick"
+    },
+    {
+      "key": "primaryColumns.customColumn4.onClick"
     }
   ],
   "enableClientSideSearch": true,
@@ -849,6 +855,7 @@
       "labelColor": "#FFFFFF",
       "menuColor": "{{data_table.processedTableData.map((currentRow, currentIndex) => ( (appsmith.theme.colors.primaryColor)))}}",
       "notation": "standard",
+      "onClick": "{{showModal(Modal_Clone.name)}}",
       "originalId": "customColumn4",
       "sticky": "right",
       "textSize": "0.875rem",

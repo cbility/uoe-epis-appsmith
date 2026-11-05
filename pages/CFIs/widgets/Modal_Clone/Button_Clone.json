@@ -1,15 +1,12 @@
 {
   "borderRadius": "{{appsmith.theme.borderRadius.appBorderRadius}}",
-  "bottomRow": 27,
+  "bottomRow": 34,
   "boxShadow": "none",
-  "buttonColor": "#DD4B34",
+  "buttonColor": "#004f71",
   "buttonVariant": "PRIMARY",
   "dynamicBindingPathList": [
     {
       "key": "borderRadius"
-    },
-    {
-      "key": "isDisabled"
     }
   ],
   "dynamicPropertyPathList": [
@@ -26,19 +23,19 @@
     }
   ],
   "isDefaultClickDisabled": true,
-  "isDisabled": "{{Input_Delete.text !== \"delete\"}}",
+  "isDisabled": "",
   "isLoading": false,
   "isVisible": "true",
   "labelTextSize": "0.875rem",
   "leftColumn": 44,
-  "onClick": "{{Delete_CFI.run().then(() => showAlert(\"CFI successfully deleted\", \"success\")).catch(err => showAlert(err.message, \"error\"))}}",
+  "onClick": "{{.run().then(() => showAlert(\"CFI successfully deleted\", \"success\")).catch(err => showAlert(err.message, \"error\"))}}",
   "parentId": "nemqtvwzq6",
   "recaptchaType": "V3",
   "rightColumn": 62,
-  "text": "Confirm",
-  "topRow": 23,
+  "text": "Clone CFI",
+  "topRow": 30,
   "type": "BUTTON_WIDGET",
   "version": 1,
   "widgetId": "fj2a33ova0",
-  "widgetName": "Delete_ButtonCopy"
+  "widgetName": "Button_Clone"
 }
