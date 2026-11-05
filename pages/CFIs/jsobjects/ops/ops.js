@@ -5,6 +5,13 @@ export default {
 		await Select_CFIs.run();
 	},
 	async cloneCFI() {
+		// check if there is an existing draft CFI for this project
+		const draftProjectCFIs = await Select_DraftProjectCFIs.run();
+		if (draftProjectCFIs.length > 0) {
+			showAlert("A draft CFI already exists for " + data_table.triggeredRow.project_text + ". Please edit that CFI instead.", "error");
+			return false;
+		}
+
 		// get source data to clone
 		const source_cfi_no = data_table.triggeredRow.cfi_no;
 		const [

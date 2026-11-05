@@ -21,7 +21,7 @@
   "isVisible": "true",
   "labelTextSize": "0.875rem",
   "leftColumn": 31,
-  "onClick": "{{closeModal('Delete_ModalCopy')}}",
+  "onClick": "{{closeModal(Modal_Clone.name);}}",
   "parentId": "nemqtvwzq6",
   "recaptchaType": "V3",
   "rightColumn": 43,

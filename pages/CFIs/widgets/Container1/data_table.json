@@ -47,6 +47,7 @@
     "customColumn2",
     "projected_start_date",
     "total_funding",
+    "clonable",
     "customColumn3",
     "customColumn4",
     "customColumn1"
@@ -56,7 +57,7 @@
     "step": 62,
     "task": 245
   },
-  "columnUpdatedAt": 1793806705798,
+  "columnUpdatedAt": 1793886842583,
   "columnWidthMap": {
     "building": 211,
     "building_name": 214,
@@ -229,6 +230,12 @@
     },
     {
       "key": "primaryColumns.customColumn4.menuColor"
+    },
+    {
+      "key": "primaryColumns.clonable.computedValue"
+    },
+    {
+      "key": "primaryColumns.customColumn4.isDisabled"
     }
   ],
   "dynamicPropertyPathList": [
@@ -249,6 +256,9 @@
     },
     {
       "key": "primaryColumns.customColumn4.onClick"
+    },
+    {
+      "key": "primaryColumns.customColumn4.isDisabled"
     }
   ],
   "dynamicTriggerPathList": [
@@ -711,6 +721,40 @@
       "verticalAlignment": "CENTER",
       "width": 150
     },
+    "clonable": {
+      "alias": "clonable",
+      "allowCellWrapping": false,
+      "allowSameOptionsInNewRow": true,
+      "cellBackground": "",
+      "columnType": "checkbox",
+      "computedValue": "{{(() => { const tableData = data_table.processedTableData || []; return tableData.length > 0 ? tableData.map((currentRow, currentIndex) => (currentRow[\"clonable\"])) : clonable })()}}",
+      "currencyCode": "USD",
+      "decimals": 0,
+      "enableFilter": true,
+      "enableSort": true,
+      "fontStyle": "",
+      "horizontalAlignment": "LEFT",
+      "id": "clonable",
+      "index": 24,
+      "isCellEditable": false,
+      "isCellVisible": true,
+      "isDerived": false,
+      "isDisabled": false,
+      "isDiscardVisible": true,
+      "isEditable": false,
+      "isSaveVisible": true,
+      "isVisible": false,
+      "label": "clonable",
+      "notation": "standard",
+      "originalId": "clonable",
+      "sticky": "",
+      "textColor": "",
+      "textSize": "0.875rem",
+      "thousandSeparator": true,
+      "validation": {},
+      "verticalAlignment": "CENTER",
+      "width": 150
+    },
     "customColumn1": {
       "alias": "Delete",
       "allowCellWrapping": false,
@@ -846,7 +890,7 @@
       "isCellEditable": false,
       "isCellVisible": true,
       "isDerived": true,
-      "isDisabled": false,
+      "isDisabled": "{{(() => { const tableData = data_table.processedTableData || []; return tableData.length > 0 ? tableData.map((currentRow, currentIndex) => (!currentRow.clonable)) : !currentRow.clonable })()}}",
       "isDiscardVisible": true,
       "isEditable": false,
       "isSaveVisible": true,

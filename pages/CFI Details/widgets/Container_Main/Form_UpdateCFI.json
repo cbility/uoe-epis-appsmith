@@ -638,7 +638,7 @@
           "boxShadow": "none",
           "children": {},
           "dataType": "null",
-          "defaultValue": "{{((sourceData, formData, fieldState) => (sourceData.cfi_submission_date.split(\"T\")[0]))(Form_UpdateCFI.sourceData, Form_UpdateCFI.formData, Form_UpdateCFI.fieldState)}}",
+          "defaultValue": "{{((sourceData, formData, fieldState) => (sourceData.cfi_submission_date?.split(\"T\")[0]))(Form_UpdateCFI.sourceData, Form_UpdateCFI.formData, Form_UpdateCFI.fieldState)}}",
           "fieldType": "Text Input",
           "iconAlign": "left",
           "identifier": "cfi_submission_date",
