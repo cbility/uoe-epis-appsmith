@@ -164,11 +164,17 @@
     },
     {
       "key": "primaryColumns.customColumn1.onClick"
+    },
+    {
+      "key": "primaryColumns.cfi_count.onClick"
     }
   ],
   "dynamicTriggerPathList": [
     {
       "key": "primaryColumns.customColumn1.onClick"
+    },
+    {
+      "key": "primaryColumns.cfi_count.onClick"
     }
   ],
   "enableClientSideSearch": true,
@@ -256,6 +262,7 @@
       "isVisible": true,
       "label": "CFI Count",
       "notation": "standard",
+      "onClick": "{{navigateTo('CFIs', {\n  projectIds: `[${Table_Project.triggeredRow.project_id}]`\n}, 'SAME_WINDOW');}}",
       "originalId": "cfi_count",
       "sticky": "",
       "textSize": "0.875rem",
