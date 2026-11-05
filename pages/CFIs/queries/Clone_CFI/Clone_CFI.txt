@@ -1,0 +1,43 @@
+INSERT INTO projects.cfi (
+	cfi_submission_date,
+	projected_completion_date,
+	project_id,
+	building_name,
+	building_number,
+	cfi_status_name,
+	priority_name,
+	cfi_version_number,
+	cfi_storage_location,
+	key_risks,
+	risk_status,
+	explain_cost_differs_funding,
+	cost_differs_funding,
+	project_summary,
+	notes,
+	previous_experience,
+	revision_notes,
+	projected_start_date,
+	m_and_v_plan_employee_id
+)
+VALUES (
+	NULL,
+	{{this.params.cfi.projected_completion_date}},
+	{{this.params.cfi.project_id}},
+	{{this.params.cfi.building_name}},
+	{{this.params.cfi.building_number}},
+	'1. Draft',
+	{{this.params.cfi.priority_name}},
+	{{this.params.cfi.cfi_version_number + 1}},
+	{{this.params.cfi.cfi_storage_location}},
+	{{this.params.cfi.key_risks}},
+	{{this.params.cfi.risk_status}},
+	{{this.params.cfi.explain_cost_differs_funding}},
+	{{this.params.cfi.cost_differs_funding}},
+	{{this.params.cfi.project_summary}},
+	{{this.params.cfi.notes}},
+	{{this.params.cfi.previous_experience}},
+	{{this.params.cfi.revision_notes}},
+	{{this.params.cfi.projected_start_date}},
+	{{this.params.cfi.m_and_v_plan_employee_id}}
+)
+returning cfi_no

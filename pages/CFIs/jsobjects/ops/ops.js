@@ -45,6 +45,27 @@ export default {
 		console.log('source_project_work:', source_project_work);
 		console.log('source_budget_contribution:', source_budget_contribution);
 		console.log('source_project_assessment:', source_project_assessment);
+
+		// create new CFI and related data
+		await BEGIN.run();
+		try {
+
+			const new_cfi = await Clone_CFI.run({cfi: source_cfi[0]});
+			const new_cfi_no = new_cfi[0].cfi_no;
+			const results = await Promise.all([
+				Clone_ProjectDeliveryTeam.run({new_cfi_no, source_project_delivery_team}),
+				Clone_MasterplanningRiskQAs.run(new_cfi_no, source_masterplanning_risk_question_answers),
+				Clone_ProjectProgram.run(new_cfi_no, source_project_program)
+			])
+			console.log(results);
+			await ROLLBACK.run();
+		} catch (err) {
+			await ROLLBACK.run();
+			throw err;
+		}
+
+
+
 	}
 
 }
