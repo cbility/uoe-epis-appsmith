@@ -1,1 +1,1 @@
-SELECT * FROM projects.emission_source order by emission_source_id;
+SELECT * FROM projects.emission_source order by ordering;

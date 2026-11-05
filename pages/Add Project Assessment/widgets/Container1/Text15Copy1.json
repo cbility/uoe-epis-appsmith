@@ -43,7 +43,7 @@
   "responsiveBehavior": "fill",
   "rightColumn": 64,
   "shouldTruncate": false,
-  "text": "{{Form_CreateProjectAssessment.formData.post_project_demand_per_annum?.toLocaleString(\"en-GB\", {maximumFractionDigits: 2}) ?? 0}}",
+  "text": "{{Form_CreateProjectAssessment.formData.post_project_demand_per_annum?.toLocaleString(\"en-GB\", {maximumFractionDigits: 2}) ?? 0}} {{Options_Utility.data.find(row => row.emission_source_id === Form_CreateProjectAssessment.formData.emission_source_id)?.unit ?? \"\"}}",
   "textAlign": "LEFT",
   "textColor": "#231F20",
   "topRow": 39,

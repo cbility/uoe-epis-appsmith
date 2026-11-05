@@ -50,6 +50,7 @@
     "expected_annual_demand_savings": 281,
     "expected_annual_ghg_savings": 319.625,
     "measured_annual_demand_savings": 285.625,
+    "question_answer": 111,
     "risk_question": 485,
     "utility": 189
   },
@@ -311,13 +312,13 @@
       "alias": "question_answer",
       "allowCellWrapping": false,
       "allowSameOptionsInNewRow": true,
-      "columnType": "select",
-      "computedValue": "{{(() => { const tableData = Table_MasterplanningRiskAnswer.processedTableData || []; return tableData.length > 0 ? tableData.map((currentRow, currentIndex) => (currentRow[\"question_answer\"])) : question_answer })()}}",
+      "columnType": "checkbox",
+      "computedValue": "{{(() => { const tableData = Table_MasterplanningRiskAnswer.processedTableData || []; return tableData.length > 0 ? tableData.map((currentRow, currentIndex) => (currentRow[\"question_answer\"])) : currentRow[\"question_answer\"] })()}}",
       "currencyCode": "USD",
       "decimals": 0,
       "enableFilter": true,
       "enableSort": true,
-      "horizontalAlignment": "LEFT",
+      "horizontalAlignment": "RIGHT",
       "id": "question_answer",
       "index": 4,
       "isCellEditable": "{{(() => { const tableData = Table_MasterplanningRiskAnswer.processedTableData || []; return tableData.length > 0 ? tableData.map((currentRow, currentIndex) => (appsmith.store.cfi.cfi_editable)) : appsmith.store.cfi.cfi_editable })()}}",
@@ -331,12 +332,12 @@
       "label": "Answer",
       "notation": "standard",
       "originalId": "question_answer",
-      "selectOptions": "{{(() => { const tableData = Table_MasterplanningRiskAnswer.processedTableData || []; return tableData.length > 0 ? tableData.map((currentRow, currentIndex) => ([{value: true, label: \"Yes\"}, {value: false, label: \"No\"}])) : [{value: true, label: \"Yes\"}, {value: false, label: \"No\"}] })()}}",
+      "selectOptions": "{{(() => { const tableData = Table_MasterplanningRiskAnswer.processedTableData || []; return tableData.length > 0 ? tableData.map((currentRow, currentIndex) => ([{value: \"y\", label: \"Yes\"}, {value: \"n\", label: \"No\"}])) : [{value: \"y\", label: \"Yes\"}, {value: \"n\", label: \"No\"}] })()}}",
       "sticky": "",
       "textSize": "0.875rem",
       "thousandSeparator": true,
       "validation": {
-        "isColumnEditableCellRequired": true
+        "isColumnEditableCellRequired": false
       },
       "verticalAlignment": "CENTER",
       "width": 150

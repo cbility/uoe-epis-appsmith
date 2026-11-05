@@ -523,7 +523,7 @@
           "isVisible": true,
           "label": "Checked By",
           "labelTextSize": "0.875rem",
-          "options": "{{options.employee}}",
+          "options": "{{options.employee.filter(row => row.value !== Form_CreateEstimates.formData.calculated_by_employee_id)}}",
           "originalIdentifier": "checked_by_employee_id",
           "position": 15,
           "serverSideFiltering": false
@@ -828,7 +828,7 @@
           "identifier": "stated_post_project_lt_ghg_emissions",
           "isCustomField": false,
           "isDisabled": "{{((sourceData, formData, fieldState) => (!formData.manual_calculation))(Form_CreateEstimates.sourceData, Form_CreateEstimates.formData, Form_CreateEstimates.fieldState)}}",
-          "isRequired": false,
+          "isRequired": true,
           "isSpellCheck": false,
           "isVisible": true,
           "label": "Post-Project Lifetime GHG Estimate (TCO2e)",
