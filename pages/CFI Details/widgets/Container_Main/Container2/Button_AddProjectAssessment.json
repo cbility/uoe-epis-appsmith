@@ -38,7 +38,7 @@
   "mobileRightColumn": 62,
   "mobileTopRow": 0,
   "needsErrorInfo": false,
-  "onClick": "{{navigateTo(\"Add Project Assessment\")}}",
+  "onClick": "{{ops.checkNoUnsavedChanges(); navigateTo(\"Add Project Assessment\")}}",
   "parentColumnSpace": 21.947265625,
   "parentId": "06e6wnlbqw",
   "parentRowSpace": 10,

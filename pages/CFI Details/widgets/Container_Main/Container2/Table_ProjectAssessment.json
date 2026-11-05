@@ -222,7 +222,7 @@
       "label": "Edit",
       "labelColor": "#FFFFFF",
       "notation": "standard",
-      "onClick": "{{storeValue(\"projectAssessment\", Table_ProjectAssessment.triggeredRow).then(storeValue(\"projectedCompletion\", Select_CFI.data[0].projected_completion_date )).then(navigateTo(\"Edit Project Assessment\"))}}",
+      "onClick": "{{ops.checkNoUnsavedChanges(); storeValue(\"projectAssessment\", Table_ProjectAssessment.triggeredRow).then(storeValue(\"projectedCompletion\", Select_CFI.data[0].projected_completion_date )).then(navigateTo(\"Edit Project Assessment\"))}}",
       "originalId": "customColumn1",
       "sticky": "right",
       "textSize": "0.875rem",

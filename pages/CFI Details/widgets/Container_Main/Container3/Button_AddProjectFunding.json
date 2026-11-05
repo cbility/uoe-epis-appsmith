@@ -38,7 +38,7 @@
   "mobileRightColumn": 62,
   "mobileTopRow": 0,
   "needsErrorInfo": false,
-  "onClick": "{{navigateTo(\"Add Project Budget\")}}",
+  "onClick": "{{ops.checkNoUnsavedChanges(); navigateTo(\"Add Project Budget\")}}",
   "parentColumnSpace": 21.947265625,
   "parentId": "d3l8jpf1ag",
   "parentRowSpace": 10,

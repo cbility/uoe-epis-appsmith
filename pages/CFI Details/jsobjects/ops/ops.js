@@ -69,8 +69,8 @@ export default {
 			if (sourceData[key] === formData[key] || formData[key] === undefined) {
 				continue;
 			} else {
-				const err = `One or more forms have been updated and not saved: ${key} is different to the saved version. Please either save or reset the form before submitting.`;
-				showAlert(err, "error");
+				const err = `One or more forms have been updated and not saved: ${key} on the form is different to its saved version. Please either save or reset the form before continuing.`;
+				showAlert(err, "warning");
 				throw new Error(err);
 			}
 		}

@@ -38,7 +38,7 @@
   "mobileRightColumn": 62,
   "mobileTopRow": 0,
   "needsErrorInfo": false,
-  "onClick": "{{navigateTo(\"Add Project Work\")}}",
+  "onClick": "{{ops.checkNoUnsavedChanges(); navigateTo(\"Add Project Work\")}}",
   "parentColumnSpace": 21.947265625,
   "parentId": "62cm09off5",
   "parentRowSpace": 10,

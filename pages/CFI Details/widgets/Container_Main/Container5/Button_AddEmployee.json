@@ -38,7 +38,7 @@
   "mobileRightColumn": 62,
   "mobileTopRow": 0,
   "needsErrorInfo": false,
-  "onClick": "{{navigateTo(\"Add Employee\")}}",
+  "onClick": "{{ops.checkNoUnsavedChanges(); navigateTo(\"Add Employee\")}}",
   "parentColumnSpace": 21.947265625,
   "parentId": "o14k86j2vx",
   "parentRowSpace": 10,

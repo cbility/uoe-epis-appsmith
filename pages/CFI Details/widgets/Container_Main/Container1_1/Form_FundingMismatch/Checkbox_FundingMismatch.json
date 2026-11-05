@@ -3,7 +3,7 @@
   "alignWidget": "LEFT",
   "animateLoading": true,
   "borderRadius": "0px",
-  "bottomRow": 11,
+  "bottomRow": 10,
   "defaultCheckedState": "{{!Select_CFI.data[0].cost_differs_funding}}",
   "dynamicBindingPathList": [
     {
