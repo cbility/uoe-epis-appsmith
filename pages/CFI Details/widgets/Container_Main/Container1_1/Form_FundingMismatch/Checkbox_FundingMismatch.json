@@ -3,7 +3,7 @@
   "alignWidget": "LEFT",
   "animateLoading": true,
   "borderRadius": "0px",
-  "bottomRow": 10,
+  "bottomRow": 11,
   "defaultCheckedState": "{{!Select_CFI.data[0].cost_differs_funding}}",
   "dynamicBindingPathList": [
     {
@@ -33,7 +33,8 @@
   "labelPosition": "Left",
   "labelStyle": "",
   "labelTextColor": "#231f20",
-  "labelTooltip": "Uncheck this box if there is a reason why one or more of this project's works has total funding different from its total costs.\n\nNote: unchecking this will delete any text you have entered in the box on the right.",
+  "labelTextSize": "0.875rem",
+  "labelTooltip": "Uncheck this box if there is a reason why one or more of this project's works has total funding different from its total costs.\n\nNote: checking this will delete any text you have entered in the box on the right.",
   "leftColumn": 0,
   "maxDynamicHeight": 9000,
   "minDynamicHeight": 4,

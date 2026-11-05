@@ -146,7 +146,7 @@ export default {
 		}
 	},
 	resetCostFundingExplanation() {
-		if (!Checkbox_FundingMismatch.isChecked) {
+		if (Checkbox_FundingMismatch.isChecked) {
 			Input_whyFundingMismatch.setValue("");
 		}
 	},
