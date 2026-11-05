@@ -1,0 +1,34 @@
+{
+  "borderRadius": "0px",
+  "bottomRow": 21,
+  "boxShadow": "none",
+  "dynamicBindingPathList": [
+    {
+      "key": "text"
+    }
+  ],
+  "dynamicHeight": "FIXED",
+  "dynamicTriggerPathList": [],
+  "fontFamily": "System Default",
+  "fontSize": "1rem",
+  "fontStyle": "",
+  "isLoading": false,
+  "isVisible": "true",
+  "labelTextSize": "0.875rem",
+  "leftColumn": 1,
+  "maxDynamicHeight": 9000,
+  "minDynamicHeight": 4,
+  "overflow": "SCROLL",
+  "parentColumnSpace": 6.875,
+  "parentId": "nemqtvwzq6",
+  "parentRowSpace": 10,
+  "rightColumn": 63,
+  "text": "Cloning this CFI will create a new CFI for {{data_table.triggeredRow.project_text}} with Status \"1. Draft\" and version number \"{{data_table.triggeredRow.cfi_version_number + 1}}\".\n\nYou will be able to edit and re-submit the new CFI.\n\nPlease click the Confirm button below to create and edit the new CFI.\n",
+  "textAlign": "LEFT",
+  "textColor": "#231F20",
+  "topRow": 5,
+  "type": "TEXT_WIDGET",
+  "version": 1,
+  "widgetId": "r8kield380",
+  "widgetName": "Text12CopyCopy"
+}

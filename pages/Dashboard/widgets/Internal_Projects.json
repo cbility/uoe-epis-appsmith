@@ -35,7 +35,7 @@
   "mobileRightColumn": 32,
   "mobileTopRow": 20,
   "needsErrorInfo": false,
-  "onClick": "{{navigateTo('Internal Projects', {}, 'SAME_WINDOW');}}",
+  "onClick": "{{navigateTo('Projects', {}, 'SAME_WINDOW');}}",
   "originalBottomRow": 29,
   "originalTopRow": 22,
   "parentColumnSpace": 23.390625,
