@@ -1,6 +1,6 @@
 insert
     into
-    projects.project_delivery_team
+    projects.project_programme
 (
 	cfi_no,
 	milestone,
@@ -9,6 +9,6 @@ insert
 )
 values
 	{{
-this.params.source_project_programme.map(row => `({this.params.new_cfi_no}, {row.milestone}, {row.milestone_date}, '{row.commentary}'`).join(", ")}},,
-}}
+	this.params.source_project_programme.map(row => `(${this.params.new_cfi_no}, ${row.milestone}, ${row.milestone_date}, ${row.commentary})`).join(", ")}}
+
 

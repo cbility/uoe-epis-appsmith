@@ -5,7 +5,7 @@
   "borderColor": "#fff",
   "borderRadius": "{{appsmith.theme.borderRadius.appBorderRadius}}",
   "borderWidth": "0",
-  "bottomRow": 120,
+  "bottomRow": 129,
   "bottomRowBeforeCollapse": 90,
   "boxShadow": "{{appsmith.theme.boxShadow.appBoxShadow}}",
   "childStylesheet": {
@@ -378,6 +378,9 @@
     },
     {
       "key": "schema.__root_schema__.children.m_and_v_plan_employee_id.options"
+    },
+    {
+      "key": "schema.__root_schema__.children.revision_notes.tooltip"
     }
   ],
   "dynamicHeight": "FIXED",
@@ -948,7 +951,8 @@
           "label": "Revision Notes",
           "labelTextSize": "0.875rem",
           "originalIdentifier": "revision_notes",
-          "position": 0
+          "position": 0,
+          "tooltip": "{{((sourceData, formData, fieldState) => (descriptions.cfi.revision_notes))(Form_UpdateCFI.sourceData, Form_UpdateCFI.formData, Form_UpdateCFI.fieldState)}}"
         },
         "risk_status": {
           "accentColor": "{{((sourceData, formData, fieldState) => ((appsmith.theme.colors.primaryColor)))(Form_UpdateCFI.sourceData, Form_UpdateCFI.formData, Form_UpdateCFI.fieldState)}}",

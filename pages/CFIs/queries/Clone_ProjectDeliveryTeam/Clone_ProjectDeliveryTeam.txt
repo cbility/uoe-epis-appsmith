@@ -7,7 +7,5 @@ insert
 	project_delivery_role
 )
 values
-	{{
-this.params.source_project_delivery_team.map(row => `({row.employee_id}, {this.params.new_cfi_no}, '{row.project_delivery_role}'`).join(", ")}},,
-}}
+	{{this.params.source_project_delivery_team.map(row => `(${row.employee_id}, ${this.params.new_cfi_no}, ${row.project_delivery_role})`).join(", ")}}
 

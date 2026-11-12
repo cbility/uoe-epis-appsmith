@@ -1,0 +1,13 @@
+insert
+    into
+    projects.delivery_risk_question_answers
+(
+	cfi_no,
+	risk_question_id,
+	risk_status,
+	commentary
+)
+values
+	{{
+	this.params.source_delivery_risk_question_answers.map(row => `(${this.params.new_cfi_no}, ${row.risk_question_id}, ${row.risk_status}, ${row.commentary})`).join(", ")}}
+

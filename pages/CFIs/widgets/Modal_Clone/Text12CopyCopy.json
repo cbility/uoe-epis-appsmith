@@ -1,6 +1,6 @@
 {
   "borderRadius": "0px",
-  "bottomRow": 27,
+  "bottomRow": 26,
   "boxShadow": "none",
   "dynamicBindingPathList": [
     {
@@ -26,7 +26,7 @@
   "text": "Cloning this CFI will create a new CFI for {{data_table.triggeredRow.project_text}} with Status \"1. Draft\" and version number \"{{data_table.triggeredRow.cfi_version_number + 1}}\".\n\nYou will be able to edit and re-submit the new CFI.\n\nPlease click the Confirm button below to create and edit the new CFI.\n\nPlease note: you will note be able to clone a CFI if there is an existing draft CFI for the project in question.\n",
   "textAlign": "LEFT",
   "textColor": "#231F20",
-  "topRow": 5,
+  "topRow": 4,
   "type": "TEXT_WIDGET",
   "version": 1,
   "widgetId": "r8kield380",

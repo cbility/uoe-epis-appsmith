@@ -31,7 +31,7 @@
   "isVisible": "true",
   "labelTextSize": "0.875rem",
   "leftColumn": 44,
-  "onClick": "{{Delete_CFI.run().then(() => showAlert(\"CFI successfully deleted\", \"success\")).catch(err => showAlert(err.message, \"error\"))}}",
+  "onClick": "{{ops.deleteCFI()}}",
   "parentId": "zi8fjakv8o",
   "recaptchaType": "V3",
   "rightColumn": 62,

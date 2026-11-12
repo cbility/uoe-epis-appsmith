@@ -1,0 +1,4 @@
+-- uses database function clone_cfi
+SELECT projects.clone_cfi(
+	{{ this.params.source_cfi_no }}::bigint
+) AS cfi_no;

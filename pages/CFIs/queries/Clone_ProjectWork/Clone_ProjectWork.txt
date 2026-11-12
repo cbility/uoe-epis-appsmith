@@ -1,0 +1,13 @@
+insert
+    into
+    projects.project_work
+(
+	cfi_no,
+	description_of_work,
+	work_type_id,
+	network_area_id
+)
+values 
+	{{this.params.source_project_works.map(row => `(${this.params.new_cfi_no}, ${row.description_of_work}, ${row.work_type_id}, ${row.network_area_id})`).join(", ")}}
+returning project_work_id, description_of_work
+

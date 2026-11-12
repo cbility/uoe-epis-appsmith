@@ -1,0 +1,26 @@
+insert
+    into
+    projects.project_assessment
+(
+	project_work_id,
+	emission_source_id,
+	baseline_demand_per_annum,
+	baseline_measurement_type,
+	stated_baseline_lt_cost,
+	stated_post_project_lt_cost,
+	calculation_date,
+	post_project_demand_per_annum,
+	post_project_measurement_type,
+	stated_baseline_lt_ghg_emissions,
+	stated_post_project_lt_ghg_emissions,
+	emission_factor_data_source_id,
+	calculated_by_employee_id,
+	emission_factor_group_id,
+	cost_category_id,
+	manual_calculation,
+	checked_by_employee_id
+)
+values 
+	{{
+	this.params.source_project_assessment.map(row => `(${this.params.new_project_work.project_work_id}, ${row.emission_source_id}, ${row.baseline_demand_per_annum}, ${row.baseline_measurement_type}, ${row.stated_baseline_lt_cost}, ${row.stated_post_project_lt_cost}, '${row.calculation_date}', ${row.post_project_demand_per_annum}, ${row.post_project_measurement_type}, ${row.stated_baseline_lt_ghg_emissions}, ${row.stated_post_project_lt_ghg_emissions}, ${row.emission_factor_data_source_id}, ${row.calculated_by_employee_id}, ${row.emission_factor_group_id}, ${row.cost_category_id}, ${row.manual_calculation}, ${row.checked_by_employee_id})`).join(", ")}}
+

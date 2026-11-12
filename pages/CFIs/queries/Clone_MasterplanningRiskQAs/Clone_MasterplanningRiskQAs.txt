@@ -1,6 +1,6 @@
 insert
     into
-    projects.project_delivery_team
+    projects.masterplanning_risk_question_answers
 (
 	cfi_no,
 	risk_question_id,
@@ -8,7 +8,4 @@ insert
 	commentary
 )
 values
-	{{
-this.params.source_masterplanning_risk_question_answers.map(row => `({this.params.new_cfi_no}, {row.risk_question_id}, {row.question_answer}, '{row.commentary}'`).join(", ")}},,
-}}
-
+	{{this.params.source_masterplanning_risk_question_answers.map(row => `(${this.params.new_cfi_no}, ${row.risk_question_id}, ${row.question_answer}, ${row.commentary})`).join(", ")}}

@@ -5,7 +5,7 @@
   "pluginType": "DB",
   "unpublishedAction": {
     "actionConfiguration": {
-      "body": "insert\n    into\n    projects.project_delivery_team\n(\n\temployee_id,\n\tcfi_no,\n\tproject_delivery_role\n)\nvalues\n\t{{\nthis.params.source_project_delivery_team.map(row => `({row.employee_id}, {this.params.new_cfi_no}, '{row.project_delivery_role}'`).join(\", \")}},,\n}}\n\n",
+      "body": "insert\n    into\n    projects.project_delivery_team\n(\n\temployee_id,\n\tcfi_no,\n\tproject_delivery_role\n)\nvalues\n\t{{this.params.source_project_delivery_team.map(row => `(${row.employee_id}, ${this.params.new_cfi_no}, ${row.project_delivery_role})`).join(\", \")}}\n\n",
       "encodeParamsToggle": true,
       "paginationType": "NONE",
       "pluginSpecifiedTemplates": [

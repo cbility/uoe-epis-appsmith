@@ -1,0 +1,13 @@
+insert
+    into
+    projects.budget_contribution
+(
+	project_work_id,
+	funding_source_id,
+	funding_amount
+)
+values
+	{{
+	this.params.source_budget_contribution.map(row => `(${this.params.new_project_work.project_work_id}, ${row.funding_source_id}, ${row.funding_amount})`).join(", ")}}
+
+
