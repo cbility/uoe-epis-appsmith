@@ -28,6 +28,7 @@
       }
     ],
     "name": "Edit Project Assessment",
-    "slug": "edit-project-assessment"
+    "slug": "edit-project-assessment",
+    "uniqueSlug": "edit-project-assessment"
   }
 }

@@ -28,6 +28,7 @@
       }
     ],
     "name": "CFI Details",
-    "slug": "cfi-details"
+    "slug": "cfi-details",
+    "uniqueSlug": "cfi-details"
   }
 }

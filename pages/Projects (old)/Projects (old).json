@@ -28,6 +28,7 @@
       }
     ],
     "name": "Projects (old)",
-    "slug": "projects-old"
+    "slug": "projects-old",
+    "uniqueSlug": "projects-old"
   }
 }

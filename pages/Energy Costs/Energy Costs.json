@@ -32,6 +32,7 @@
       }
     ],
     "name": "Energy Costs",
-    "slug": "energy-costs"
+    "slug": "energy-costs",
+    "uniqueSlug": "energy-costs"
   }
 }

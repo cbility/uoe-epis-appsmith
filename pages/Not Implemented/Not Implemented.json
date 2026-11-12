@@ -27,6 +27,7 @@
       }
     ],
     "name": "Not Implemented",
-    "slug": "not-implemented"
+    "slug": "not-implemented",
+    "uniqueSlug": "not-implemented"
   }
 }

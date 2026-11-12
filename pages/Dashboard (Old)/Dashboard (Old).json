@@ -31,6 +31,7 @@
       }
     ],
     "name": "Dashboard (Old)",
-    "slug": "dashboard-old"
+    "slug": "dashboard-old",
+    "uniqueSlug": "dashboard-old"
   }
 }

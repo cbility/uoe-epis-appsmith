@@ -28,6 +28,7 @@
       }
     ],
     "name": "Edit People",
-    "slug": "edit-people"
+    "slug": "edit-people",
+    "uniqueSlug": "edit-people"
   }
 }

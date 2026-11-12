@@ -126,6 +126,10 @@
       "isDefault": false
     }
   ],
+  "staticUrlSettings": {
+    "enabled": true,
+    "uniqueSlug": "energy-projects"
+  },
   "unpublishedAppLayout": {
     "type": "FLUID"
   },

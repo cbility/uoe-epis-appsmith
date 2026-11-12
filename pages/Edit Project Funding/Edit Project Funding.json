@@ -28,6 +28,7 @@
       }
     ],
     "name": "Edit Project Funding",
-    "slug": "edit-project-funding"
+    "slug": "edit-project-funding",
+    "uniqueSlug": "edit-project-funding"
   }
 }

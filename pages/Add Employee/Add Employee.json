@@ -28,6 +28,7 @@
       }
     ],
     "name": "Add Employee",
-    "slug": "add-employee"
+    "slug": "add-employee",
+    "uniqueSlug": "add-employee"
   }
 }

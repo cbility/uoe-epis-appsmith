@@ -28,6 +28,7 @@
       }
     ],
     "name": "CFIs (old)",
-    "slug": "cfis-old"
+    "slug": "cfis-old",
+    "uniqueSlug": "cfis-old"
   }
 }

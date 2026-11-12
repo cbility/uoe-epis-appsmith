@@ -28,6 +28,7 @@
       }
     ],
     "name": "Projects Copy",
-    "slug": "projects-copy"
+    "slug": "projects-copy",
+    "uniqueSlug": "projects-copy"
   }
 }
