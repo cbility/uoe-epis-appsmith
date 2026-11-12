@@ -1,0 +1,7 @@
+UPDATE projects."employee" SET
+    "first_name" = {{update_form.formData.first_name}},
+    "last_name" = {{update_form.formData.last_name}},
+    "department" = {{update_form.formData.department}},
+    "section" = {{update_form.formData.section}},
+    "role" = {{update_form.formData.role}}
+  WHERE employee_id = {{data_table.selectedRow.employee_id}}; -- Specify a valid condition here. Removing the condition may update every row in the table!

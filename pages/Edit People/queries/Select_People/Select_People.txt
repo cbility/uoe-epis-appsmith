@@ -1,0 +1,5 @@
+SELECT 
+*,
+(select full_name from projects.employee m where e.line_manager_employee_id = m.employee_id ) as line_manager
+
+FROM projects.employee e where employee_id > -1 order by employee_id

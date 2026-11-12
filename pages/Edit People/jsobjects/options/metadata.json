@@ -1,0 +1,28 @@
+{
+  "gitSyncId": "6a60d6b58645f77de1f5ec75_a2548a99-8ab5-4b36-8246-00696b2ecf16",
+  "id": "Edit People_options",
+  "unpublishedCollection": {
+    "name": "options",
+    "pageId": "Edit People",
+    "pluginId": "js-plugin",
+    "pluginType": "JS",
+    "variables": [
+      {
+        "name": "internalProjectStatus",
+        "value": "Options_InternalStatus.data?.map(row => ({\n  label: row.internal_status_name,\n  value: row.internal_status_name\n}))"
+      },
+      {
+        "name": "internalProjectRiskStatus",
+        "value": "Options_InternalRiskStatus.data?.map(row => ({\n  label: row.internal_risk_status_name,\n  value: row.internal_risk_status_name\n}))"
+      },
+      {
+        "name": "internalWorkScheme",
+        "value": "Options_InternalWorkScheme.data?.map(row => ({\n  label: row.internal_work_scheme_name,\n  value: row.internal_work_scheme_name\n}))"
+      },
+      {
+        "name": "projects",
+        "value": "Options_Project.data?.map(row => ({\n  label: row.project,\n  value: row.project_id\n}))"
+      }
+    ]
+  }
+}

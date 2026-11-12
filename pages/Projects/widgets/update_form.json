@@ -106,9 +106,6 @@
       "key": "title"
     },
     {
-      "key": "resetButtonStyles.buttonColor"
-    },
-    {
       "key": "resetButtonStyles.borderRadius"
     },
     {
@@ -119,9 +116,6 @@
     },
     {
       "key": "submitButtonStyles.borderRadius"
-    },
-    {
-      "key": "submitButtonStyles.buttonColor"
     },
     {
       "key": "schema.__root_schema__.children.project_id.defaultValue"
@@ -370,7 +364,7 @@
   "resetButtonStyles": {
     "borderRadius": "{{appsmith.theme.borderRadius.appBorderRadius}}",
     "boxShadow": "none",
-    "buttonColor": "{{appsmith.theme.colors.primaryColor}}",
+    "buttonColor": "#041e42",
     "buttonVariant": "SECONDARY"
   },
   "rightColumn": 64,
@@ -748,7 +742,7 @@
   "submitButtonStyles": {
     "borderRadius": "{{appsmith.theme.borderRadius.appBorderRadius}}",
     "boxShadow": "none",
-    "buttonColor": "{{appsmith.theme.colors.primaryColor}}",
+    "buttonColor": "#041e42",
     "buttonVariant": "PRIMARY"
   },
   "title": "Update Internal Details {{data_table.selectedRow.project_code ?? \"\"}}",

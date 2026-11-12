@@ -120,6 +120,10 @@
     {
       "id": "Add CFI",
       "isDefault": false
+    },
+    {
+      "id": "Edit People",
+      "isDefault": false
     }
   ],
   "unpublishedAppLayout": {
