@@ -90,6 +90,29 @@ export default {
 			throw err; // rethrow so promise rejects
 		}
 	},
+	checkQuestionAnswers() {
+		// require comment when masterplanning risk not ticked
+		for (const mQAnswer of Table_MasterplanningRiskAnswer.tableData) {
+			if (!mQAnswer.question_answer && mQAnswer.commentary == null) {
+				showAlert("All Masterplanning risk questions require a comment when not checked.", "error")
+				return false;
+			}
+		}
+		// require risk status selection for delivery risks
+		for (const dQAnswer of Table_DeliveryRiskAnswers.tableData) {
+			if (dQAnswer.risk_status == null) {
+				showAlert("All Delivery risk questions require a risk status.", "error")
+				return false;
+			}
+		}
+		for (const teamMember of Table_ProjectTeam.tableData) {
+			if (teamMember.employee_id != null) {
+				showAlert("All project team roles must have a person assigned.", "error")
+				return false;
+			}
+		}
+		return true;
+	},
 	checkNoUnsavedChanges() {
 		const formData = Form_UpdateCFI.formData;
 		const sourceData = Form_UpdateCFI.sourceData;
