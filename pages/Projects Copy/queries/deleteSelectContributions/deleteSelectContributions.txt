@@ -1,2 +1,0 @@
-DELETE FROM projects.budgetcontribution
-WHERE cfino = {{projects.currentCfi.cfino}}

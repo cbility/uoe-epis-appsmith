@@ -1,9 +1,0 @@
-SELECT * FROM projects.emissionactivity
-WHERE (
-	inscope1 = {{select_scope.selectedOptionValues.includes(1)}}
-	OR
-	inscope2 = {{select_scope.selectedOptionValues.includes(2)}}
-	OR
-	inscope3 = {{select_scope.selectedOptionValues.includes(3)}}
-	)
-ORDER BY emissionactivityname

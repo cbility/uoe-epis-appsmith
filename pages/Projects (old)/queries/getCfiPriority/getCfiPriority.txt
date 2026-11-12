@@ -1,2 +1,0 @@
-SELECT * FROM projects.priority
-ORDER BY priority

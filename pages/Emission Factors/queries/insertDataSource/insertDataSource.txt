@@ -1,3 +1,0 @@
-INSERT INTO projects.emissionfactordatasource (datasourcename, datasourceurl)
-VALUES ({{`${input_newDataSource.text}`}}, {{`${input_newDataSourceURL.text}`}})
-RETURNING emissionfactordatasourceid;

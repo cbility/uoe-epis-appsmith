@@ -1,7 +1,0 @@
-SELECT * FROM projects.emissionfactordatasource
-WHERE emissionfactordatasourceid IN (
-	SELECT DISTINCT emissionfactordatasourceid 
-	FROM projects.emissionfactor 
-	WHERE emissionsourceid = {{this.params.emissionsourceid}} AND
-	emissionfactorgroupid = {{this.params.emissionfactorgroupid}}
-)

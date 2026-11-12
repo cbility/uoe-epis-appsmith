@@ -1,1 +1,0 @@
-SELECT DISTINCT emissionsourcecategory FROM projects.emissionsource;

@@ -1,6 +1,0 @@
-UPDATE projects.internaldetails SET
-		"internalstatusname" = '{{table_projects.updatedRow.internalstatusname}}',
-    "internalriskstatusname" = '{{table_projects.updatedRow.internalriskstatusname}}',
-		"internalriskdescription" = '{{table_projects.updatedRow.internalriskdescription}}',
-		"internalprojectmanager" = '{{table_projects.updatedRow.internalprojectmanager}}'
-WHERE "internaldetailsid" = {{table_projects.updatedRow.internaldetailsid}};

@@ -1,1 +1,0 @@
-UPDATE projects.emissionsource SET unitcostchangepercentageperannum = {{input_unitCost.text}} WHERE emissionsourceid = {{table_energyCostType.triggeredRow.emissionsourceid}};

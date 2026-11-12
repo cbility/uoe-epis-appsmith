@@ -1,6 +1,0 @@
-UPDATE projects.internaldetails SET
-		"internalstatusname" = '{{form_projectUpdate.formData.internalstatusname}}',
-    "internalriskstatusname" = '{{form_projectUpdate.formData.internalriskstatusname}}',
-		"internalriskdescription" = '{{form_projectUpdate.formData.internalriskdescription}}',
-		"internalprojectmanager" = '{{form_projectUpdate.formData.internalprojectmanager}}'
-WHERE "internaldetailsid" = {{form_projectUpdate.sourceData.internaldetailsid}};

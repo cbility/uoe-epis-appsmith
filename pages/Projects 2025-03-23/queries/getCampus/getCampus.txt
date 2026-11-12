@@ -1,2 +1,0 @@
-SELECT * FROM projects.campus
-ORDER BY campusid

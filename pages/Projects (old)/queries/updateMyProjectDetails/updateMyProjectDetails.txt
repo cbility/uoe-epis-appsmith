@@ -1,5 +1,0 @@
-UPDATE projects.project SET 
-projectcode = {{form_myProjectDetails.formData.projectcode}},
-myprojectid = {{form_myProjectDetails.formData.myprojectid}},
-isinternal = null
-WHERE projectid = {{table_projects.triggeredRow.projectid}};

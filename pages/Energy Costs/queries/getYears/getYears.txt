@@ -1,6 +1,0 @@
-SELECT DISTINCT year FROM projects.utilitycost
-WHERE 
-	emissionsourceid = {{table_energyCostType.selectedRow.emissionsourceid}}
-	AND
-	campusid = {{table_energyCostType.selectedRow.campusid}}
-ORDER BY year;

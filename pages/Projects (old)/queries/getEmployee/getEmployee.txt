@@ -1,2 +1,0 @@
-SELECT * FROM projects.employee
-ORDER BY employeeid
