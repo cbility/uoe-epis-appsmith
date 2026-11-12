@@ -29,7 +29,7 @@
     ],
     "name": "Select_BudgetContribution",
     "pageId": "CFI Details",
-    "runBehaviour": "AUTOMATIC",
+    "runBehaviour": "MANUAL",
     "userSetOnLoad": true
   }
 }

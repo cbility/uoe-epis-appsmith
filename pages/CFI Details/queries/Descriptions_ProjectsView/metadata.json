@@ -25,7 +25,7 @@
     "dynamicBindingPathList": [],
     "name": "Descriptions_ProjectsView",
     "pageId": "CFI Details",
-    "runBehaviour": "ON_PAGE_LOAD",
+    "runBehaviour": "MANUAL",
     "userSetOnLoad": true
   }
 }

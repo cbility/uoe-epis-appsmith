@@ -1,4 +1,33 @@
 export default {
+	async onPageLoad() {
+		await Promise.all(
+			[
+				Select_CFI.run(),
+				Select_Project.run(),
+				Select_AppPages.run()
+			]
+		);
+		await Promise.all(
+			[
+				Descriptions_CFI.run(),
+				Descriptions_ProjectsView.run(),
+				Options_Employee.run(),
+				Options_NetworkArea.run(),
+				Options_Priority.run(),
+				Options_RiskStatus.run(),
+				Options_WorkType.run(),
+				Select_Approvals.run(),
+				Select_BudgetContribution.run(),
+				Select_DRiskQuestionAnswers.run(),
+				Select_MRiskQuestionAnswers.run(),
+				Select_Programme.run(),
+				Select_ProjectCosts.run(),
+				Select_ProjectTeam.run(),
+				Select_ProjectWork.run(),
+				Select_Short_ProjectAssessment.run()
+			]
+		);
+	},
 	async reselectCFI() {
 		const new_cfi = await Reselect_CFI.run();
 		await Select_Approvals.run();

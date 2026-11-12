@@ -36,7 +36,11 @@ from
 	projects.project_assessment_view
 where
 	cfi_no = {{appsmith.store.cfi.cfi_no}}
-{{Table_ProjectWork.selectedRowIndex != -1 ? `AND project_work_id = ${+Table_ProjectWork.selectedRow.project_work_id}` : ""}}
+{{
+Table_ProjectWork.selectedRowIndex > -1 && !isNaN(Table_ProjectWork.selectedRowIndex) && Table_ProjectWork.selectedRow.project_work_id !== undefined
+? " AND project_work_id = " + Table_ProjectWork.selectedRow.project_work_id 
+: ""
+}}
 order by
 	project_work_id,
 	emission_source_id;
