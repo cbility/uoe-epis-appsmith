@@ -413,7 +413,7 @@
       "horizontalAlignment": "LEFT",
       "id": "risk_status",
       "index": 6,
-      "isCellEditable": "{{(() => { const tableData = Table_DeliveryRiskAnswers.processedTableData || []; return tableData.length > 0 ? tableData.map((currentRow, currentIndex) => (appsmith.store.cfi.is_editable)) : appsmith.store.cfi.is_editable })()}}",
+      "isCellEditable": "{{(() => { const tableData = Table_DeliveryRiskAnswers.processedTableData || []; return tableData.length > 0 ? tableData.map((currentRow, currentIndex) => (appsmith.store.cfi.cfi_editable)) : appsmith.store.cfi.cfi_editable })()}}",
       "isCellVisible": true,
       "isDerived": false,
       "isDisabled": false,

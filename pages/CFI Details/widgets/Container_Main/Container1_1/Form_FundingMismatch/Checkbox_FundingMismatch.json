@@ -8,6 +8,9 @@
   "dynamicBindingPathList": [
     {
       "key": "defaultCheckedState"
+    },
+    {
+      "key": "isDisabled"
     }
   ],
   "dynamicHeight": "AUTO_HEIGHT",
@@ -17,6 +20,9 @@
     },
     {
       "key": "onCheckChange"
+    },
+    {
+      "key": "isDisabled"
     }
   ],
   "dynamicTriggerPathList": [
@@ -24,7 +30,7 @@
       "key": "onCheckChange"
     }
   ],
-  "isDisabled": false,
+  "isDisabled": "{{!appsmith.store.cfi.cfi_editable}}",
   "isLoading": false,
   "isRequired": false,
   "isVisible": true,

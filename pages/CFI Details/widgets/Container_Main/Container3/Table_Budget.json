@@ -119,6 +119,9 @@
     },
     {
       "key": "primaryColumns.EditActions1.isDiscardDisabled"
+    },
+    {
+      "key": "primaryColumns.funding_amount.isCellEditable"
     }
   ],
   "dynamicPropertyPathList": [
@@ -133,6 +136,9 @@
     },
     {
       "key": "primaryColumns.EditActions1.onSave"
+    },
+    {
+      "key": "primaryColumns.funding_amount.isCellEditable"
     }
   ],
   "dynamicTriggerPathList": [
@@ -376,7 +382,7 @@
       "horizontalAlignment": "LEFT",
       "id": "funding_amount",
       "index": 1,
-      "isCellEditable": true,
+      "isCellEditable": "{{(() => { const tableData = Table_Budget.processedTableData || []; return tableData.length > 0 ? tableData.map((currentRow, currentIndex) => (appsmith.store.cfi.cfi_editable)) : appsmith.store.cfi.cfi_editable })()}}",
       "isCellVisible": true,
       "isDerived": false,
       "isDisabled": false,

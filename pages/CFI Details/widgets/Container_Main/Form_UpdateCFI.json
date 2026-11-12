@@ -381,6 +381,9 @@
     },
     {
       "key": "schema.__root_schema__.children.revision_notes.tooltip"
+    },
+    {
+      "key": "schema.__root_schema__.children.m_and_v_plan_employee_id.isDisabled"
     }
   ],
   "dynamicHeight": "FIXED",
@@ -483,6 +486,9 @@
     },
     {
       "key": "schema.__root_schema__.children.projected_start_date.defaultValue"
+    },
+    {
+      "key": "schema.__root_schema__.children.m_and_v_plan_employee_id.isDisabled"
     }
   ],
   "dynamicTriggerPathList": [
@@ -757,7 +763,7 @@
           "fieldType": "Select",
           "identifier": "m_and_v_plan_employee_id",
           "isCustomField": false,
-          "isDisabled": false,
+          "isDisabled": "{{((sourceData, formData, fieldState) => (!appsmith.store.cfi.cfi_editable))(Form_UpdateCFI.sourceData, Form_UpdateCFI.formData, Form_UpdateCFI.fieldState)}}",
           "isFilterable": true,
           "isRequired": false,
           "isVisible": true,
