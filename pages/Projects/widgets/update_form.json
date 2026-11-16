@@ -289,9 +289,6 @@
       "key": "schema.__root_schema__.children.energy_risk_description.tooltip"
     },
     {
-      "key": "schema.__root_schema__.children.energy_risk_status.isRequired"
-    },
-    {
       "key": "schema.__root_schema__.children.energy_project_manager.tooltip"
     },
     {
@@ -326,9 +323,6 @@
     },
     {
       "key": "schema.__root_schema__.children.inception_date.maxDate"
-    },
-    {
-      "key": "schema.__root_schema__.children.energy_risk_status.isRequired"
     },
     {
       "key": "onSubmit"
@@ -459,7 +453,7 @@
           "isRequired": false,
           "isSpellCheck": false,
           "isVisible": true,
-          "label": "Energy Risk Description",
+          "label": "Current Risk Description",
           "labelTextSize": "0.875rem",
           "originalIdentifier": "energy_risk_description",
           "position": 13,
@@ -478,9 +472,9 @@
           "isCustomField": false,
           "isDisabled": false,
           "isFilterable": false,
-          "isRequired": "{{((sourceData, formData, fieldState) => (!formData.is_legacy))(update_form.sourceData, update_form.formData, update_form.fieldState)}}",
+          "isRequired": true,
           "isVisible": true,
-          "label": "Energy Risk Status",
+          "label": "Current Project Risk",
           "labelTextSize": "0.875rem",
           "options": "{{options.internalProjectRiskStatus}}",
           "originalIdentifier": "energy_risk_status",
