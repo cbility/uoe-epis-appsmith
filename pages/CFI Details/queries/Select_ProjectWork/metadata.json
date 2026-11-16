@@ -5,7 +5,7 @@
   "pluginType": "DB",
   "unpublishedAction": {
     "actionConfiguration": {
-      "body": "select\n\tw.project_work_id,\n\tw.description_of_work,\n\t--w.cfi_no,\n\tw.work_type_id,\n\tw.network_area_id,\n\t(select sum(c.gross_cost) from projects.project_cost c where c.project_work_id = w.project_work_id) as total_cost,\n\t--w.legacy_funding_source,\n\t(select sum(a.expected_annual_cost_savings) from projects.project_assessment_view a where a.project_work_id = w.project_work_id) as total_annual_cost_savings,\n\t(select sum(a.expected_annual_ghg_savings) from projects.project_assessment_view a where a.project_work_id = w.project_work_id) as total_annual_ghg_savings\nfrom\n\tprojects.project_work w\nwhere\n\tw.cfi_no = {{appsmith.store.cfi.cfi_no}};",
+      "body": "select\n\t--w.project_work_id,\n\t--w.description_of_work,\n\t--w.cfi_no,\n\t--w.work_type_id,\n\t--w.network_area_id,\n\t--(select sum(c.gross_cost) from projects.project_cost c where c.project_work_id = w.project_work_id) as total_cost,\n\t--w.legacy_funding_source,\n\t--(select sum(a.expected_annual_cost_savings) from projects.project_assessment_view a where a.project_work_id = w.project_work_id) as total_annual_cost_savings,\n\t--(select sum(a.expected_annual_ghg_savings) from projects.project_assessment_view a where a.project_work_id = w.project_work_id) as total_annual_ghg_savings\n\t*\nfrom\n\tprojects.project_work_view\nwhere\n\tcfi_no = {{appsmith.store.cfi.cfi_no}};",
       "encodeParamsToggle": true,
       "paginationType": "NONE",
       "pluginSpecifiedTemplates": [

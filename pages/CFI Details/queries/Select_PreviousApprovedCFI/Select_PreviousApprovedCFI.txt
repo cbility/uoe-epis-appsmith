@@ -1,0 +1,1 @@
+SELECT * FROM projects.cfi where project_id = {{appsmith.store.cfi.project_id}} and cfi_status_name = '3. Approved'

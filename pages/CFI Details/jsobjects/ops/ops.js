@@ -28,6 +28,16 @@ export default {
 			]
 		);
 	},
+	aggregateProjectMetrics() {
+		const projectData = Table_ProjectWork.tableData;
+		const totalCostValue = _.sum(projectData?.map(row => row.total_cost))
+		const totalCost = totalCostValue.toLocaleString("en-GB", {minimumFractionDigits:2, maximumFractionDigits:2});
+		const approxAnnualAvoidedGhg = _.sum(projectData?.map(row => row.approximate_annual_avoided_ghg)).toLocaleString("en-GB", {minimumFractionDigits:2, maximumFractionDigits:2});
+		const approxAnnualAvoidedCostsValue =_.sum(projectData?.map(row => row.approximate_annual_avoided_cost));
+		const approxAnnualAvoidedCosts = approxAnnualAvoidedCostsValue.toLocaleString("en-GB", {minimumFractionDigits:2, maximumFractionDigits:2});
+		const totalPayback = this.calculatePaybackPeriod(totalCostValue, approxAnnualAvoidedCostsValue);
+		return {totalCost, approxAnnualAvoidedGhg, approxAnnualAvoidedCosts, totalPayback};
+	},
 	async reselectCFI() {
 		const new_cfi = await Reselect_CFI.run();
 		await Select_Approvals.run();
@@ -73,12 +83,31 @@ export default {
 			throw err; // rethrow so promise rejects
 		}
 	},
+	async checkCFIAutoApproval() {
+		const previousApprovedCFIs = await Select_PreviousApprovedCFI.run();
+		if (previousApprovedCFIs.length == 0) {
+			// cannot auto approve CFI if there is no approved CFI
+			return false;
+		}
+		const previousApprovedCFI = previousApprovedCFIs[0];
+		//auto approve if:
+		//1. funding has changed less than 10%
+		//2. overall payback has increased less than 10%
+		//3. overall MAC has increased less than 10%
+
+
+	},
 	async submitCFI() {
 		try {
 			await BEGIN.run();
 			// supersede any existing submitted cfi for this project and mark cfi as submitted
 			await Supersede_CFI.run({cfi_status_name: "2. Submitted/In Review"});
 			await Submit_CFI.run();
+			// check if CFI can be auto-approved
+			const canBeAutoApproved = await this.checkCFIAutoApproval();
+			if (canBeAutoApproved) {
+
+			}
 			await this.reselectCFI();
 			if (user.details.line_manager_email) {
 				await Email_LineManager.run();
@@ -184,7 +213,7 @@ export default {
 			default:
 				emoji = "⚠";
 		}
-		return `${emoji} ${payback_period.toLocaleString("en-GB", { maximumFractionDigits: 1 })} years`;
+		return `${emoji} ${payback_period.toLocaleString("en-GB", { maximumFractionDigits: 1, minimumFractionDigits: 1 })} years`;
 	},
 	async updateCFI() {
 		if (!appsmith.store.cfi.cfi_editable) {
