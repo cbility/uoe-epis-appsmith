@@ -1,0 +1,41 @@
+{
+  "animateLoading": true,
+  "borderRadius": "{{appsmith.theme.borderRadius.appBorderRadius}}",
+  "bottomRow": 35,
+  "boxShadow": "none",
+  "buttonColor": "#231f20",
+  "buttonVariant": "TERTIARY",
+  "dynamicBindingPathList": [
+    {
+      "key": "borderRadius"
+    },
+    {
+      "key": "tooltip"
+    }
+  ],
+  "dynamicTriggerPathList": [],
+  "iconName": "info-sign",
+  "isDisabled": false,
+  "isLoading": false,
+  "isVisible": true,
+  "key": "hpm2o9cc3u",
+  "leftColumn": 58,
+  "minWidth": 50,
+  "mobileBottomRow": 36,
+  "mobileLeftColumn": 59,
+  "mobileRightColumn": 63,
+  "mobileTopRow": 32,
+  "needsErrorInfo": false,
+  "parentColumnSpace": 6.5166015625,
+  "parentId": "3djo5oqd5d",
+  "parentRowSpace": 10,
+  "renderMode": "CANVAS",
+  "responsiveBehavior": "hug",
+  "rightColumn": 63,
+  "tooltip": "Selecting this option will send an email requesting further review {{user.details.line_manager_email != null ? ` from ${ (user.details.line_manager_email)}` : \"\"}}. The CFI will remain with status \"Submitted/In Review\" until an approval is recorded that does not request further review. You cannot request further review if your profile does not have a line manager configured in EPIS.",
+  "topRow": 31,
+  "type": "ICON_BUTTON_WIDGET",
+  "version": 1,
+  "widgetId": "awqdoyz4yk",
+  "widgetName": "IconButton3"
+}

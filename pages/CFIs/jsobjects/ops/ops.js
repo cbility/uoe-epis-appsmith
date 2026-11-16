@@ -17,6 +17,23 @@ export default {
 		}
 
 	},
+	async checkCFICloneable() {
+		const draftProjectCFIs = await Select_DraftProjectCFIs.run();
+		if (draftProjectCFIs.length > 0) {
+			showAlert("A draft CFI already exists for " + data_table.triggeredRow.project_text + ". Please edit that CFI instead.", "error");
+			throw new Error("CFI cannot be cloned.");
+		}
+		const laterProjectCFIs = await Select_LaterProjectCFIs.run();
+
+		if (laterProjectCFIs.length === 1) {
+			showAlert("There is a CFI for this project with a later version number than the CFI you are cloning. Please clone the latest CFI instead.", "error");
+			throw new Error("CFI cannot be cloned.");
+		} else if (laterProjectCFIs.length > 0) {
+			showAlert("There are " + laterProjectCFIs.length + " CFIs for this project with later version numbers than the CFI you are cloning. Please clone the latest CFI instead.", "error");
+			throw new Error("CFI cannot be cloned.");
+		}
+	},
+
 	async cloneCFI() {
 		const sourceCfiNo = data_table.triggeredRow.cfi_no;
 

@@ -5,7 +5,7 @@
   "pluginType": "DB",
   "unpublishedAction": {
     "actionConfiguration": {
-      "body": "update projects.cfi set cfi_status_name = '2. Submitted/In Review', cfi_submission_date = CURRENT_TIMESTAMP where cfi_no = {{appsmith.store.cfi.cfi_no}}",
+      "body": "update projects.cfi set cfi_status_name = '2. Submitted/In Review', cfi_submission_date = CURRENT_TIMESTAMP, cfi_submitted_by_employee_id = {{user.details.employee_id}} where cfi_no = {{appsmith.store.cfi.cfi_no}}",
       "encodeParamsToggle": true,
       "paginationType": "NONE",
       "pluginSpecifiedTemplates": [

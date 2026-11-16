@@ -2,21 +2,35 @@
   "accentColor": "#dd4b34",
   "alignWidget": "LEFT",
   "animateLoading": true,
-  "bottomRow": 36,
+  "bottomRow": 35,
   "boxShadow": "none",
-  "defaultSwitchState": true,
+  "defaultSwitchState": "{{user.details.line_manager_email != null}}",
   "dynamicBindingPathList": [
     {
       "key": "label"
+    },
+    {
+      "key": "defaultSwitchState"
+    },
+    {
+      "key": "isDisabled"
     }
   ],
   "dynamicHeight": "AUTO_HEIGHT",
+  "dynamicPropertyPathList": [
+    {
+      "key": "defaultSwitchState"
+    },
+    {
+      "key": "isDisabled"
+    }
+  ],
   "dynamicTriggerPathList": [],
-  "isDisabled": false,
+  "isDisabled": "{{user.details.line_manager_email == null}}",
   "isLoading": false,
   "isVisible": true,
   "key": "m0dg385hmr",
-  "label": "Require further review from line manager ({{user.details.line_manager_email}})",
+  "label": "Require further review from line manager\n{{user.details.line_manager_email ? \"(\" + user.details.line_manager_email+ \")\" : \"\"}}",
   "labelPosition": "Left",
   "leftColumn": 1,
   "maxDynamicHeight": 9000,
@@ -33,7 +47,7 @@
   "parentRowSpace": 10,
   "renderMode": "CANVAS",
   "responsiveBehavior": "fill",
-  "rightColumn": 63,
+  "rightColumn": 56,
   "topRow": 31,
   "type": "SWITCH_WIDGET",
   "version": 1,

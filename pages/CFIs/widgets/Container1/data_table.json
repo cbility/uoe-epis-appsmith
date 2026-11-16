@@ -48,6 +48,8 @@
     "projected_start_date",
     "total_funding",
     "clonable",
+    "cfi_created_date",
+    "cfi_submitted_by_employee_id",
     "customColumn3",
     "customColumn4",
     "customColumn1"
@@ -57,14 +59,14 @@
     "step": 62,
     "task": 245
   },
-  "columnUpdatedAt": 1793886842583,
+  "columnUpdatedAt": 1794828255246,
   "columnWidthMap": {
     "building": 211,
     "building_name": 214,
     "cfi_count": 95,
     "cfi_status_name": 117,
     "cfi_submission_date": 162,
-    "cfi_version_number": 196,
+    "cfi_version_number": 161,
     "customColumn1": 85,
     "customColumn3": 73,
     "customColumn4": 78,
@@ -236,6 +238,12 @@
     },
     {
       "key": "primaryColumns.customColumn4.isDisabled"
+    },
+    {
+      "key": "primaryColumns.cfi_created_date.computedValue"
+    },
+    {
+      "key": "primaryColumns.cfi_submitted_by_employee_id.computedValue"
     }
   ],
   "dynamicPropertyPathList": [
@@ -259,6 +267,9 @@
     },
     {
       "key": "primaryColumns.customColumn4.isDisabled"
+    },
+    {
+      "key": "primaryColumns.customColumn3.onClick"
     }
   ],
   "dynamicTriggerPathList": [
@@ -515,6 +526,40 @@
       "verticalAlignment": "CENTER",
       "width": 150
     },
+    "cfi_created_date": {
+      "alias": "cfi_created_date",
+      "allowCellWrapping": false,
+      "allowSameOptionsInNewRow": true,
+      "cellBackground": "",
+      "columnType": "text",
+      "computedValue": "{{(() => { const tableData = data_table.processedTableData || []; return tableData.length > 0 ? tableData.map((currentRow, currentIndex) => (currentRow[\"cfi_created_date\"])) : cfi_created_date })()}}",
+      "currencyCode": "USD",
+      "decimals": 0,
+      "enableFilter": true,
+      "enableSort": true,
+      "fontStyle": "",
+      "horizontalAlignment": "LEFT",
+      "id": "cfi_created_date",
+      "index": 25,
+      "isCellEditable": false,
+      "isCellVisible": true,
+      "isDerived": false,
+      "isDisabled": false,
+      "isDiscardVisible": true,
+      "isEditable": false,
+      "isSaveVisible": true,
+      "isVisible": false,
+      "label": "cfi_created_date",
+      "notation": "standard",
+      "originalId": "cfi_created_date",
+      "sticky": "",
+      "textColor": "",
+      "textSize": "0.875rem",
+      "thousandSeparator": true,
+      "validation": {},
+      "verticalAlignment": "CENTER",
+      "width": 150
+    },
     "cfi_editable": {
       "alias": "cfi_editable",
       "allowCellWrapping": false,
@@ -687,6 +732,40 @@
       "verticalAlignment": "CENTER",
       "width": 150
     },
+    "cfi_submitted_by_employee_id": {
+      "alias": "cfi_submitted_by_employee_id",
+      "allowCellWrapping": false,
+      "allowSameOptionsInNewRow": true,
+      "cellBackground": "",
+      "columnType": "number",
+      "computedValue": "{{(() => { const tableData = data_table.processedTableData || []; return tableData.length > 0 ? tableData.map((currentRow, currentIndex) => (currentRow[\"cfi_submitted_by_employee_id\"])) : cfi_submitted_by_employee_id })()}}",
+      "currencyCode": "USD",
+      "decimals": 0,
+      "enableFilter": true,
+      "enableSort": true,
+      "fontStyle": "",
+      "horizontalAlignment": "LEFT",
+      "id": "cfi_submitted_by_employee_id",
+      "index": 26,
+      "isCellEditable": false,
+      "isCellVisible": true,
+      "isDerived": false,
+      "isDisabled": false,
+      "isDiscardVisible": true,
+      "isEditable": false,
+      "isSaveVisible": true,
+      "isVisible": false,
+      "label": "cfi_submitted_by_employee_id",
+      "notation": "standard",
+      "originalId": "cfi_submitted_by_employee_id",
+      "sticky": "",
+      "textColor": "",
+      "textSize": "0.875rem",
+      "thousandSeparator": true,
+      "validation": {},
+      "verticalAlignment": "CENTER",
+      "width": 150
+    },
     "cfi_version_number": {
       "alias": "cfi_version_number",
       "allowCellWrapping": false,
@@ -709,8 +788,8 @@
       "isDiscardVisible": true,
       "isEditable": false,
       "isSaveVisible": true,
-      "isVisible": false,
-      "label": "cfi_version_number",
+      "isVisible": true,
+      "label": "Version Number",
       "notation": "standard",
       "originalId": "cfi_version_number",
       "sticky": "",
@@ -859,7 +938,7 @@
       "labelColor": "#FFFFFF",
       "menuColor": "{{data_table.processedTableData.map((currentRow, currentIndex) => ( (appsmith.theme.colors.primaryColor)))}}",
       "notation": "standard",
-      "onClick": "{{storeValue('cfi', currentRow).then(() => {\n  navigateTo('CFI Details', {}, 'SAME_WINDOW');\n});}}",
+      "onClick": "{{storeValue('cfi', {cfi_no: currentRow.cfi_no, cfi_status_name: currentRow.cfi_status_name, cfi_version_number: currentRow.cfi_version_number, cfi_submission_date: currentRow.cfi_submission_date, cfi_approved_date: currentRow.cfi_approved_date, risk_status: currentRow.risk_status, building: currentRow.building, cfi_submitted_by_employee_id: currentRow.cfi_submitted_by_employee_id, project_id: currentRow.project_id }, ).then(() => {\n\tnavigateTo('CFI Details', {}, 'SAME_WINDOW');\n});}}",
       "originalId": "customColumn3",
       "sticky": "right",
       "textSize": "0.875rem",
@@ -899,7 +978,7 @@
       "labelColor": "#FFFFFF",
       "menuColor": "{{data_table.processedTableData.map((currentRow, currentIndex) => ( (appsmith.theme.colors.primaryColor)))}}",
       "notation": "standard",
-      "onClick": "{{showModal(Modal_Clone.name)}}",
+      "onClick": "{{ops.checkCFICloneable().then(() => showModal(Modal_Clone.name))}}",
       "originalId": "customColumn4",
       "sticky": "right",
       "textSize": "0.875rem",

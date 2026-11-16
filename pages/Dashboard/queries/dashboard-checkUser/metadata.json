@@ -1,17 +1,15 @@
 {
-  "gitSyncId": "67c03eeefc7f3f760ef8b27d_2863d5d0-34de-4a81-a774-c1efece4d831",
-  "id": "Dashboard_dashboard.myFun1",
+  "gitSyncId": "6a60d6b58645f77de1f5ec75_da6edd33-8dd6-4461-a262-34990ab6d350",
+  "id": "Dashboard_dashboard.checkUser",
   "pluginId": "js-plugin",
   "pluginType": "JS",
   "unpublishedAction": {
     "actionConfiguration": {
       "encodeParamsToggle": true,
-      "isAsync": false,
       "jsArguments": [],
       "paginationType": "NONE",
       "timeoutInMillisecond": 10000
     },
-    "clientSideExecution": true,
     "collectionId": "Dashboard_dashboard",
     "confirmBeforeExecute": false,
     "datasource": {
@@ -24,10 +22,10 @@
         "key": "body"
       }
     ],
-    "fullyQualifiedName": "dashboard.myFun1",
-    "name": "myFun1",
+    "fullyQualifiedName": "dashboard.checkUser",
+    "name": "checkUser",
     "pageId": "Dashboard",
-    "runBehaviour": "MANUAL",
-    "userSetOnLoad": false
+    "runBehaviour": "ON_PAGE_LOAD",
+    "userSetOnLoad": true
   }
 }

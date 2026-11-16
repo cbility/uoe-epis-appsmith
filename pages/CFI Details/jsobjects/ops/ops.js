@@ -4,13 +4,13 @@ export default {
 			[
 				Select_CFI.run(),
 				Select_Project.run(),
-				Select_AppPages.run()
+				Select_AppPages.run(),
+				Descriptions_CFI.run(),
+				Descriptions_ProjectsView.run()
 			]
 		);
 		await Promise.all(
 			[
-				Descriptions_CFI.run(),
-				Descriptions_ProjectsView.run(),
 				Options_Employee.run(),
 				Options_NetworkArea.run(),
 				Options_Priority.run(),
@@ -80,10 +80,15 @@ export default {
 			await Supersede_CFI.run({cfi_status_name: "2. Submitted/In Review"});
 			await Submit_CFI.run();
 			await this.reselectCFI();
-			await Email_LineManager.run();
+			if (user.details.line_manager_email) {
+				await Email_LineManager.run();
+				showAlert("CFI successfully submitted for review. An email has been sent to " + user.details.line_manager_email, "success");
+			} else {
+				showAlert("CFI successfully submitted for review. No email has been sent as your EPIS profile does not have a line manager configured.", "success");
+			}
 			await COMMIT.run();
 			closeModal(Modal_Submit.name);
-			showAlert("CFI successfully submitted for review. An email has been sent to " + user.details.line_manager_email, "success");
+
 		} catch (err) {
 			showAlert("Error while submitting CFI: " + err.message + ". Rolling back...", "error");
 			await ROLLBACK.run();
@@ -106,8 +111,8 @@ export default {
 			}
 		}
 		for (const teamMember of Table_ProjectTeam.tableData) {
-			if (teamMember.employee_id != null) {
-				showAlert("All project team roles must have a person assigned.", "error")
+			if (teamMember.employee_id == null) {
+				showAlert("All project team roles must have a team member assigned.", "error")
 				return false;
 			}
 		}
