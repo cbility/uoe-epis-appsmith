@@ -938,7 +938,7 @@
       "labelColor": "#FFFFFF",
       "menuColor": "{{data_table.processedTableData.map((currentRow, currentIndex) => ( (appsmith.theme.colors.primaryColor)))}}",
       "notation": "standard",
-      "onClick": "{{storeValue('cfi', {cfi_no: currentRow.cfi_no, cfi_status_name: currentRow.cfi_status_name, cfi_version_number: currentRow.cfi_version_number, cfi_submission_date: currentRow.cfi_submission_date, cfi_approved_date: currentRow.cfi_approved_date, risk_status: currentRow.risk_status, building: currentRow.building, cfi_submitted_by_employee_id: currentRow.cfi_submitted_by_employee_id, project_id: currentRow.project_id }, ).then(() => {\n\tnavigateTo('CFI Details', {}, 'SAME_WINDOW');\n});}}",
+      "onClick": "{{storeValue('cfi', data_table.triggeredRow, ).then(() => {\n\tnavigateTo('CFI Details', {}, 'SAME_WINDOW');\n});}}",
       "originalId": "customColumn3",
       "sticky": "right",
       "textSize": "0.875rem",
