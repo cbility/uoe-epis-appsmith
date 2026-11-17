@@ -42,7 +42,6 @@
     "project",
     "project_onsite_date",
     "project_completion_date",
-    "customColumn3",
     "customColumn2",
     "cfi_count",
     "customColumn1"
@@ -52,7 +51,7 @@
     "step": 62,
     "task": 245
   },
-  "columnUpdatedAt": 1794934423918,
+  "columnUpdatedAt": 1794935452757,
   "columnWidthMap": {
     "cfi_count": 95,
     "customColumn1": 84,
@@ -200,15 +199,6 @@
     },
     {
       "key": "primaryColumns.customColumn2.isDisabled"
-    },
-    {
-      "key": "primaryColumns.customColumn3.boxShadow"
-    },
-    {
-      "key": "primaryColumns.customColumn3.borderRadius"
-    },
-    {
-      "key": "primaryColumns.customColumn3.menuColor"
     },
     {
       "key": "primaryColumns.project_onsite_date.computedValue"
@@ -442,46 +432,6 @@
       "notation": "standard",
       "onClick": "{{showModal(Modal_Migrate.name);}}",
       "originalId": "customColumn2",
-      "sticky": "right",
-      "textSize": "0.875rem",
-      "thousandSeparator": true,
-      "validation": {},
-      "verticalAlignment": "CENTER",
-      "width": 150
-    },
-    "customColumn3": {
-      "alias": "Complete",
-      "allowCellWrapping": false,
-      "allowSameOptionsInNewRow": true,
-      "borderRadius": "{{data_table.processedTableData.map((currentRow, currentIndex) => ( (appsmith.theme.borderRadius.appBorderRadius)))}}",
-      "boxShadow": "{{data_table.processedTableData.map((currentRow, currentIndex) => ( \"none\"))}}",
-      "buttonColor": "#154734",
-      "buttonStyle": "rgb(3, 179, 101)",
-      "buttonVariant": "PRIMARY",
-      "columnType": "iconButton",
-      "computedValue": "",
-      "currencyCode": "USD",
-      "customAlias": "",
-      "decimals": 0,
-      "enableFilter": true,
-      "enableSort": true,
-      "horizontalAlignment": "LEFT",
-      "iconName": "tick-circle",
-      "id": "customColumn3",
-      "index": 10,
-      "isCellEditable": false,
-      "isCellVisible": true,
-      "isDerived": true,
-      "isDisabled": false,
-      "isDiscardVisible": true,
-      "isEditable": false,
-      "isSaveVisible": true,
-      "isVisible": true,
-      "label": "Complete",
-      "labelColor": "#FFFFFF",
-      "menuColor": "{{data_table.processedTableData.map((currentRow, currentIndex) => ( (appsmith.theme.colors.primaryColor)))}}",
-      "notation": "standard",
-      "originalId": "customColumn3",
       "sticky": "right",
       "textSize": "0.875rem",
       "thousandSeparator": true,
