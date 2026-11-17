@@ -654,7 +654,7 @@
           "isRequired": "{{((sourceData, formData, fieldState) => (formData.is_internal))(update_form.sourceData, update_form.formData, update_form.fieldState)}}",
           "isSpellCheck": false,
           "isVisible": true,
-          "label": "Internal Project Code",
+          "label": "Project Code",
           "labelTextSize": "0.875rem",
           "originalIdentifier": "project_code",
           "position": 3,
