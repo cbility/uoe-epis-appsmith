@@ -1,0 +1,13 @@
+insert into projects.cfi_approvals
+(
+	approver_employee_id,
+	cfi_no,
+	approval_date,
+	commentary
+)
+values(
+	-1, 
+	{{appsmith.store.cfi.cfi_no}}, 
+	CURRENT_TIMESTAMP, 
+	'Automatic approval.'
+);

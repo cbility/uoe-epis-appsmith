@@ -5,7 +5,7 @@
   "pluginType": "DB",
   "unpublishedAction": {
     "actionConfiguration": {
-      "body": "SELECT * FROM projects.cfi where project_id = {{appsmith.store.cfi.project_id}} and cfi_status_name = '3. Approved'",
+      "body": "SELECT * FROM projects.cfi_view where project_id = {{appsmith.store.cfi.project_id}} and cfi_status_name = '3. Approved'",
       "encodeParamsToggle": true,
       "paginationType": "NONE",
       "pluginSpecifiedTemplates": [
