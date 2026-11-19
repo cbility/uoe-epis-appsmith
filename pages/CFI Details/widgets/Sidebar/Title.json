@@ -1,7 +1,7 @@
 {
   "animateLoading": true,
   "borderRadius": "{{appsmith.theme.borderRadius.appBorderRadius}}",
-  "bottomRow": 14,
+  "bottomRow": 17,
   "dynamicBindingPathList": [
     {
       "key": "truncateButtonColor"
@@ -30,7 +30,7 @@
   "mobileRightColumn": 34,
   "mobileTopRow": 4,
   "needsErrorInfo": false,
-  "originalBottomRow": 14,
+  "originalBottomRow": 24,
   "originalTopRow": 1,
   "overflow": "NONE",
   "parentColumnSpace": 4.0732421875,
@@ -38,7 +38,7 @@
   "parentRowSpace": 10,
   "renderMode": "CANVAS",
   "responsiveBehavior": "fill",
-  "rightColumn": 55,
+  "rightColumn": 64,
   "shouldTruncate": false,
   "text": "Energy\nProjects\nInformation\nSystem",
   "textAlign": "LEFT",

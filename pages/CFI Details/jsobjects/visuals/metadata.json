@@ -1,0 +1,16 @@
+{
+  "gitSyncId": "6a60d6b58645f77de1f5ec75_62ca939c-b1b4-4aed-adf9-278ee9f4a4d5",
+  "id": "CFI Details_visuals",
+  "unpublishedCollection": {
+    "name": "visuals",
+    "pageId": "CFI Details",
+    "pluginId": "js-plugin",
+    "pluginType": "JS",
+    "variables": [
+      {
+        "name": "shareButton",
+        "value": "\"share\""
+      }
+    ]
+  }
+}

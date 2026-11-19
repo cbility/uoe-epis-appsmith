@@ -58,16 +58,16 @@
     "total_funding",
     "clonable",
     "cfi_created_date",
-    "project",
     "total_cost",
     "expected_lifetime_cost_savings",
     "expected_lifetime_ghg_savings",
     "simple_payback_period",
     "simple_marginal_abatement_cost",
     "approximate_annual_avoided_cost",
-    "approximate_annual_avoided_ghg"
+    "approximate_annual_avoided_ghg",
+    "project"
   ],
-  "columnUpdatedAt": 1795087953883,
+  "columnUpdatedAt": 1795091122377,
   "columnWidthMap": {
     "building": 230,
     "cfi_approved_date": 203,
@@ -179,9 +179,6 @@
       "key": "primaryColumns.cfi_created_date.computedValue"
     },
     {
-      "key": "primaryColumns.project.computedValue"
-    },
-    {
       "key": "primaryColumns.total_cost.computedValue"
     },
     {
@@ -201,6 +198,9 @@
     },
     {
       "key": "primaryColumns.approximate_annual_avoided_ghg.computedValue"
+    },
+    {
+      "key": "primaryColumns.project.computedValue"
     }
   ],
   "dynamicPropertyPathList": [
@@ -1026,7 +1026,7 @@
       "fontStyle": "",
       "horizontalAlignment": "LEFT",
       "id": "project",
-      "index": 18,
+      "index": 33,
       "isCellEditable": false,
       "isCellVisible": true,
       "isDerived": false,
@@ -1034,7 +1034,7 @@
       "isDiscardVisible": true,
       "isEditable": false,
       "isSaveVisible": true,
-      "isVisible": false,
+      "isVisible": true,
       "label": "project",
       "notation": "standard",
       "originalId": "project",

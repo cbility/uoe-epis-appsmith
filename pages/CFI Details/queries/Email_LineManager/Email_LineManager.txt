@@ -27,7 +27,7 @@
         <p>Please review and either approve or decline the CFI using the link below:</p>
 
         <p>
-            <a href="{{appsmith.URL.fullPath.split("/app/")[0]}}/app/energy-projects/cfi-redirect-6ae9fcab100e1972801edf10?cfi_no={{appsmith.store.cfi.cfi_no}}" class="button">
+            <a href="{{appsmith.URL.fullPath.split("/app/")[0]}}/app/energy-projects/cfi-redirect?cfi_no={{appsmith.store.cfi.cfi_no}}" class="button">
                 Review CFI
             </a>
         </p>
