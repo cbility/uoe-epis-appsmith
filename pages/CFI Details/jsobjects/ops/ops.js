@@ -128,11 +128,11 @@ export default {
 				console.log("Payback period changed from " + previousApprovedCFI.simple_payback_period + " to " + currentCFI.simple_payback_period);
 				return false;
 			}
-			// if there is not funding now and was not before leave the funding change at its initial value of 0
+			// if there is not payback now and was not before leave the payback change at its initial value of 0
 		} else {
-			paybackChange = currentCFI.simple_payback_period - previousApprovedCFI.simple_payback_period;
+			paybackChange = (currentCFI.simple_payback_period - previousApprovedCFI.simple_payback_period)/previousApprovedCFI.simple_payback_period;
 		}
-		if (paybackChange > 0) {
+		if (paybackChange > 0.1) {
 			console.log("Payback changed by " + paybackChange + " years.");
 			return false;
 		}
