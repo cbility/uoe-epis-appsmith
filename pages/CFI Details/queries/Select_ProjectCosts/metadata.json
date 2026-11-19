@@ -29,7 +29,7 @@
     ],
     "name": "Select_ProjectCosts",
     "pageId": "CFI Details",
-    "runBehaviour": "MANUAL",
+    "runBehaviour": "AUTOMATIC",
     "userSetOnLoad": true
   }
 }

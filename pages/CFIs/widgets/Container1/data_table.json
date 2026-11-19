@@ -54,6 +54,7 @@
     "expected_lifetime_cost_savings",
     "expected_lifetime_ghg_savings",
     "simple_payback_period",
+    "simple_marginal_abatement_cost",
     "customColumn3",
     "customColumn4",
     "customColumn1"
@@ -63,7 +64,7 @@
     "step": 62,
     "task": 245
   },
-  "columnUpdatedAt": 1795079693830,
+  "columnUpdatedAt": 1795085687235,
   "columnWidthMap": {
     "building": 211,
     "building_name": 214,
@@ -260,6 +261,9 @@
     },
     {
       "key": "primaryColumns.simple_payback_period.computedValue"
+    },
+    {
+      "key": "primaryColumns.simple_marginal_abatement_cost.computedValue"
     }
   ],
   "dynamicPropertyPathList": [
@@ -1456,6 +1460,40 @@
       "label": "Risk Status",
       "notation": "standard",
       "originalId": "risk_status",
+      "sticky": "",
+      "textColor": "",
+      "textSize": "0.875rem",
+      "thousandSeparator": true,
+      "validation": {},
+      "verticalAlignment": "CENTER",
+      "width": 150
+    },
+    "simple_marginal_abatement_cost": {
+      "alias": "simple_marginal_abatement_cost",
+      "allowCellWrapping": false,
+      "allowSameOptionsInNewRow": true,
+      "cellBackground": "",
+      "columnType": "text",
+      "computedValue": "{{(() => { const tableData = data_table.processedTableData || []; return tableData.length > 0 ? tableData.map((currentRow, currentIndex) => (currentRow[\"simple_marginal_abatement_cost\"])) : simple_marginal_abatement_cost })()}}",
+      "currencyCode": "USD",
+      "decimals": 0,
+      "enableFilter": true,
+      "enableSort": true,
+      "fontStyle": "",
+      "horizontalAlignment": "LEFT",
+      "id": "simple_marginal_abatement_cost",
+      "index": 31,
+      "isCellEditable": false,
+      "isCellVisible": true,
+      "isDerived": false,
+      "isDisabled": false,
+      "isDiscardVisible": true,
+      "isEditable": false,
+      "isSaveVisible": true,
+      "isVisible": true,
+      "label": "simple_marginal_abatement_cost",
+      "notation": "standard",
+      "originalId": "simple_marginal_abatement_cost",
       "sticky": "",
       "textColor": "",
       "textSize": "0.875rem",

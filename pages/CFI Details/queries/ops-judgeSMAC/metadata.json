@@ -1,6 +1,6 @@
 {
-  "gitSyncId": "6a60d6b58645f77de1f5ec75_bff5836f-25ce-46a1-8d9b-dddf820b4a11",
-  "id": "CFI Details_ops.calculatePaybackPeriod",
+  "gitSyncId": "6a60d6b58645f77de1f5ec75_cfaf1f45-3a20-4f4a-b1d2-f26f691956fd",
+  "id": "CFI Details_ops.judgeSMAC",
   "pluginId": "js-plugin",
   "pluginType": "JS",
   "unpublishedAction": {
@@ -8,10 +8,7 @@
       "encodeParamsToggle": true,
       "jsArguments": [
         {
-          "name": "total_cost"
-        },
-        {
-          "name": "total_annual_cost_savings"
+          "name": "smac"
         }
       ],
       "paginationType": "NONE",
@@ -29,8 +26,8 @@
         "key": "body"
       }
     ],
-    "fullyQualifiedName": "ops.calculatePaybackPeriod",
-    "name": "calculatePaybackPeriod",
+    "fullyQualifiedName": "ops.judgeSMAC",
+    "name": "judgeSMAC",
     "pageId": "CFI Details",
     "runBehaviour": "MANUAL",
     "userSetOnLoad": false

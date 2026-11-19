@@ -29,14 +29,13 @@ export default {
 		);
 	},
 	aggregateProjectMetrics() {
-		const projectData = Table_ProjectWork.tableData;
-		const totalCostValue = _.sum(projectData?.map(row => row.total_cost))
-		const totalCost = totalCostValue.toLocaleString("en-GB", {minimumFractionDigits:2, maximumFractionDigits:2});
-		const approxAnnualAvoidedGhg = _.sum(projectData?.map(row => row.approximate_annual_avoided_ghg)).toLocaleString("en-GB", {minimumFractionDigits:2, maximumFractionDigits:2});
-		const approxAnnualAvoidedCostsValue =_.sum(projectData?.map(row => row.approximate_annual_avoided_cost));
-		const approxAnnualAvoidedCosts = approxAnnualAvoidedCostsValue.toLocaleString("en-GB", {minimumFractionDigits:2, maximumFractionDigits:2});
-		const totalPayback = this.calculatePaybackPeriod(totalCostValue, approxAnnualAvoidedCostsValue);
-		return {totalCost, approxAnnualAvoidedGhg, approxAnnualAvoidedCosts, totalPayback};
+		const data = appsmith.store.cfi;
+		const totalCost = data.total_cost.toLocaleString("en-GB", {minimumFractionDigits:2, maximumFractionDigits:2});
+		const approxAnnualAvoidedGhg = data.approximate_annual_avoided_ghg.toLocaleString("en-GB", {minimumFractionDigits:2, maximumFractionDigits:2});
+		const approxAnnualAvoidedCosts = data.approximate_annual_avoided_cost.toLocaleString("en-GB", {minimumFractionDigits:2, maximumFractionDigits:2});
+		const totalPayback = this.judgePaybackPeriod(data.simple_payback_period);
+		const totalMAC = this.judgeSMAC(data.simple_marginal_abatement_cost);
+		return {totalCost, approxAnnualAvoidedGhg, approxAnnualAvoidedCosts, totalPayback, totalMAC};
 	},
 	async reselectCFI() {
 		const new_cfi = await Reselect_CFI.run();
@@ -241,9 +240,8 @@ export default {
 		// if we made it here then all funding and costs match, or all alerts have been displayed
 		return true;
 	},
-	calculatePaybackPeriod(total_cost, total_annual_cost_savings) {
-		if (!total_annual_cost_savings) return null;
-		const payback_period = total_cost / total_annual_cost_savings;
+	judgePaybackPeriod(payback_period) {
+		if (payback_period == null) return "-";
 		const too_high_limit = 10;
 		const good_limit = 7;
 		let emoji;
@@ -258,6 +256,23 @@ export default {
 				emoji = "⚠";
 		}
 		return `${emoji} ${payback_period.toLocaleString("en-GB", { maximumFractionDigits: 1, minimumFractionDigits: 1 })} years`;
+	},
+	judgeSMAC(smac) {
+		if (smac == null) return "-";
+		const too_high_limit = 600;
+		const good_limit = 400;
+		let emoji;
+		switch (true) {
+			case (smac >= too_high_limit):
+				emoji = "❌";
+				break;
+			case (smac < good_limit):
+				emoji = "✅";
+				break;
+			default:
+				emoji = "⚠";
+		}
+		return `${emoji} £${smac.toLocaleString("en-GB", { maximumFractionDigits: 1, minimumFractionDigits: 1 })}/TCO2e`;
 	},
 	async updateCFI() {
 		if (!appsmith.store.cfi.cfi_editable) {

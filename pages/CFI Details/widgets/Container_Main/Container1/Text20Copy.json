@@ -40,7 +40,7 @@
   "responsiveBehavior": "fill",
   "rightColumn": 61,
   "shouldTruncate": false,
-  "text": "Total Project CapEx: £{{ops.aggregateProjectMetrics.data.totalCost}} | Approximate Annual Avoided Costs: £{{ops.aggregateProjectMetrics.data.approxAnnualAvoidedCosts}} | Approximate Annual Avoided GHG: {{ops.aggregateProjectMetrics.data.approxAnnualAvoidedGhg}} tons | Simple Payback: {{ops.aggregateProjectMetrics.data.totalPayback}}",
+  "text": "Total Project CapEx: £{{ops.aggregateProjectMetrics.data.totalCost}} | Approximate Annual Avoided Costs: £{{ops.aggregateProjectMetrics.data.approxAnnualAvoidedCosts}} | Approximate Annual Avoided GHG: {{ops.aggregateProjectMetrics.data.approxAnnualAvoidedGhg}} tons | Simple Payback: {{ops.aggregateProjectMetrics.data.totalPayback}} | SMAC: {{ops.aggregateProjectMetrics.data.totalMAC}}",
   "textAlign": "RIGHT",
   "textColor": "#231F20",
   "topRow": 0,
