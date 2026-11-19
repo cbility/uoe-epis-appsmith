@@ -25,7 +25,7 @@
     "dynamicBindingPathList": [],
     "name": "Options_NetworkArea",
     "pageId": "CFI Details",
-    "runBehaviour": "ON_PAGE_LOAD",
+    "runBehaviour": "MANUAL",
     "userSetOnLoad": true
   }
 }

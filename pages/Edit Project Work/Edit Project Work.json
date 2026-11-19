@@ -28,6 +28,7 @@
       }
     ],
     "name": "Edit Project Work",
-    "slug": "edit-project-work"
+    "slug": "edit-project-work",
+    "uniqueSlug": "edit-project-work"
   }
 }

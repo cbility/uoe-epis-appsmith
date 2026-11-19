@@ -1,0 +1,16 @@
+{
+  "gitSyncId": "6a60d6b58645f77de1f5ec75_eb1cfe8a-5d25-4e5a-82e3-eadf0a1378fe",
+  "id": "Edit People_ops",
+  "unpublishedCollection": {
+    "name": "ops",
+    "pageId": "Edit People",
+    "pluginId": "js-plugin",
+    "pluginType": "JS",
+    "variables": [
+      {
+        "name": "legacy_projects_filtered_out",
+        "value": "false"
+      }
+    ]
+  }
+}

@@ -28,6 +28,7 @@
       }
     ],
     "name": "Add Project Budget",
-    "slug": "add-project-budget"
+    "slug": "add-project-budget",
+    "uniqueSlug": "add-project-budget"
   }
 }

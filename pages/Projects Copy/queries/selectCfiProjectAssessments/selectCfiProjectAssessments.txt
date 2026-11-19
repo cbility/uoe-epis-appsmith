@@ -1,3 +1,0 @@
-SELECT * FROM projects.projectassessment a
-WHERE a.projectworkid = ANY({{projects.currentCfi.projectWork.map(work => work.projectworkid)}})
-ORDER BY a.projectworkid;

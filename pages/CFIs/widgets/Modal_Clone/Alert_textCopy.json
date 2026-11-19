@@ -1,6 +1,6 @@
 {
   "borderRadius": "0px",
-  "bottomRow": 5,
+  "bottomRow": 4,
   "boxShadow": "none",
   "dynamicBindingPathList": [],
   "dynamicHeight": "FIXED",
@@ -25,7 +25,7 @@
   "text": "Clone CFI",
   "textAlign": "LEFT",
   "textColor": "#231F20",
-  "topRow": 1,
+  "topRow": 0,
   "type": "TEXT_WIDGET",
   "version": 1,
   "widgetId": "hlarhun2u7",

@@ -1,6 +1,0 @@
-UPDATE projects.internaldetails SET
-		"internalstatusname" = '{{table_cfis.updatedRow.internalstatusname}}',
-    "internalriskstatusname" = '{{table_cfis.updatedRow.internalriskstatusname}}',
-		"internalriskdescription" = '{{table_cfis.updatedRow.internalriskdescription}}',
-		"internalprojectmanager" = '{{table_cfis.updatedRow.internalprojectmanager}}'
-WHERE "internaldetailsid" = {{table_cfis.updatedRow.internaldetailsid}};

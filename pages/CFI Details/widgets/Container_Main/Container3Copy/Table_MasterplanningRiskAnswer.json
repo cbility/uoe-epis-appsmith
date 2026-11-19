@@ -140,6 +140,9 @@
     },
     {
       "key": "primaryColumns.EditActions1.onSave"
+    },
+    {
+      "key": "primaryColumns.commentary.validation.isColumnEditableCellRequired"
     }
   ],
   "dynamicTriggerPathList": [
@@ -273,7 +276,9 @@
       "sticky": "",
       "textSize": "0.875rem",
       "thousandSeparator": true,
-      "validation": {},
+      "validation": {
+        "isColumnEditableCellRequired": ""
+      },
       "verticalAlignment": "CENTER",
       "width": 150
     },

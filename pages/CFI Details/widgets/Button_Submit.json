@@ -51,7 +51,7 @@
   "mobileRightColumn": 34,
   "mobileTopRow": 94,
   "needsErrorInfo": false,
-  "onClick": "{{ops.checkNoUnsavedChanges() && \nawait ops.checkFundingMismatchCheck() &&\nshowModal(Modal_Submit.name)}}",
+  "onClick": "{{ops.checkNoUnsavedChanges() && \nawait ops.checkFundingMismatchCheck() &&\nops.checkQuestionAnswers()\n&&\nshowModal(Modal_Submit.name)}}",
   "originalBottomRow": 96,
   "originalTopRow": 92,
   "parentColumnSpace": 24.5625,

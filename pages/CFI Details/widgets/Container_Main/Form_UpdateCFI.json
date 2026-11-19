@@ -5,7 +5,7 @@
   "borderColor": "#fff",
   "borderRadius": "{{appsmith.theme.borderRadius.appBorderRadius}}",
   "borderWidth": "0",
-  "bottomRow": 120,
+  "bottomRow": 129,
   "bottomRowBeforeCollapse": 90,
   "boxShadow": "{{appsmith.theme.boxShadow.appBoxShadow}}",
   "childStylesheet": {
@@ -378,6 +378,12 @@
     },
     {
       "key": "schema.__root_schema__.children.m_and_v_plan_employee_id.options"
+    },
+    {
+      "key": "schema.__root_schema__.children.revision_notes.tooltip"
+    },
+    {
+      "key": "schema.__root_schema__.children.m_and_v_plan_employee_id.isDisabled"
     }
   ],
   "dynamicHeight": "FIXED",
@@ -480,6 +486,9 @@
     },
     {
       "key": "schema.__root_schema__.children.projected_start_date.defaultValue"
+    },
+    {
+      "key": "schema.__root_schema__.children.m_and_v_plan_employee_id.isDisabled"
     }
   ],
   "dynamicTriggerPathList": [
@@ -754,7 +763,7 @@
           "fieldType": "Select",
           "identifier": "m_and_v_plan_employee_id",
           "isCustomField": false,
-          "isDisabled": false,
+          "isDisabled": "{{((sourceData, formData, fieldState) => (!appsmith.store.cfi.cfi_editable))(Form_UpdateCFI.sourceData, Form_UpdateCFI.formData, Form_UpdateCFI.fieldState)}}",
           "isFilterable": true,
           "isRequired": false,
           "isVisible": true,
@@ -948,7 +957,8 @@
           "label": "Revision Notes",
           "labelTextSize": "0.875rem",
           "originalIdentifier": "revision_notes",
-          "position": 0
+          "position": 0,
+          "tooltip": "{{((sourceData, formData, fieldState) => (descriptions.cfi.revision_notes))(Form_UpdateCFI.sourceData, Form_UpdateCFI.formData, Form_UpdateCFI.fieldState)}}"
         },
         "risk_status": {
           "accentColor": "{{((sourceData, formData, fieldState) => ((appsmith.theme.colors.primaryColor)))(Form_UpdateCFI.sourceData, Form_UpdateCFI.formData, Form_UpdateCFI.fieldState)}}",

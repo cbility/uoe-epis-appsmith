@@ -29,7 +29,7 @@
     ],
     "name": "Select_Programme",
     "pageId": "CFI Details",
-    "runBehaviour": "AUTOMATIC",
-    "userSetOnLoad": false
+    "runBehaviour": "MANUAL",
+    "userSetOnLoad": true
   }
 }

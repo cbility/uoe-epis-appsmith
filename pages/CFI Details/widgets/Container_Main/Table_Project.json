@@ -65,7 +65,7 @@
     "is_legacy": 91,
     "project": 412,
     "project_code": 129,
-    "project_name": 407
+    "project_name": 199
   },
   "customIsLoading": false,
   "customIsLoadingValue": "",
@@ -301,7 +301,7 @@
       "label": "Edit Project",
       "labelColor": "#FFFFFF",
       "notation": "standard",
-      "onClick": "{{navigateTo('Internal Projects', {\n  projectIds: `[${currentRow.project_id}]`\n}, 'SAME_WINDOW');}}",
+      "onClick": "{{navigateTo('Projects', {\n  projectIds: `[${currentRow.project_id}]`\n}, 'SAME_WINDOW');}}",
       "originalId": "customColumn1",
       "sticky": "right",
       "textSize": "0.875rem",

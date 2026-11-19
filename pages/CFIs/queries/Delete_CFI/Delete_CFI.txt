@@ -1,1 +1,79 @@
-delete from projects.cfi where cfi_no = {{data_table.triggeredRow.cfi_no}} cascade;
+WITH
+target_cfi AS (
+    SELECT cfi_no
+    FROM projects.cfi
+    WHERE cfi_no = {{ data_table.triggeredRow.cfi_no }}::bigint
+),
+target_works AS (
+    SELECT w.project_work_id
+    FROM projects.project_work AS w
+    JOIN target_cfi AS c ON c.cfi_no = w.cfi_no
+),
+
+-- Records belonging to project works.
+deleted_budget_contributions AS (
+    DELETE FROM projects.budget_contribution AS b
+    USING target_works AS w
+    WHERE b.project_work_id = w.project_work_id
+    RETURNING b.project_work_id
+),
+deleted_assessments AS (
+    DELETE FROM projects.project_assessment AS a
+    USING target_works AS w
+    WHERE a.project_work_id = w.project_work_id
+    RETURNING a.project_work_id
+),
+
+-- Records belonging directly to the CFI.
+deleted_delivery_team AS (
+    DELETE FROM projects.project_delivery_team AS t
+    USING target_cfi AS c
+    WHERE t.cfi_no = c.cfi_no
+    RETURNING t.cfi_no
+),
+deleted_masterplanning_answers AS (
+    DELETE FROM projects.masterplanning_risk_question_answers AS a
+    USING target_cfi AS c
+    WHERE a.cfi_no = c.cfi_no
+    RETURNING a.cfi_no
+),
+deleted_delivery_answers AS (
+    DELETE FROM projects.delivery_risk_question_answers AS a
+    USING target_cfi AS c
+    WHERE a.cfi_no = c.cfi_no
+    RETURNING a.cfi_no
+),
+deleted_programme AS (
+    -- Confirm this table name.
+    DELETE FROM projects.project_programme AS p
+    USING target_cfi AS c
+    WHERE p.cfi_no = c.cfi_no
+    RETURNING p.cfi_no
+),
+deleted_works AS (
+    DELETE FROM projects.project_work AS w
+    USING target_cfi AS c
+    WHERE w.cfi_no = c.cfi_no
+    RETURNING w.project_work_id
+),
+deleted_cfi AS (
+    DELETE FROM projects.cfi AS c
+    USING target_cfi AS target
+    WHERE c.cfi_no = target.cfi_no
+    RETURNING c.cfi_no
+)
+SELECT
+    (SELECT cfi_no FROM deleted_cfi) AS deleted_cfi_no,
+    (SELECT count(*) FROM deleted_works) AS project_works_deleted,
+    (SELECT count(*) FROM deleted_budget_contributions)
+        AS budget_contributions_deleted,
+    (SELECT count(*) FROM deleted_assessments)
+        AS assessments_deleted,
+    (SELECT count(*) FROM deleted_delivery_team)
+        AS delivery_team_rows_deleted,
+    (SELECT count(*) FROM deleted_masterplanning_answers)
+        AS masterplanning_answers_deleted,
+    (SELECT count(*) FROM deleted_delivery_answers)
+        AS delivery_answers_deleted,
+    (SELECT count(*) FROM deleted_programme)
+        AS programme_rows_deleted;

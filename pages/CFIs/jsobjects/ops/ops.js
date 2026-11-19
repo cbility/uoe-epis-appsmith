@@ -4,47 +4,59 @@ export default {
 		// Manually run this query on page load so that it picks up the defaults from URL parameters
 		await Select_CFIs.run();
 	},
+	async deleteCFI() {
+		try {
+			await Delete_CFI.run();
+			closeModal(Delete_Modal.name);
+			await Select_CFIs.run();
+			showAlert("CFI successfully deleted", "success");
+			Input_Delete.setValue("");
+		} catch (err) {
+			showAlert(err.message, "error");
+			throw err;
+		}
+
+	},
+	async checkCFICloneable() {
+		const draftProjectCFIs = await Select_DraftProjectCFIs.run();
+		if (draftProjectCFIs.length > 0) {
+			showAlert("A draft CFI already exists for " + data_table.triggeredRow.project_text + ". Please edit that CFI instead.", "error");
+			throw new Error("CFI cannot be cloned.");
+		}
+		const laterProjectCFIs = await Select_LaterProjectCFIs.run();
+
+		if (laterProjectCFIs.length === 1) {
+			showAlert("There is a CFI for this project with a later version number than the CFI you are cloning. Please clone the latest CFI instead.", "error");
+			throw new Error("CFI cannot be cloned.");
+		} else if (laterProjectCFIs.length > 0) {
+			showAlert("There are " + laterProjectCFIs.length + " CFIs for this project with later version numbers than the CFI you are cloning. Please clone the latest CFI instead.", "error");
+			throw new Error("CFI cannot be cloned.");
+		}
+	},
+
 	async cloneCFI() {
-		// check if there is an existing draft CFI for this project
+		const sourceCfiNo = data_table.triggeredRow.cfi_no;
+
 		const draftProjectCFIs = await Select_DraftProjectCFIs.run();
 		if (draftProjectCFIs.length > 0) {
 			showAlert("A draft CFI already exists for " + data_table.triggeredRow.project_text + ". Please edit that CFI instead.", "error");
 			return false;
 		}
+		try {
+			const rows = await CloneAll_CFI.run({
+				source_cfi_no: sourceCfiNo
+			});
+			const newCfiNo = rows[0].cfi_no;
+			const newCFIRows = await Reselect_CFI.run({cfi_no: newCfiNo});
+			storeValue("cfi", newCFIRows[0]);
 
-		// get source data to clone
-		const source_cfi_no = data_table.triggeredRow.cfi_no;
-		const [
-			source_cfi,
-			source_project_delivery_team,
-			source_masterplanning_risk_question_answers,
-			source_project_program,
-			source_delivery_risk_question_answers,
-			source_project_work
-		] = await Promise.all([
-			Select_CFI.run({cfi_no: source_cfi_no}),
-			Select_ProjectDeliveryTeam.run({cfi_no: source_cfi_no}),
-			Select_MasterplanningRiskQA.run({cfi_no: source_cfi_no}),
-			Select_ProjectProgramme.run({cfi_no: source_cfi_no}),
-			Select_DeliveryRiskQA.run({cfi_no: source_cfi_no}),
-			Select_ProjectWork.run({cfi_no: source_cfi_no})
-		]);
-		const [
-			source_budget_contribution,
-			source_project_assessment
-		] = await Promise.all([
-			Select_BudgetContribution.run({project_work_ids: source_project_work.map(row => row.project_work_id)}),
-			Select_ProjectAssessment.run({project_work_ids: source_project_work.map(row => row.project_work_id)})
-		]);
-
-		console.log('source_cfi:', source_cfi);
-		console.log('source_project_delivery_team:', source_project_delivery_team);
-		console.log('source_masterplanning_risk_question_answers:', source_masterplanning_risk_question_answers);
-		console.log('source_project_program:', source_project_program);
-		console.log('source_delivery_risk_question_answers:', source_delivery_risk_question_answers);
-		console.log('source_project_work:', source_project_work);
-		console.log('source_budget_contribution:', source_budget_contribution);
-		console.log('source_project_assessment:', source_project_assessment);
+			showAlert("Successfully cloned CFI. Redirecting...", "success");
+			closeModal(Modal_Clone.name);
+			navigateTo("CFI Details");
+		} catch (err) {
+			showAlert("Unable to clone CFI. Error: " + "error");
+			throw err;
+		}
 	}
 
 }

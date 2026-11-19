@@ -1,3 +1,0 @@
-INSERT INTO projects.emissionfactortype (emissionfactortypename, inscope1, inscope2, inscope3)
-VALUES ({{input_newFactorType.text}}, {{select_newScope.selectedOptionValues.includes(1)}}, {{select_newScope.selectedOptionValues.includes(2)}}, {{select_newScope.selectedOptionValues.includes(3)}})
-RETURNING emissionfactortypeid;

@@ -34,42 +34,6 @@
       "isDefault": true
     },
     {
-      "id": "Emission Factors",
-      "isDefault": false
-    },
-    {
-      "id": "Dashboard (Old)",
-      "isDefault": false
-    },
-    {
-      "id": "Energy Costs",
-      "isDefault": false
-    },
-    {
-      "id": "Projects.project",
-      "isDefault": false
-    },
-    {
-      "id": "Projects (old)",
-      "isDefault": false
-    },
-    {
-      "id": "CFIs (old)",
-      "isDefault": false
-    },
-    {
-      "id": "Projects 2025-03-23",
-      "isDefault": false
-    },
-    {
-      "id": "Page1",
-      "isDefault": false
-    },
-    {
-      "id": "Projects Copy",
-      "isDefault": false
-    },
-    {
       "id": "Projects",
       "isDefault": false
     },
@@ -120,8 +84,16 @@
     {
       "id": "Add CFI",
       "isDefault": false
+    },
+    {
+      "id": "Edit People",
+      "isDefault": false
     }
   ],
+  "staticUrlSettings": {
+    "enabled": true,
+    "uniqueSlug": "energy-projects"
+  },
   "unpublishedAppLayout": {
     "type": "FLUID"
   },

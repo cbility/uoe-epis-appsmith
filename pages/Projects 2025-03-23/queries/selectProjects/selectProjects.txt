@@ -1,5 +1,0 @@
-SELECT * FROM projects."projects_view"
-WHERE "internaldescription" ilike '%{{table_projects.searchText || ""}}%'
-ORDER BY "{{table_projects.sortOrder.column || 'projectid'}}" {{table_projects.sortOrder.order || 'ASC'}}
-LIMIT {{table_projects.pageSize}}
-OFFSET {{(table_projects.pageNo - 1) * table_projects.pageSize}};

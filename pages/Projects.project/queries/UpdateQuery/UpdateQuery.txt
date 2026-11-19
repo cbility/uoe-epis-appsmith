@@ -1,8 +1,0 @@
-UPDATE projects."project" SET
-		"internaldescription" = '{{update_form.fieldState.internaldescription.isVisible ? update_form.formData.internaldescription : update_form.sourceData.internaldescription}}',
-		"inception" = '{{update_form.fieldState.inception.isVisible ? update_form.formData.inception : update_form.sourceData.inception}}',
-    "projectcode" = '{{update_form.fieldState.projectcode.isVisible ? update_form.formData.projectcode : update_form.sourceData.projectcode}}',
-		"completiondate" = '{{update_form.fieldState.completiondate.isVisible ? update_form.formData.completiondate : update_form.sourceData.completiondate}}',
-		"myprojectid" = '{{update_form.fieldState.myprojectid.isVisible ? update_form.formData.myprojectid : update_form.sourceData.myprojectid}}',
-		"internalworkschemename" = '{{update_form.fieldState.internalworkschemename.isVisible ? update_form.formData.internalworkschemename : update_form.sourceData.internalworkschemename}}'
-WHERE "projectid" = {{data_table.selectedRow.projectid}};

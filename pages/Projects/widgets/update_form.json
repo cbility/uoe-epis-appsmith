@@ -106,9 +106,6 @@
       "key": "title"
     },
     {
-      "key": "resetButtonStyles.buttonColor"
-    },
-    {
       "key": "resetButtonStyles.borderRadius"
     },
     {
@@ -119,9 +116,6 @@
     },
     {
       "key": "submitButtonStyles.borderRadius"
-    },
-    {
-      "key": "submitButtonStyles.buttonColor"
     },
     {
       "key": "schema.__root_schema__.children.project_id.defaultValue"
@@ -253,9 +247,6 @@
       "key": "schema.__root_schema__.children.energy_project_manager.accentColor"
     },
     {
-      "key": "schema.__root_schema__.children.project_code.isRequired"
-    },
-    {
       "key": "schema.__root_schema__.children.inception_date.isRequired"
     },
     {
@@ -295,16 +286,76 @@
       "key": "schema.__root_schema__.children.energy_risk_description.tooltip"
     },
     {
-      "key": "schema.__root_schema__.children.energy_risk_status.isRequired"
-    },
-    {
       "key": "schema.__root_schema__.children.energy_project_manager.tooltip"
     },
     {
       "key": "schema.__root_schema__.children.project_code.tooltip"
     },
     {
-      "key": "schema.__root_schema__.children.project_code.isDisabled"
+      "key": "schema.__root_schema__.children.project_name.defaultValue"
+    },
+    {
+      "key": "schema.__root_schema__.children.project_name.borderRadius"
+    },
+    {
+      "key": "schema.__root_schema__.children.project_name.accentColor"
+    },
+    {
+      "key": "schema.__root_schema__.children.internal_project_code.defaultValue"
+    },
+    {
+      "key": "schema.__root_schema__.children.internal_project_code.borderRadius"
+    },
+    {
+      "key": "schema.__root_schema__.children.internal_project_code.accentColor"
+    },
+    {
+      "key": "schema.__root_schema__.children.project.defaultValue"
+    },
+    {
+      "key": "schema.__root_schema__.children.project.borderRadius"
+    },
+    {
+      "key": "schema.__root_schema__.children.project.accentColor"
+    },
+    {
+      "key": "schema.__root_schema__.children.project_onsite_date.defaultValue"
+    },
+    {
+      "key": "schema.__root_schema__.children.project_onsite_date.borderRadius"
+    },
+    {
+      "key": "schema.__root_schema__.children.project_onsite_date.accentColor"
+    },
+    {
+      "key": "schema.__root_schema__.children.project_completion_date.defaultValue"
+    },
+    {
+      "key": "schema.__root_schema__.children.project_completion_date.borderRadius"
+    },
+    {
+      "key": "schema.__root_schema__.children.project_completion_date.accentColor"
+    },
+    {
+      "key": "schema.__root_schema__.children.project_onsite_date.tooltip"
+    },
+    {
+      "key": "schema.__root_schema__.children.project_completion_date.tooltip"
+    },
+    {
+      "key": "schema.__root_schema__.children.project_completion_date.isRequired"
+    },
+    {
+      "key": "schema.__root_schema__.children.project_onsite_date.isRequired"
+    },
+    {
+      "key": "schema.__root_schema__.children.is_internal.borderRadius"
+    },
+    {
+      "key": "schema.__root_schema__.children.is_internal.tooltip"
+    },
+    {
+      "key": "schema.__root_schema__.children.energy_project_name.isDisabled"
     }
   ],
   "dynamicHeight": "FIXED",
@@ -325,22 +376,28 @@
       "key": "schema.__root_schema__.children.is_legacy.defaultValue"
     },
     {
-      "key": "schema.__root_schema__.children.project_code.isRequired"
-    },
-    {
       "key": "schema.__root_schema__.children.inception_date.isRequired"
     },
     {
       "key": "schema.__root_schema__.children.inception_date.maxDate"
     },
     {
-      "key": "schema.__root_schema__.children.energy_risk_status.isRequired"
-    },
-    {
       "key": "onSubmit"
     },
     {
-      "key": "schema.__root_schema__.children.project_code.isDisabled"
+      "key": "sourceData"
+    },
+    {
+      "key": "schema.__root_schema__.children.inception_date.defaultValue"
+    },
+    {
+      "key": "schema.__root_schema__.children.project_completion_date.isRequired"
+    },
+    {
+      "key": "schema.__root_schema__.children.project_onsite_date.isRequired"
+    },
+    {
+      "key": "schema.__root_schema__.children.energy_project_name.isDisabled"
     }
   ],
   "dynamicTriggerPathList": [
@@ -370,16 +427,16 @@
   "resetButtonStyles": {
     "borderRadius": "{{appsmith.theme.borderRadius.appBorderRadius}}",
     "boxShadow": "none",
-    "buttonColor": "{{appsmith.theme.colors.primaryColor}}",
+    "buttonColor": "#041e42",
     "buttonVariant": "SECONDARY"
   },
   "rightColumn": 64,
   "schema": {
     "__root_schema__": {
       "accessor": "__root_schema__",
-      "borderRadius": "{{appsmith.theme.borderRadius.appBorderRadius}}",
+      "borderRadius": "{{((sourceData, formData, fieldState) => ((appsmith.theme.borderRadius.appBorderRadius)))(update_form.sourceData, update_form.formData, update_form.fieldState)}}",
       "boxShadow": "none",
-      "cellBorderRadius": "{{appsmith.theme.borderRadius.appBorderRadius}}",
+      "cellBorderRadius": "{{((sourceData, formData, fieldState) => ((appsmith.theme.borderRadius.appBorderRadius)))(update_form.sourceData, update_form.formData, update_form.fieldState)}}",
       "cellBoxShadow": "none",
       "children": {
         "additional_information": {
@@ -402,7 +459,7 @@
           "labelTextSize": "0.875rem",
           "originalIdentifier": "additional_information",
           "position": 9,
-          "sourceData": ""
+          "sourceData": "Not progressed for time being - Control arrangement modelling prioritised."
         },
         "energy_project_manager": {
           "accentColor": "{{((sourceData, formData, fieldState) => ((appsmith.theme.colors.primaryColor)))(update_form.sourceData, update_form.formData, update_form.fieldState)}}",
@@ -424,6 +481,7 @@
           "labelTextSize": "0.875rem",
           "originalIdentifier": "energy_project_manager",
           "position": 14,
+          "sourceData": "Peter Hodgson",
           "tooltip": "{{((sourceData, formData, fieldState) => (descriptions.projects_view.energy_project_manager))(update_form.sourceData, update_form.formData, update_form.fieldState)}}"
         },
         "energy_project_name": {
@@ -438,7 +496,7 @@
           "iconAlign": "left",
           "identifier": "energy_project_name",
           "isCustomField": false,
-          "isDisabled": false,
+          "isDisabled": "{{((sourceData, formData, fieldState) => (!sourceData.is_internal))(update_form.sourceData, update_form.formData, update_form.fieldState)}}",
           "isRequired": true,
           "isSpellCheck": false,
           "isVisible": true,
@@ -446,7 +504,7 @@
           "labelTextSize": "0.875rem",
           "originalIdentifier": "energy_project_name",
           "position": 4,
-          "sourceData": "Easter Bush Campus Utilities Networks Expansion Phase 1A",
+          "sourceData": "Kings Building DH Network - Hysopt - SE Mini Cooling Network Study for Heat recovery Heat Pumps",
           "tooltip": "{{((sourceData, formData, fieldState) => (descriptions.projects_view.energy_project_name))(update_form.sourceData, update_form.formData, update_form.fieldState)}}"
         },
         "energy_risk_description": {
@@ -465,10 +523,11 @@
           "isRequired": false,
           "isSpellCheck": false,
           "isVisible": true,
-          "label": "Energy Risk Description",
+          "label": "Current Risk Description",
           "labelTextSize": "0.875rem",
           "originalIdentifier": "energy_risk_description",
           "position": 13,
+          "sourceData": "",
           "tooltip": "{{((sourceData, formData, fieldState) => (descriptions.projects_view.energy_risk_status))(update_form.sourceData, update_form.formData, update_form.fieldState)}}"
         },
         "energy_risk_status": {
@@ -484,14 +543,15 @@
           "isCustomField": false,
           "isDisabled": false,
           "isFilterable": false,
-          "isRequired": "{{((sourceData, formData, fieldState) => (!formData.is_legacy))(update_form.sourceData, update_form.formData, update_form.fieldState)}}",
+          "isRequired": true,
           "isVisible": true,
-          "label": "Energy Risk Status",
+          "label": "Current Project Risk",
           "labelTextSize": "0.875rem",
           "options": "{{options.internalProjectRiskStatus}}",
           "originalIdentifier": "energy_risk_status",
           "position": 12,
           "serverSideFiltering": false,
+          "sourceData": null,
           "tooltip": "{{((sourceData, formData, fieldState) => (descriptions.projects_view.energy_risk_status))(update_form.sourceData, update_form.formData, update_form.fieldState)}}"
         },
         "energy_status": {
@@ -515,6 +575,7 @@
           "originalIdentifier": "energy_status",
           "position": 11,
           "serverSideFiltering": false,
+          "sourceData": "3. Concept",
           "tooltip": "{{((sourceData, formData, fieldState) => (descriptions.projects_view.energy_status))(update_form.sourceData, update_form.formData, update_form.fieldState)}}"
         },
         "inception_date": {
@@ -541,6 +602,7 @@
           "originalIdentifier": "inception_date",
           "position": 5,
           "shortcuts": false,
+          "sourceData": null,
           "timePrecision": "None",
           "tooltip": "{{((sourceData, formData, fieldState) => (descriptions.projects_view.inception_date))(update_form.sourceData, update_form.formData, update_form.fieldState)}}"
         },
@@ -563,27 +625,51 @@
           "label": "Internal Details Id",
           "labelTextSize": "0.875rem",
           "originalIdentifier": "internal_details_id",
-          "position": 10
+          "position": 10,
+          "sourceData": 301
+        },
+        "internal_project_code": {
+          "accentColor": "{{((sourceData, formData, fieldState) => ((appsmith.theme.colors.primaryColor)))(update_form.sourceData, update_form.formData, update_form.fieldState)}}",
+          "accessor": "internal_project_code",
+          "borderRadius": "{{((sourceData, formData, fieldState) => ((appsmith.theme.borderRadius.appBorderRadius)))(update_form.sourceData, update_form.formData, update_form.fieldState)}}",
+          "boxShadow": "none",
+          "children": {},
+          "dataType": "string",
+          "defaultValue": "{{((sourceData, formData, fieldState) => (sourceData.internal_project_code))(update_form.sourceData, update_form.formData, update_form.fieldState)}}",
+          "fieldType": "Text Input",
+          "iconAlign": "left",
+          "identifier": "internal_project_code",
+          "isCustomField": false,
+          "isDisabled": false,
+          "isRequired": false,
+          "isSpellCheck": false,
+          "isVisible": false,
+          "label": "Internal Project Code",
+          "labelTextSize": "0.875rem",
+          "originalIdentifier": "internal_project_code",
+          "position": 16,
+          "sourceData": "600XX2"
         },
         "is_internal": {
           "accentColor": "{{((sourceData, formData, fieldState) => ((appsmith.theme.colors.primaryColor)))(update_form.sourceData, update_form.formData, update_form.fieldState)}}",
           "accessor": "is_internal",
           "alignWidget": "LEFT",
-          "boxShadow": "none",
+          "borderRadius": "{{((sourceData, formData, fieldState) => ((appsmith.theme.borderRadius.appBorderRadius)))(update_form.sourceData, update_form.formData, update_form.fieldState)}}",
           "children": {},
           "dataType": "boolean",
           "defaultValue": "{{((sourceData, formData, fieldState) => (sourceData.is_internal))(update_form.sourceData, update_form.formData, update_form.fieldState)}}",
-          "fieldType": "Switch",
+          "fieldType": "Checkbox",
           "identifier": "is_internal",
           "isCustomField": false,
-          "isDisabled": false,
+          "isDisabled": true,
           "isRequired": false,
-          "isVisible": false,
-          "label": "Is Internal",
+          "isVisible": true,
+          "label": "Internal",
           "labelTextSize": "0.875rem",
           "originalIdentifier": "is_internal",
           "position": 2,
-          "sourceData": true
+          "sourceData": true,
+          "tooltip": "{{((sourceData, formData, fieldState) => (descriptions.projects_view.is_internal))(update_form.sourceData, update_form.formData, update_form.fieldState)}}"
         },
         "is_legacy": {
           "accentColor": "{{((sourceData, formData, fieldState) => ((appsmith.theme.colors.primaryColor)))(update_form.sourceData, update_form.formData, update_form.fieldState)}}",
@@ -626,7 +712,7 @@
           "labelTextSize": "0.875rem",
           "originalIdentifier": "myproject_link",
           "position": 8,
-          "sourceData": "https://myproject.ppmanywhere.com/#DASH/projectoverview?PROJECT_ID=971"
+          "sourceData": null
         },
         "myproject_project_name": {
           "accentColor": "{{((sourceData, formData, fieldState) => ((appsmith.theme.colors.primaryColor)))(update_form.sourceData, update_form.formData, update_form.fieldState)}}",
@@ -648,7 +734,29 @@
           "labelTextSize": "0.875rem",
           "originalIdentifier": "myproject_project_name",
           "position": 7,
-          "sourceData": "Easter Bush Infrastructure Project Extension to HV and DH Phase 1"
+          "sourceData": null
+        },
+        "project": {
+          "accentColor": "{{((sourceData, formData, fieldState) => ((appsmith.theme.colors.primaryColor)))(update_form.sourceData, update_form.formData, update_form.fieldState)}}",
+          "accessor": "project",
+          "borderRadius": "{{((sourceData, formData, fieldState) => ((appsmith.theme.borderRadius.appBorderRadius)))(update_form.sourceData, update_form.formData, update_form.fieldState)}}",
+          "boxShadow": "none",
+          "children": {},
+          "dataType": "string",
+          "defaultValue": "{{((sourceData, formData, fieldState) => (sourceData.project))(update_form.sourceData, update_form.formData, update_form.fieldState)}}",
+          "fieldType": "Text Input",
+          "iconAlign": "left",
+          "identifier": "project",
+          "isCustomField": false,
+          "isDisabled": false,
+          "isRequired": false,
+          "isSpellCheck": false,
+          "isVisible": false,
+          "label": "Project",
+          "labelTextSize": "0.875rem",
+          "originalIdentifier": "project",
+          "position": 17,
+          "sourceData": "600XX2: Kings Building DH Network - Hysopt - SE Mini Cooling Network Study for Heat recovery Heat Pumps"
         },
         "project_code": {
           "accentColor": "{{((sourceData, formData, fieldState) => ((appsmith.theme.colors.primaryColor)))(update_form.sourceData, update_form.formData, update_form.fieldState)}}",
@@ -662,16 +770,44 @@
           "iconAlign": "left",
           "identifier": "project_code",
           "isCustomField": false,
-          "isDisabled": "{{((sourceData, formData, fieldState) => (update_form.sourceData.project_code !== null))(update_form.sourceData, update_form.formData, update_form.fieldState)}}",
-          "isRequired": "{{((sourceData, formData, fieldState) => (formData.is_internal))(update_form.sourceData, update_form.formData, update_form.fieldState)}}",
+          "isDisabled": true,
+          "isRequired": false,
           "isSpellCheck": false,
           "isVisible": true,
-          "label": "Internal Project Code",
+          "label": "Project Code",
           "labelTextSize": "0.875rem",
           "originalIdentifier": "project_code",
           "position": 3,
-          "sourceData": "0700C6",
+          "sourceData": "600XX2",
           "tooltip": "{{((sourceData, formData, fieldState) => (descriptions.projects_view.project_code))(update_form.sourceData, update_form.formData, update_form.fieldState)}}"
+        },
+        "project_completion_date": {
+          "accentColor": "{{((sourceData, formData, fieldState) => ((appsmith.theme.colors.primaryColor)))(update_form.sourceData, update_form.formData, update_form.fieldState)}}",
+          "accessor": "project_completion_date",
+          "borderRadius": "{{((sourceData, formData, fieldState) => ((appsmith.theme.borderRadius.appBorderRadius)))(update_form.sourceData, update_form.formData, update_form.fieldState)}}",
+          "boxShadow": "none",
+          "children": {},
+          "closeOnSelection": false,
+          "convertToISO": false,
+          "dataType": "null",
+          "dateFormat": "YYYY-MM-DD HH:mm",
+          "defaultValue": "{{((sourceData, formData, fieldState) => (sourceData.project_completion_date))(update_form.sourceData, update_form.formData, update_form.fieldState)}}",
+          "fieldType": "Datepicker",
+          "identifier": "project_completion_date",
+          "isCustomField": false,
+          "isDisabled": false,
+          "isRequired": "{{((sourceData, formData, fieldState) => (formData.energy_status == \"8. Complete\"))(update_form.sourceData, update_form.formData, update_form.fieldState)}}",
+          "isVisible": true,
+          "label": "Project Completion Date",
+          "labelTextSize": "0.875rem",
+          "maxDate": "2121-12-31T18:29:00.000Z",
+          "minDate": "2014-01-01T18:30:00.000+00:00",
+          "originalIdentifier": "project_completion_date",
+          "position": 19,
+          "shortcuts": false,
+          "sourceData": null,
+          "timePrecision": "minute",
+          "tooltip": "{{((sourceData, formData, fieldState) => (descriptions.projects_view.project_completion_date))(update_form.sourceData, update_form.formData, update_form.fieldState)}}"
         },
         "project_id": {
           "accentColor": "{{((sourceData, formData, fieldState) => ((appsmith.theme.colors.primaryColor)))(update_form.sourceData, update_form.formData, update_form.fieldState)}}",
@@ -693,7 +829,57 @@
           "labelTextSize": "0.875rem",
           "originalIdentifier": "project_id",
           "position": 0,
-          "sourceData": 1
+          "sourceData": 301
+        },
+        "project_name": {
+          "accentColor": "{{((sourceData, formData, fieldState) => ((appsmith.theme.colors.primaryColor)))(update_form.sourceData, update_form.formData, update_form.fieldState)}}",
+          "accessor": "project_name",
+          "borderRadius": "{{((sourceData, formData, fieldState) => ((appsmith.theme.borderRadius.appBorderRadius)))(update_form.sourceData, update_form.formData, update_form.fieldState)}}",
+          "boxShadow": "none",
+          "children": {},
+          "dataType": "string",
+          "defaultValue": "{{((sourceData, formData, fieldState) => (sourceData.project_name))(update_form.sourceData, update_form.formData, update_form.fieldState)}}",
+          "fieldType": "Text Input",
+          "iconAlign": "left",
+          "identifier": "project_name",
+          "isCustomField": false,
+          "isDisabled": false,
+          "isRequired": false,
+          "isSpellCheck": false,
+          "isVisible": false,
+          "label": "Project Name",
+          "labelTextSize": "0.875rem",
+          "originalIdentifier": "project_name",
+          "position": 15,
+          "sourceData": "Kings Building DH Network - Hysopt - SE Mini Cooling Network Study for Heat recovery Heat Pumps"
+        },
+        "project_onsite_date": {
+          "accentColor": "{{((sourceData, formData, fieldState) => ((appsmith.theme.colors.primaryColor)))(update_form.sourceData, update_form.formData, update_form.fieldState)}}",
+          "accessor": "project_onsite_date",
+          "borderRadius": "{{((sourceData, formData, fieldState) => ((appsmith.theme.borderRadius.appBorderRadius)))(update_form.sourceData, update_form.formData, update_form.fieldState)}}",
+          "boxShadow": "none",
+          "children": {},
+          "closeOnSelection": false,
+          "convertToISO": false,
+          "dataType": "null",
+          "dateFormat": "YYYY-MM-DD",
+          "defaultValue": "{{((sourceData, formData, fieldState) => (sourceData.project_onsite_date))(update_form.sourceData, update_form.formData, update_form.fieldState)}}",
+          "fieldType": "Datepicker",
+          "identifier": "project_onsite_date",
+          "isCustomField": false,
+          "isDisabled": false,
+          "isRequired": "{{((sourceData, formData, fieldState) => (formData.energy_status == \"8. Complete\"))(update_form.sourceData, update_form.formData, update_form.fieldState)}}",
+          "isVisible": true,
+          "label": "Project Onsite Date",
+          "labelTextSize": "0.875rem",
+          "maxDate": "2121-12-31T18:29:00.000Z",
+          "minDate": "2014-01-01T18:30:00.000+00:00",
+          "originalIdentifier": "project_onsite_date",
+          "position": 18,
+          "shortcuts": false,
+          "sourceData": null,
+          "timePrecision": "None",
+          "tooltip": "{{((sourceData, formData, fieldState) => (descriptions.projects_view.project_onsite_date))(update_form.sourceData, update_form.formData, update_form.fieldState)}}"
         },
         "work_scheme": {
           "accentColor": "{{((sourceData, formData, fieldState) => ((appsmith.theme.colors.primaryColor)))(update_form.sourceData, update_form.formData, update_form.fieldState)}}",
@@ -717,7 +903,7 @@
           "placeholderText": "",
           "position": 6,
           "serverSideFiltering": false,
-          "sourceData": "No Scheme",
+          "sourceData": "Kings DH Network",
           "tooltip": "{{((sourceData, formData, fieldState) => (descriptions.projects_view.work_scheme))(update_form.sourceData, update_form.formData, update_form.fieldState)}}"
         }
       },
@@ -734,10 +920,26 @@
       "originalIdentifier": "__root_schema__",
       "position": -1,
       "sourceData": {
-        "col1": 5,
-        "col2": "skill B",
-        "col3": 9,
-        "col4": true
+        "additional_information": "Not progressed for time being - Control arrangement modelling prioritised.",
+        "energy_project_manager": "Peter Hodgson",
+        "energy_project_name": "Kings Building DH Network - Hysopt - SE Mini Cooling Network Study for Heat recovery Heat Pumps",
+        "energy_risk_description": "",
+        "energy_risk_status": null,
+        "energy_status": "3. Concept",
+        "inception_date": null,
+        "internal_details_id": 301,
+        "internal_project_code": "600XX2",
+        "is_internal": true,
+        "is_legacy": true,
+        "myproject_link": null,
+        "myproject_project_name": null,
+        "project": "600XX2: Kings Building DH Network - Hysopt - SE Mini Cooling Network Study for Heat recovery Heat Pumps",
+        "project_code": "600XX2",
+        "project_completion_date": null,
+        "project_id": 301,
+        "project_name": "Kings Building DH Network - Hysopt - SE Mini Cooling Network Study for Heat recovery Heat Pumps",
+        "project_onsite_date": null,
+        "work_scheme": "Kings DH Network"
       }
     }
   },
@@ -748,7 +950,7 @@
   "submitButtonStyles": {
     "borderRadius": "{{appsmith.theme.borderRadius.appBorderRadius}}",
     "boxShadow": "none",
-    "buttonColor": "{{appsmith.theme.colors.primaryColor}}",
+    "buttonColor": "#041e42",
     "buttonVariant": "PRIMARY"
   },
   "title": "Update Internal Details {{data_table.selectedRow.project_code ?? \"\"}}",

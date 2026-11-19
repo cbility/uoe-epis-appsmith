@@ -28,6 +28,7 @@
       }
     ],
     "name": "Add Project Work",
-    "slug": "add-project-work"
+    "slug": "add-project-work",
+    "uniqueSlug": "add-project-work"
   }
 }

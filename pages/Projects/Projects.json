@@ -28,6 +28,7 @@
       }
     ],
     "name": "Projects",
-    "slug": "projects"
+    "slug": "projects",
+    "uniqueSlug": "projects"
   }
 }

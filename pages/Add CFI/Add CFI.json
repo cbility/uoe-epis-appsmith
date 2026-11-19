@@ -28,6 +28,7 @@
       }
     ],
     "name": "Add CFI",
-    "slug": "add-cfi"
+    "slug": "add-cfi",
+    "uniqueSlug": "add-cfi"
   }
 }

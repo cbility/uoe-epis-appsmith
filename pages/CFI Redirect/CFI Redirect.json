@@ -27,6 +27,7 @@
       }
     ],
     "name": "CFI Redirect",
-    "slug": "cfi-redirect"
+    "slug": "cfi-redirect",
+    "uniqueSlug": "cfi-redirect"
   }
 }

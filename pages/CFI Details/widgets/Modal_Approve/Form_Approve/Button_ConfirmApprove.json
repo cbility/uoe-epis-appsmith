@@ -1,7 +1,7 @@
 {
   "animateLoading": true,
   "borderRadius": "{{appsmith.theme.borderRadius.appBorderRadius}}",
-  "bottomRow": 40,
+  "bottomRow": 39,
   "boxShadow": "none",
   "buttonColor": "#041e42",
   "buttonVariant": "PRIMARY",
@@ -47,7 +47,7 @@
   "rightColumn": 63,
   "text": "Approve CFI",
   "tooltip": "Records an approval and either escalates to your line manager or marks the CFI as approved.",
-  "topRow": 36,
+  "topRow": 35,
   "type": "BUTTON_WIDGET",
   "version": 1,
   "widgetId": "26i81kr7lv",

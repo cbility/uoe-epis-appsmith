@@ -1,7 +1,7 @@
 {
   "animateLoading": true,
   "borderRadius": "{{appsmith.theme.borderRadius.appBorderRadius}}",
-  "bottomRow": 35,
+  "bottomRow": 36,
   "dynamicBindingPathList": [
     {
       "key": "truncateButtonColor"
@@ -30,8 +30,8 @@
   "mobileRightColumn": 8,
   "mobileTopRow": 2,
   "needsErrorInfo": false,
-  "originalBottomRow": 35,
-  "originalTopRow": 31,
+  "originalBottomRow": 36,
+  "originalTopRow": 32,
   "overflow": "NONE",
   "parentColumnSpace": 21.947265625,
   "parentId": "62cm09off5",
@@ -43,7 +43,7 @@
   "text": "Project Costs",
   "textAlign": "LEFT",
   "textColor": "#231F20",
-  "topRow": 31,
+  "topRow": 32,
   "truncateButtonColor": "{{appsmith.theme.colors.primaryColor}}",
   "type": "TEXT_WIDGET",
   "version": 1,

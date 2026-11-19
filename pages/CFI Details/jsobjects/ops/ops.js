@@ -1,4 +1,43 @@
 export default {
+	async onPageLoad() {
+		await Promise.all(
+			[
+				Select_CFI.run(),
+				Select_Project.run(),
+				Select_AppPages.run(),
+				Descriptions_CFI.run(),
+				Descriptions_ProjectsView.run()
+			]
+		);
+		await Promise.all(
+			[
+				Options_NetworkArea.run(),
+				Options_Priority.run(),
+				Options_RiskStatus.run(),
+				Options_WorkType.run(),
+				Select_Approvals.run(),
+				Select_BudgetContribution.run(),
+				Select_DRiskQuestionAnswers.run(),
+				Select_MRiskQuestionAnswers.run(),
+				Select_Programme.run(),
+				Select_ProjectCosts.run(),
+				Select_ProjectTeam.run(),
+				Select_ProjectWork.run(),
+				Select_Short_ProjectAssessment.run(),
+				Options_Employee.run()
+			]
+		);
+	},
+	aggregateProjectMetrics() {
+		const projectData = Table_ProjectWork.tableData;
+		const totalCostValue = _.sum(projectData?.map(row => row.total_cost))
+		const totalCost = totalCostValue.toLocaleString("en-GB", {minimumFractionDigits:2, maximumFractionDigits:2});
+		const approxAnnualAvoidedGhg = _.sum(projectData?.map(row => row.approximate_annual_avoided_ghg)).toLocaleString("en-GB", {minimumFractionDigits:2, maximumFractionDigits:2});
+		const approxAnnualAvoidedCostsValue =_.sum(projectData?.map(row => row.approximate_annual_avoided_cost));
+		const approxAnnualAvoidedCosts = approxAnnualAvoidedCostsValue.toLocaleString("en-GB", {minimumFractionDigits:2, maximumFractionDigits:2});
+		const totalPayback = this.calculatePaybackPeriod(totalCostValue, approxAnnualAvoidedCostsValue);
+		return {totalCost, approxAnnualAvoidedGhg, approxAnnualAvoidedCosts, totalPayback};
+	},
 	async reselectCFI() {
 		const new_cfi = await Reselect_CFI.run();
 		await Select_Approvals.run();
@@ -6,21 +45,29 @@ export default {
 		await Select_CFI.run();
 
 	},
-	async approveCFI() {
+	async approveCFI(autoApprove = false) {
 		try {
-			await BEGIN.run();
-			await Insert_CFIApproval.run();
-			if (Switch_Escalate.isSwitchedOn) {
-				// send email to line manager
-				await Email_LineManager.run();
-				showAlert("CFI approval recorded and escalated to " + user.details.line_manager_email, "success");
-			} else {
+			if (autoApprove) {
+				await Insert_CFIAutoApproval.run();
 				// supersede any existing approved cfi and mark this CFI as approved
 				await Supersede_CFI.run({cfi_status_name: "3. Approved"});
 				await Update_CFIStatus.run({cfi_status_name: "3. Approved"});
-				showAlert("CFI approval recorded - this CFI is now approved.", "success");
+				showAlert("CFI submitted and automatically approved.", "success");
+			} else {
+				await BEGIN.run();
+				await Insert_CFIApproval.run();
+				if (Switch_Escalate.isSwitchedOn) {
+					// send email to line manager
+					await Email_LineManager.run();
+					showAlert("CFI approval recorded and escalated to " + user.details.line_manager_email, "success");
+				} else {
+					// supersede any existing approved cfi and mark this CFI as approved
+					await Supersede_CFI.run({cfi_status_name: "3. Approved"});
+					await Update_CFIStatus.run({cfi_status_name: "3. Approved"});
+					showAlert("CFI approval recorded - this CFI is now approved.", "success");
+				}
+				await COMMIT.run();
 			}
-			await COMMIT.run();
 		} catch (err) {
 			showAlert("Error while approving CFI: " + err.message + ". Rolling back...", "error")
 			await ROLLBACK.run()
@@ -44,22 +91,105 @@ export default {
 			throw err; // rethrow so promise rejects
 		}
 	},
+	async checkCFIAutoApproval() {
+		const previousApprovedCFIs = await Select_PreviousApprovedCFI.run();
+		if (previousApprovedCFIs.length == 0) {
+			// cannot auto approve CFI if there is no approved CFI
+			return false;
+		}
+		const currentCFIs = await Reselect_CFI.run();
+
+		const previousApprovedCFI = previousApprovedCFIs[0];
+		const currentCFI = currentCFIs[0];
+		//auto approve if:
+		//1. funding has changed less than 10%
+		//2. overall payback has increased less than 10%
+
+		let fundingChange = 0;
+		if (!previousApprovedCFI.total_funding) {
+			if (currentCFI.total_funding) {
+				// cannot auto approve CFI if there is now funding and was not before
+				console.log("Funding changed from " + previousApprovedCFI.total_funding + " to " + currentCFI.total_funding);
+				return false;
+			}
+			// if there is not funding now and was not before leave the funding change at its initial value of 0
+		} else {
+			fundingChange = Math.abs(previousApprovedCFI.total_funding - currentCFI.total_funding)/previousApprovedCFI.total_funding
+		}
+		if (fundingChange > 0.1) {
+			console.log("Funding changed by " + fundingChange*100 + "%.");
+			return false;
+		}
+
+		let paybackChange = 0;
+		if (!previousApprovedCFI.simple_payback_period) {
+			if (currentCFI.simple_payback_period) {
+				// cannot auto approve CFI if there is now payback period and was not before
+				console.log("Payback period changed from " + previousApprovedCFI.simple_payback_period + " to " + currentCFI.simple_payback_period);
+				return false;
+			}
+			// if there is not funding now and was not before leave the funding change at its initial value of 0
+		} else {
+			paybackChange = currentCFI.simple_payback_period - previousApprovedCFI.simple_payback_period;
+		}
+		if (paybackChange > 0) {
+			console.log("Payback changed by " + paybackChange + " years.");
+			return false;
+		}
+
+		// all checks passed
+		return true;
+	},
 	async submitCFI() {
 		try {
 			await BEGIN.run();
 			// supersede any existing submitted cfi for this project and mark cfi as submitted
 			await Supersede_CFI.run({cfi_status_name: "2. Submitted/In Review"});
 			await Submit_CFI.run();
-			await this.reselectCFI();
-			await Email_LineManager.run();
+			// check if CFI can be auto-approved
+			const canBeAutoApproved = await this.checkCFIAutoApproval();
+			if (canBeAutoApproved) {
+				await this.approveCFI(true);
+			} else {
+				await this.reselectCFI();
+				if (user.details.line_manager_email) {
+					await Email_LineManager.run();
+					showAlert("CFI successfully submitted for review. An email has been sent to " + user.details.line_manager_email, "success");
+				} else {
+					showAlert("CFI successfully submitted for review. No email has been sent as your EPIS profile does not have a line manager configured.", "success");
+				}
+			}
 			await COMMIT.run();
 			closeModal(Modal_Submit.name);
-			showAlert("CFI successfully submitted for review. An email has been sent to " + user.details.line_manager_email, "success");
+
 		} catch (err) {
 			showAlert("Error while submitting CFI: " + err.message + ". Rolling back...", "error");
 			await ROLLBACK.run();
 			throw err; // rethrow so promise rejects
 		}
+	},
+	checkQuestionAnswers() {
+		// require comment when masterplanning risk not ticked
+		for (const mQAnswer of Table_MasterplanningRiskAnswer.tableData) {
+			if (!mQAnswer.question_answer && mQAnswer.commentary == null) {
+				showAlert("All Masterplanning risk questions require a comment when not checked.", "error")
+				return false;
+			}
+		}
+		// require risk status selection for delivery risks
+		for (const dQAnswer of Table_DeliveryRiskAnswers.tableData) {
+			if (dQAnswer.risk_status == null) {
+				showAlert("All Delivery risk questions require a risk status.", "error")
+				return false;
+			}
+		}
+		for (const teamMember of Table_ProjectTeam.tableData) {
+			if (teamMember.employee_id == null) {
+				showAlert("All project team roles must have a team member assigned.", "error")
+				return false;
+			}
+		}
+		return true;
 	},
 	checkNoUnsavedChanges() {
 		const formData = Form_UpdateCFI.formData;
@@ -127,7 +257,7 @@ export default {
 			default:
 				emoji = "⚠";
 		}
-		return `${emoji} ${payback_period.toLocaleString("en-GB", { maximumFractionDigits: 1 })} years`;
+		return `${emoji} ${payback_period.toLocaleString("en-GB", { maximumFractionDigits: 1, minimumFractionDigits: 1 })} years`;
 	},
 	async updateCFI() {
 		if (!appsmith.store.cfi.cfi_editable) {

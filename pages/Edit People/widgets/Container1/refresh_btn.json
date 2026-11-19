@@ -1,0 +1,33 @@
+{
+  "borderRadius": "{{appsmith.theme.borderRadius.appBorderRadius}}",
+  "bottomRow": 6,
+  "boxShadow": "none",
+  "buttonColor": "#003b4a",
+  "buttonVariant": "TERTIARY",
+  "dynamicBindingPathList": [
+    {
+      "key": "borderRadius"
+    }
+  ],
+  "dynamicTriggerPathList": [
+    {
+      "key": "onClick"
+    }
+  ],
+  "iconName": "refresh",
+  "isDisabled": false,
+  "isLoading": false,
+  "isVisible": "true",
+  "labelTextSize": "0.875rem",
+  "leftColumn": 62,
+  "onClick": "{{Select_People.run();\nOptions_InternalStatus.run();\nOptions_InternalWorkScheme.run();\nOptions_InternalRiskStatus.run();\nDescriptions_ProjectsView.run()}}",
+  "parentColumnSpace": 12.0703125,
+  "parentId": "utpbce8e82",
+  "parentRowSpace": 10,
+  "rightColumn": 64,
+  "topRow": 2,
+  "type": "ICON_BUTTON_WIDGET",
+  "version": 1,
+  "widgetId": "y766sg3lqx",
+  "widgetName": "refresh_btn"
+}

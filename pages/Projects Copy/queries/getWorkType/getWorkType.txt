@@ -1,2 +1,0 @@
-SELECT * FROM projects.worktype
-ORDER BY worktypesource, year, projecttypename

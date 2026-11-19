@@ -1,0 +1,1 @@
+select cfi_no from projects.cfi where project_id = {{data_table.triggeredRow.project_id}} and cfi_version_number > {{data_table.triggeredRow.cfi_version_number}}

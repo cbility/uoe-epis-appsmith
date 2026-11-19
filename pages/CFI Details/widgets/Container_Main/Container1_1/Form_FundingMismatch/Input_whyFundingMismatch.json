@@ -39,7 +39,7 @@
   "errorMessage": "Please enter at lease 20 characters",
   "iconAlign": "left",
   "inputType": "MULTI_LINE_TEXT",
-  "isDisabled": "{{Checkbox_FundingMismatch.isChecked}}",
+  "isDisabled": "{{Checkbox_FundingMismatch.isChecked || !appsmith.store.cfi.cfi_editable}}",
   "isLoading": false,
   "isRequired": "{{!Checkbox_FundingMismatch.isChecked}}",
   "isVisible": true,

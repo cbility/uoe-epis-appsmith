@@ -1,0 +1,16 @@
+{
+  "gitSyncId": "6a60d6b58645f77de1f5ec75_f4afa09b-5781-4a0d-8744-71d1bcb6195c",
+  "id": "Edit People_descriptions",
+  "unpublishedCollection": {
+    "name": "descriptions",
+    "pageId": "Edit People",
+    "pluginId": "js-plugin",
+    "pluginType": "JS",
+    "variables": [
+      {
+        "name": "projects_view",
+        "value": "_.zipObject(Descriptions_ProjectsView.data?.map(row => row.column_name), Descriptions_ProjectsView.data.map(row => row.comment))"
+      }
+    ]
+  }
+}

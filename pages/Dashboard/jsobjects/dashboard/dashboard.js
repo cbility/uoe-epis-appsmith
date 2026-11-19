@@ -1,10 +1,4 @@
 export default {
-	myVar1: [],
-	myVar2: {},
-	myFun1: () => {
-		//write code here
-
-	},
 	getGreeting () {
 		const hour = new Date().getHours();
 
@@ -16,10 +10,10 @@ export default {
 			return "Good evening";
 		}
 	},
-	myFun2: async () => {
-		const data = await getWorkOrders.data
-		const monthCountArr = new Array(12).fill(0); 
-		data.forEach(({ request_date }) => monthCountArr[new Date(request_date).getMonth()] += 1);
-		return monthCountArr;
+	async checkUser() {
+		const currentUser = await Select_CurrentUser.run();
+		if (currentUser.length == 0) {
+			showAlert("You are logged in using email " + appsmith.user.email + ". This email is not registered to any EPIS profile. Please contact an admin.", "warning");
+		}
 	}
 }

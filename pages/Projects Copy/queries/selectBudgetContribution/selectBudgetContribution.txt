@@ -1,2 +1,0 @@
-SELECT * FROM projects.budgetcontribution
-WHERE projectworkid IN ({{projects.currentCfi.projectWork.map(w => w.projectworkid).join(",")}});

@@ -20,7 +20,7 @@
   "isVisible": "true",
   "labelTextSize": "0.875rem",
   "leftColumn": 62,
-  "onClick": "{{Options_Projects.run();\nSelect_CFIs.run();\nDescriptions_CFI.run();\nDescriptions_Project.run()}}",
+  "onClick": "{{Select_CFIs.run();}}",
   "parentColumnSpace": 12.0703125,
   "parentId": "59rw5mx0bq",
   "parentRowSpace": 10,
