@@ -28,7 +28,6 @@
     "cfi_status_name",
     "cfi_submission_date",
     "project_code",
-    "project_name",
     "project_id",
     "cfi_no",
     "projected_completion_date",
@@ -57,6 +56,9 @@
     "simple_marginal_abatement_cost",
     "approximate_annual_avoided_cost",
     "approximate_annual_avoided_ghg",
+    "is_internal",
+    "energy_project_name",
+    "myProject",
     "customColumn3",
     "customColumn4",
     "customColumn1"
@@ -66,7 +68,7 @@
     "step": 62,
     "task": 245
   },
-  "columnUpdatedAt": 1795091090449,
+  "columnUpdatedAt": 1795452420104,
   "columnWidthMap": {
     "building": 211,
     "building_name": 214,
@@ -83,7 +85,8 @@
     "myproject_link": 145,
     "myproject_project_name": 275,
     "project": 253,
-    "project_code": 125,
+    "project_code": 126,
+    "projected_completion_date": 256,
     "total_funding": 182
   },
   "customIsLoading": false,
@@ -190,9 +193,6 @@
       "key": "primaryColumns.project_code.computedValue"
     },
     {
-      "key": "primaryColumns.project_name.computedValue"
-    },
-    {
       "key": "tableData"
     },
     {
@@ -202,22 +202,13 @@
       "key": "primaryColumns.building.computedValue"
     },
     {
-      "key": "primaryColumns.project.computedValue"
-    },
-    {
       "key": "primaryColumns.approver.computedValue"
-    },
-    {
-      "key": "primaryColumns.project.buttonLabel"
     },
     {
       "key": "primaryColumns.is_legacy.computedValue"
     },
     {
       "key": "primaryColumns.customColumn2.computedValue"
-    },
-    {
-      "key": "primaryColumns.project.menuButtonLabel"
     },
     {
       "key": "primaryColumns.customColumn3.menuColor"
@@ -272,6 +263,27 @@
     },
     {
       "key": "primaryColumns.approximate_annual_avoided_ghg.computedValue"
+    },
+    {
+      "key": "primaryColumns.is_internal.computedValue"
+    },
+    {
+      "key": "primaryColumns.energy_project_name.computedValue"
+    },
+    {
+      "key": "primaryColumns.project.computedValue"
+    },
+    {
+      "key": "primaryColumns.project.boxShadow"
+    },
+    {
+      "key": "primaryColumns.project.borderRadius"
+    },
+    {
+      "key": "primaryColumns.project.menuButtonLabel"
+    },
+    {
+      "key": "primaryColumns.myProject.computedValue"
     }
   ],
   "dynamicPropertyPathList": [
@@ -280,12 +292,6 @@
     },
     {
       "key": "primaryColumns.customColumn1.isDisabled"
-    },
-    {
-      "key": "primaryColumns.project.onClick"
-    },
-    {
-      "key": "primaryColumns.project.menuItems.menuItemgr400g4j2c.onClick"
     },
     {
       "key": "primaryColumns.customColumn3.iconName"
@@ -298,6 +304,9 @@
     },
     {
       "key": "primaryColumns.customColumn3.onClick"
+    },
+    {
+      "key": "primaryColumns.project.menuItems.menuItemxrqtscqbjs.onClick"
     }
   ],
   "dynamicTriggerPathList": [
@@ -314,16 +323,13 @@
       "key": "primaryColumns.customColumn1.onClick"
     },
     {
-      "key": "primaryColumns.project.onClick"
-    },
-    {
-      "key": "primaryColumns.project.menuItems.menuItemgr400g4j2c.onClick"
-    },
-    {
       "key": "primaryColumns.customColumn3.onClick"
     },
     {
       "key": "primaryColumns.customColumn4.onClick"
+    },
+    {
+      "key": "primaryColumns.project.menuItems.menuItemxrqtscqbjs.onClick"
     }
   ],
   "enableClientSideSearch": true,
@@ -440,7 +446,7 @@
       "isDiscardVisible": true,
       "isEditable": false,
       "isSaveVisible": true,
-      "isVisible": true,
+      "isVisible": false,
       "label": "approximate_annual_avoided_cost",
       "notation": "standard",
       "originalId": "approximate_annual_avoided_cost",
@@ -474,7 +480,7 @@
       "isDiscardVisible": true,
       "isEditable": false,
       "isSaveVisible": true,
-      "isVisible": true,
+      "isVisible": false,
       "label": "approximate_annual_avoided_ghg",
       "notation": "standard",
       "originalId": "approximate_annual_avoided_ghg",
@@ -1083,6 +1089,40 @@
       "verticalAlignment": "CENTER",
       "width": 150
     },
+    "energy_project_name": {
+      "alias": "energy_project_name",
+      "allowCellWrapping": false,
+      "allowSameOptionsInNewRow": true,
+      "cellBackground": "",
+      "columnType": "text",
+      "computedValue": "{{(() => { const tableData = data_table.processedTableData || []; return tableData.length > 0 ? tableData.map((currentRow, currentIndex) => (currentRow[\"energy_project_name\"])) : energy_project_name })()}}",
+      "currencyCode": "USD",
+      "decimals": 0,
+      "enableFilter": true,
+      "enableSort": true,
+      "fontStyle": "",
+      "horizontalAlignment": "LEFT",
+      "id": "energy_project_name",
+      "index": 17,
+      "isCellEditable": false,
+      "isCellVisible": true,
+      "isDerived": false,
+      "isDisabled": false,
+      "isDiscardVisible": true,
+      "isEditable": false,
+      "isSaveVisible": true,
+      "isVisible": false,
+      "label": "energy_project_name",
+      "notation": "standard",
+      "originalId": "energy_project_name",
+      "sticky": "",
+      "textColor": "",
+      "textSize": "0.875rem",
+      "thousandSeparator": true,
+      "validation": {},
+      "verticalAlignment": "CENTER",
+      "width": 150
+    },
     "expected_lifetime_cost_savings": {
       "alias": "expected_lifetime_cost_savings",
       "allowCellWrapping": false,
@@ -1185,6 +1225,40 @@
       "verticalAlignment": "CENTER",
       "width": 150
     },
+    "is_internal": {
+      "alias": "is_internal",
+      "allowCellWrapping": false,
+      "allowSameOptionsInNewRow": true,
+      "cellBackground": "",
+      "columnType": "checkbox",
+      "computedValue": "{{(() => { const tableData = data_table.processedTableData || []; return tableData.length > 0 ? tableData.map((currentRow, currentIndex) => (currentRow[\"is_internal\"])) : is_internal })()}}",
+      "currencyCode": "USD",
+      "decimals": 0,
+      "enableFilter": true,
+      "enableSort": true,
+      "fontStyle": "",
+      "horizontalAlignment": "LEFT",
+      "id": "is_internal",
+      "index": 34,
+      "isCellEditable": false,
+      "isCellVisible": true,
+      "isDerived": false,
+      "isDisabled": false,
+      "isDiscardVisible": true,
+      "isEditable": false,
+      "isSaveVisible": true,
+      "isVisible": false,
+      "label": "is_internal",
+      "notation": "standard",
+      "originalId": "is_internal",
+      "sticky": "",
+      "textColor": "",
+      "textSize": "0.875rem",
+      "thousandSeparator": true,
+      "validation": {},
+      "verticalAlignment": "CENTER",
+      "width": 150
+    },
     "is_legacy": {
       "alias": "is_legacy",
       "allowCellWrapping": false,
@@ -1253,6 +1327,40 @@
       "verticalAlignment": "CENTER",
       "width": 150
     },
+    "myProject": {
+      "alias": "myProject",
+      "allowCellWrapping": false,
+      "allowSameOptionsInNewRow": true,
+      "cellBackground": "",
+      "columnType": "text",
+      "computedValue": "{{(() => { const tableData = data_table.processedTableData || []; return tableData.length > 0 ? tableData.map((currentRow, currentIndex) => (currentRow[\"myProject\"])) : myProject })()}}",
+      "currencyCode": "USD",
+      "decimals": 0,
+      "enableFilter": true,
+      "enableSort": true,
+      "fontStyle": "",
+      "horizontalAlignment": "LEFT",
+      "id": "myProject",
+      "index": 35,
+      "isCellEditable": false,
+      "isCellVisible": true,
+      "isDerived": false,
+      "isDisabled": false,
+      "isDiscardVisible": true,
+      "isEditable": false,
+      "isSaveVisible": true,
+      "isVisible": false,
+      "label": "myProject",
+      "notation": "standard",
+      "originalId": "myProject",
+      "sticky": "",
+      "textColor": "",
+      "textSize": "0.875rem",
+      "thousandSeparator": true,
+      "validation": {},
+      "verticalAlignment": "CENTER",
+      "width": 150
+    },
     "priority_name": {
       "alias": "priority_name",
       "allowCellWrapping": false,
@@ -1291,11 +1399,21 @@
       "alias": "project",
       "allowCellWrapping": false,
       "allowSameOptionsInNewRow": true,
-      "buttonLabel": "{{(() => { const tableData = data_table.processedTableData || []; return tableData.length > 0 ? tableData.map((currentRow, currentIndex) => (currentRow.project)) : currentRow.project })()}}",
-      "buttonVariant": "TERTIARY",
+      "borderRadius": "{{data_table.processedTableData.map((currentRow, currentIndex) => ( (appsmith.theme.borderRadius.appBorderRadius)))}}",
+      "boxShadow": "{{data_table.processedTableData.map((currentRow, currentIndex) => ( \"none\"))}}",
       "cellBackground": "",
       "columnType": "menuButton",
       "computedValue": "{{(() => { const tableData = data_table.processedTableData || []; return tableData.length > 0 ? tableData.map((currentRow, currentIndex) => (currentRow[\"project\"])) : project })()}}",
+      "configureMenuItems": {
+        "config": {
+          "id": "config",
+          "isDisabled": false,
+          "isVisible": true,
+          "label": "Menu Item"
+        },
+        "id": "config",
+        "label": "Configure menu items"
+      },
       "currencyCode": "USD",
       "customAlias": "",
       "decimals": 0,
@@ -1304,7 +1422,7 @@
       "fontStyle": "",
       "horizontalAlignment": "LEFT",
       "id": "project",
-      "index": 18,
+      "index": 34,
       "isCellEditable": false,
       "isCellVisible": true,
       "isDerived": false,
@@ -1317,21 +1435,21 @@
       "menuButtonLabel": "{{(() => { const tableData = data_table.processedTableData || []; return tableData.length > 0 ? tableData.map((currentRow, currentIndex) => (currentRow.project)) : currentRow.project })()}}",
       "menuColor": "#231F20",
       "menuItems": {
-        "menuItemgr400g4j2c": {
-          "id": "menuItemgr400g4j2c",
+        "menuItemxrqtscqbjs": {
+          "id": "menuItemxrqtscqbjs",
           "index": 0,
           "isDisabled": false,
           "isVisible": true,
-          "label": "Go to project",
-          "onClick": "{{navigateTo('Internal Projects', {\n  projectIds: `[${data_table.triggeredRow.project_id}]`\n}, 'SAME_WINDOW');}}",
-          "widgetId": "286l3rmc05"
+          "label": "Go to Project",
+          "onClick": "{{navigateTo(\"Projects\", {projectIds: \"[\"+data_table.triggeredRow.project_id+\"]\"})}}",
+          "widgetId": "dg44thmjq2"
         }
       },
       "menuItemsSource": "STATIC",
       "menuVariant": "TERTIARY",
       "notation": "standard",
-      "onClick": "{{navigateTo('Internal Projects', {\n  projectIds: `[${currentRow.project_id}]`\n}, 'SAME_WINDOW');}}",
       "originalId": "project",
+      "sourceData": [],
       "sticky": "",
       "textColor": "",
       "textSize": "0.875rem",
@@ -1400,40 +1518,6 @@
       "label": "project_id",
       "notation": "standard",
       "originalId": "project_id",
-      "sticky": "",
-      "textColor": "",
-      "textSize": "0.875rem",
-      "thousandSeparator": true,
-      "validation": {},
-      "verticalAlignment": "CENTER",
-      "width": 150
-    },
-    "project_name": {
-      "alias": "project_name",
-      "allowCellWrapping": false,
-      "allowSameOptionsInNewRow": true,
-      "cellBackground": "",
-      "columnType": "text",
-      "computedValue": "{{(() => { const tableData = data_table.processedTableData || []; return tableData.length > 0 ? tableData.map((currentRow, currentIndex) => (currentRow[\"project_name\"])) : project_name })()}}",
-      "currencyCode": "USD",
-      "decimals": 0,
-      "enableFilter": true,
-      "enableSort": true,
-      "fontStyle": "",
-      "horizontalAlignment": "LEFT",
-      "id": "project_name",
-      "index": 16,
-      "isCellEditable": false,
-      "isCellVisible": true,
-      "isDerived": false,
-      "isDisabled": false,
-      "isDiscardVisible": true,
-      "isEditable": false,
-      "isSaveVisible": true,
-      "isVisible": false,
-      "label": "project_name",
-      "notation": "standard",
-      "originalId": "project_name",
       "sticky": "",
       "textColor": "",
       "textSize": "0.875rem",
@@ -1566,7 +1650,7 @@
       "isDiscardVisible": true,
       "isEditable": false,
       "isSaveVisible": true,
-      "isVisible": true,
+      "isVisible": false,
       "label": "simple_marginal_abatement_cost",
       "notation": "standard",
       "originalId": "simple_marginal_abatement_cost",
@@ -1685,7 +1769,7 @@
   "rightColumn": 64,
   "searchKey": "",
   "serverSidePaginationEnabled": true,
-  "tableData": "{{Select_CFIs.data}}",
+  "tableData": "{{myProject.getCFIs.data}}",
   "textSize": "0.875rem",
   "topRow": 7,
   "totalRecordsCount": 0,

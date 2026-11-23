@@ -43,7 +43,7 @@
   "responsiveBehavior": "fill",
   "rightColumn": 26,
   "shouldTruncate": false,
-  "text": "{{dashboard.getGreeting.data}}, {{appsmith.user.name.split(\" \")[0] || appsmith.user.email}}",
+  "text": "{{typeof dashboard.getGreeting.data == \"string\" ? dashboard.getGreeting.data : \"Hello\"}}, {{appsmith.user.name.split(\" \")[0] || appsmith.user.email}}",
   "textAlign": "LEFT",
   "textColor": "#003b4a",
   "topRow": 13,
