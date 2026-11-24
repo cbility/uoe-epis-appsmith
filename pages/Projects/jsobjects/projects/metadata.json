@@ -6,6 +6,19 @@
     "pageId": "Projects",
     "pluginId": "js-plugin",
     "pluginType": "JS",
-    "variables": []
+    "variables": [
+      {
+        "name": "myProjectCore",
+        "value": "[]"
+      },
+      {
+        "name": "projects",
+        "value": "[]"
+      },
+      {
+        "name": "allProjects",
+        "value": "[]"
+      }
+    ]
   }
 }

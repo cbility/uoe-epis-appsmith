@@ -41,6 +41,7 @@
     "project_onsite_date",
     "project_completion_date",
     "project_name",
+    "project",
     "customColumn2",
     "cfi_count",
     "customColumn1"
@@ -50,7 +51,7 @@
     "step": 62,
     "task": 245
   },
-  "columnUpdatedAt": 1795531033934,
+  "columnUpdatedAt": 1795540395792,
   "columnWidthMap": {
     "cfi_count": 95,
     "customColumn1": 84,
@@ -201,6 +202,9 @@
     },
     {
       "key": "primaryColumns.myproject_url.computedValue"
+    },
+    {
+      "key": "primaryColumns.project.computedValue"
     }
   ],
   "dynamicPropertyPathList": [
@@ -802,6 +806,40 @@
       "label": "myProject Link",
       "notation": "standard",
       "originalId": "myproject_url",
+      "sticky": "",
+      "textColor": "",
+      "textSize": "0.875rem",
+      "thousandSeparator": true,
+      "validation": {},
+      "verticalAlignment": "CENTER",
+      "width": 150
+    },
+    "project": {
+      "alias": "project",
+      "allowCellWrapping": false,
+      "allowSameOptionsInNewRow": true,
+      "cellBackground": "",
+      "columnType": "text",
+      "computedValue": "{{(() => { const tableData = data_table.processedTableData || []; return tableData.length > 0 ? tableData.map((currentRow, currentIndex) => (currentRow[\"project\"])) : project })()}}",
+      "currencyCode": "USD",
+      "decimals": 0,
+      "enableFilter": true,
+      "enableSort": true,
+      "fontStyle": "",
+      "horizontalAlignment": "LEFT",
+      "id": "project",
+      "index": 20,
+      "isCellEditable": false,
+      "isCellVisible": true,
+      "isDerived": false,
+      "isDisabled": false,
+      "isDiscardVisible": true,
+      "isEditable": false,
+      "isSaveVisible": true,
+      "isVisible": true,
+      "label": "project",
+      "notation": "standard",
+      "originalId": "project",
       "sticky": "",
       "textColor": "",
       "textSize": "0.875rem",
