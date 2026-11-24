@@ -13,7 +13,8 @@ export default {
 	},
 	async getProjects() {
 		const myProjectCore = await this.getMyprojectCore();
-		return Select_Project.data.map((projectRow) => {
+		const episProjects = await Select_Project.run();
+		return episProjects.map((projectRow) => {
 			const matchedProject = myProjectCore?.find(myProjectRow => projectRow.project_code == myProjectRow.project_code);
 			return {
 				...projectRow,
