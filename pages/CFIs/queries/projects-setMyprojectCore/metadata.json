@@ -1,6 +1,6 @@
 {
-  "gitSyncId": "6a60d6b58645f77de1f5ec75_71a54f0c-1e94-46e1-b87c-409cf456da16",
-  "id": "CFIs_projects.getCFIs",
+  "gitSyncId": "6a60d6b58645f77de1f5ec75_1550b701-9db6-49f1-80c0-64e153d3bbbd",
+  "id": "CFIs_projects.setMyprojectCore",
   "pluginId": "js-plugin",
   "pluginType": "JS",
   "unpublishedAction": {
@@ -22,10 +22,10 @@
         "key": "body"
       }
     ],
-    "fullyQualifiedName": "projects.getCFIs",
-    "name": "getCFIs",
+    "fullyQualifiedName": "projects.setMyprojectCore",
+    "name": "setMyprojectCore",
     "pageId": "CFIs",
-    "runBehaviour": "AUTOMATIC",
-    "userSetOnLoad": true
+    "runBehaviour": "MANUAL",
+    "userSetOnLoad": false
   }
 }

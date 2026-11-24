@@ -1,4 +1,27 @@
 export default {
+	myProjectCore: [],
+	allProjects: [],
+	CFIs: [],
+
+	async init() {
+		await this.setMyprojectCore();
+		await this.setCFIs();
+		await this.setAllProjects();
+	},
+	async getCFIs() {
+		const cfis = await Select_CFIs.run();
+		return cfis.map((cfiRow) => {
+			const matchedProject = this.myProjectCore?.find(myProjectRow => cfiRow.project_code == myProjectRow.project_code);
+			return {
+				...cfiRow,
+				myProject: matchedProject,
+				project: cfiRow.is_internal ? (cfiRow.project_code ?? "(Code not set)") + ": " + cfiRow.energy_project_name :  (cfiRow.project_code) + ": " + matchedProject?.project_name ?? "(No match on myProject)"
+			};
+		}); 
+	},
+	async setCFIs() {
+		this.CFIs = await this.getCFIs();
+	},
 	async getMyprojectCore() {
 		try {
 			const response = await Get_MyProjectCore.run();
@@ -11,14 +34,25 @@ export default {
 			throw err;
 		}
 	},
-	getCFIs() {
-		return Select_CFIs.data.map((cfiRow) => {
-			const matchedProject = this.getMyprojectCore.data?.find(myProjectRow => cfiRow.project_code == myProjectRow.project_code);
+	async setMyprojectCore() {
+		this.myProjectCore = await this.getMyprojectCore();
+	},
+	async setAllProjects() {
+		this.allProjects = await this.getProjects(Options_Projects);
+	},
+
+	async getProjects(query) {
+		const episProjects = await query.run();
+		const _projects = episProjects.map((projectRow) => {
+			const matchedProject = this.myProjectCore?.find(myProjectRow => projectRow.project_code == myProjectRow.project_code);
 			return {
-				...cfiRow,
-				myProject: matchedProject,
-				project: cfiRow.is_internal ? (cfiRow.project_code ?? "(Code not set)") + ": " + cfiRow.energy_project_name :  (cfiRow.project_code) + ": " + matchedProject?.project_name ?? "(No match on myProject)"
+				...projectRow,
+				riba_stage: projectRow.is_internal ? "-" : matchedProject?.riba_stage ?? "(No match on myProject)",
+				project_name: projectRow.is_internal ? projectRow.energy_project_name : matchedProject?.project_name ?? "(No match on myProject)",
+				myproject_url: projectRow.is_internal ? "" : matchedProject?.myproject_url ?? "",
+				project: (projectRow.project_code ?? "") + ": " + (projectRow.is_internal ? projectRow.energy_project_name ?? "" : matchedProject?.project_name ?? "(No match on myProject)"),
 			};
 		}); 
+		return _projects;
 	}
 }

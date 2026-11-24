@@ -9,7 +9,7 @@
     "variables": [
       {
         "name": "projects",
-        "value": "Options_Projects.data?.map(row => ({\n  label: (row.project_code ? `${row.project_code}: ` : \"\") + row.project_name,\n  value: row.project_id\n}))"
+        "value": "projects.allProjects?.map(row => ({\n  label: row.project,\n  value: row.project_id\n}))"
       },
       {
         "name": "priority",

@@ -1,12 +1,16 @@
 {
-  "gitSyncId": "6a60d6b58645f77de1f5ec75_c0354668-56bc-4013-980c-2c9c80240b34",
-  "id": "CFIs_projects.getMyprojectCore",
+  "gitSyncId": "6a60d6b58645f77de1f5ec75_da3f05d1-94b0-454c-99bb-d08652d54e6f",
+  "id": "CFIs_projects.getProjects",
   "pluginId": "js-plugin",
   "pluginType": "JS",
   "unpublishedAction": {
     "actionConfiguration": {
       "encodeParamsToggle": true,
-      "jsArguments": [],
+      "jsArguments": [
+        {
+          "name": "query"
+        }
+      ],
       "paginationType": "NONE",
       "timeoutInMillisecond": 10000
     },
@@ -22,10 +26,10 @@
         "key": "body"
       }
     ],
-    "fullyQualifiedName": "projects.getMyprojectCore",
-    "name": "getMyprojectCore",
+    "fullyQualifiedName": "projects.getProjects",
+    "name": "getProjects",
     "pageId": "CFIs",
-    "runBehaviour": "ON_PAGE_LOAD",
-    "userSetOnLoad": true
+    "runBehaviour": "MANUAL",
+    "userSetOnLoad": false
   }
 }

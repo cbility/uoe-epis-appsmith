@@ -6,6 +6,19 @@
     "pageId": "CFIs",
     "pluginId": "js-plugin",
     "pluginType": "JS",
-    "variables": []
+    "variables": [
+      {
+        "name": "myProjectCore",
+        "value": "[]"
+      },
+      {
+        "name": "allProjects",
+        "value": "[]"
+      },
+      {
+        "name": "CFIs",
+        "value": "[]"
+      }
+    ]
   }
 }
