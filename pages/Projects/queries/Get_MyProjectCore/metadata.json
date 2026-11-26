@@ -29,7 +29,7 @@
         },
         {
           "key": "query",
-          "value": "select project_code, myproject_url, project_name, riba_stage, data_export_datetime from uoe_est_lakehouse.dbt_staging.stg__myproject__core;"
+          "value": "select project_id, project_code, myproject_url, project_name, riba_stage, data_export_datetime from uoe_est_lakehouse.dbt_staging.stg__myproject__core;"
         }
       ],
       "timeoutInMillisecond": 10000
