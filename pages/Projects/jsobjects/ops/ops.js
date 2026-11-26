@@ -1,20 +1,41 @@
 export default {
 	legacy_projects_filtered_out: false,
-	async migrateProject() {
-		const projectCode = Input_ProjectCode.text;
-		const projectId = Input_MyProjectID.text;
-		const myProjectRow = projects.myProjectCore.find(row => row.project_code == projectCode);
-		//check match found
-		if (!myProjectRow) {
-			showAlert("No project found in myProject for project code " + projectCode + ". myProject data was last synced at " + projects.myProjectCore[0].data_export_datetime +". Please double check the project code - or try again later.", "error")
+	matchedProject: null,
+	compareProjects() {
+		const myProject = this.matchedProject;
+		const epis = data_table.triggeredRow;
+		const fields = [{
+			Field: "Project Name",
+			"EPIS": epis.project_name,
+			"myProject": myProject.project_name
+		}, {
+			Field: "Project Status",
+			"EPIS": epis.energy_status,
+			"myProject": myProject.riba_stage
+		}];
+		return fields;
+	},
+	findMyProjectRow(projectCode) {
+		const projectRow = projects.myProjectCore.find(row => row.project_code == projectCode);
+		if (!projectRow) {
+			showAlert("No project found in myProject for project code '" + projectCode + "'. myProject data was last synced at " + projects.myProjectCore[0].data_export_datetime.split(".")[0] +". Please double check the project code - or try again later.", "error")
 			throw new Error("No match on myProject");
 		}
-		// check ID matches
-		if (projectId != myProjectRow.project_id) {
-			showAlert("The myProject ID for the project with code " + projectCode + " is "+ myProjectRow.project_id  + ". Please ensure you havae entered the correct project code and project ID.", "error")
-			throw new Error("Incorrect ID");
+		showAlert("Project found: " + projectRow.project_name, "success")
+		this.matchedProject = projectRow;
+	},
+	async migrateProject() {
+		try {
+			await Migrate_Project.run();
+			showAlert("Project successfully migrated. Costs and timelines will now be managed via myProject.", "success");
+			await projects.setProjects();
+			closeModal(Modal_Migrate.name);
+			Input_ProjectCode.setValue("");
+			this.matchedProject = null;
+		} catch (err) {
+			showAlert(err.message, "error");
+			throw err;
 		}
-		await Migrate_Project.run();
 	},
 	async loadProjects() {
 		// runs on page load - fixes issue where the auto-population of the project multi select from url parameters does not cause the project select query to filter

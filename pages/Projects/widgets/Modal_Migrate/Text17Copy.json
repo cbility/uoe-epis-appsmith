@@ -1,7 +1,7 @@
 {
   "animateLoading": true,
   "borderRadius": "{{appsmith.theme.borderRadius.appBorderRadius}}",
-  "bottomRow": 16,
+  "bottomRow": 18,
   "dynamicBindingPathList": [
     {
       "key": "truncateButtonColor"
@@ -30,15 +30,15 @@
   "mobileRightColumn": 41,
   "mobileTopRow": 1,
   "needsErrorInfo": false,
-  "originalBottomRow": 28,
-  "originalTopRow": 17,
+  "originalBottomRow": 18,
+  "originalTopRow": 7,
   "overflow": "NONE",
   "parentId": "1sekf4mcvi",
   "renderMode": "CANVAS",
   "responsiveBehavior": "fill",
   "rightColumn": 63,
   "shouldTruncate": false,
-  "text": "When a project is assigned a record on myProject we need to link the new myProject record to the EPIS record. \n\nPlease enter the myProject ID and the new Project Code below to link the myProject record.",
+  "text": "When a project is assigned a record on myProject we need to link the new myProject record to the EPIS record. \n\nPlease enter the new Project Code below to find and link the myProject record.\n\nAfter linking project costs will be managed via myProject.",
   "textAlign": "LEFT",
   "textColor": "#231F20",
   "topRow": 7,

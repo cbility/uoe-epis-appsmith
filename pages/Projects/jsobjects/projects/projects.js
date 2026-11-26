@@ -1,4 +1,5 @@
 export default {
+	isLoading: true,
 	myProjectCore: [],
 	projects: [],
 	allProjects: [],
@@ -6,6 +7,7 @@ export default {
 		await this.setMyprojectCore();
 		await this.setProjects();
 		await this.setAllProjects();
+		this.isLoading = false;
 	},
 	async getMyprojectCore() {
 		try {

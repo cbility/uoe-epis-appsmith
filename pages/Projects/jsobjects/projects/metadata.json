@@ -8,6 +8,10 @@
     "pluginType": "JS",
     "variables": [
       {
+        "name": "isLoading",
+        "value": "true"
+      },
+      {
         "name": "myProjectCore",
         "value": "[]"
       },

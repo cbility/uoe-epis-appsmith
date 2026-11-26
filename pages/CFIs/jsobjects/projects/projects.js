@@ -1,4 +1,5 @@
 export default {
+	isLoading: true,
 	myProjectCore: [],
 	allProjects: [],
 	CFIs: [],
@@ -7,6 +8,7 @@ export default {
 		await this.setMyprojectCore();
 		await this.setCFIs();
 		await this.setAllProjects();
+		this.isLoading = false;
 	},
 	async getCFIs() {
 		const cfis = await Select_CFIs.run();

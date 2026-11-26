@@ -1,0 +1,28 @@
+{
+  "gitSyncId": "6a60d6b58645f77de1f5ec75_15e16bed-af8d-496f-8303-72123cefc8fe",
+  "id": "CFI Details_projects",
+  "unpublishedCollection": {
+    "name": "projects",
+    "pageId": "CFI Details",
+    "pluginId": "js-plugin",
+    "pluginType": "JS",
+    "variables": [
+      {
+        "name": "isLoading",
+        "value": "true"
+      },
+      {
+        "name": "myProjectCore",
+        "value": "[]"
+      },
+      {
+        "name": "projects",
+        "value": "[]"
+      },
+      {
+        "name": "allProjects",
+        "value": "[]"
+      }
+    ]
+  }
+}
