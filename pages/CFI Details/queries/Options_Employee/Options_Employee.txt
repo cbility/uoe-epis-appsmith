@@ -1,1 +1,1 @@
-SELECT * FROM projects.employee where employee_id >= 0 order by department, section, full_name;
+SELECT * FROM projects.employee order by department, section, full_name;

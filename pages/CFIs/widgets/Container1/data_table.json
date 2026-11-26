@@ -68,7 +68,7 @@
     "step": 62,
     "task": 245
   },
-  "columnUpdatedAt": 1795541737991,
+  "columnUpdatedAt": 1795703399247,
   "columnWidthMap": {
     "building": 211,
     "building_name": 214,
@@ -89,7 +89,8 @@
     "projected_completion_date": 256,
     "total_funding": 182
   },
-  "customIsLoading": false,
+  "customIsLoading": true,
+  "customIsLoadingValue": "{{projects.isLoading}}",
   "defaultPageSize": 0,
   "defaultSelectedRowIndex": "0",
   "delimiter": ",",
@@ -281,6 +282,9 @@
     },
     {
       "key": "primaryColumns.project.menuButtonLabel"
+    },
+    {
+      "key": "customIsLoadingValue"
     },
     {
       "key": "primaryColumns.myProject.computedValue"
@@ -1333,7 +1337,7 @@
       "allowSameOptionsInNewRow": true,
       "cellBackground": "",
       "columnType": "text",
-      "computedValue": "{{(() => { const tableData = data_table.processedTableData || []; return tableData.length > 0 ? tableData.map((currentRow, currentIndex) => (currentRow[\"myProject\"])) : projects })()}}",
+      "computedValue": "{{(() => { const tableData = data_table.processedTableData || []; return tableData.length > 0 ? tableData.map((currentRow, currentIndex) => (currentRow[\"myProject\"])) : myProject })()}}",
       "currencyCode": "USD",
       "decimals": 0,
       "enableFilter": true,
@@ -1349,7 +1353,7 @@
       "isDiscardVisible": true,
       "isEditable": false,
       "isSaveVisible": true,
-      "isVisible": false,
+      "isVisible": true,
       "label": "myProject",
       "notation": "standard",
       "originalId": "myProject",
@@ -1769,7 +1773,7 @@
   "rightColumn": 64,
   "searchKey": "",
   "serverSidePaginationEnabled": true,
-  "tableData": "{{projects.getCFIs.data}}",
+  "tableData": "{{projects.CFIs}}",
   "textSize": "0.875rem",
   "topRow": 7,
   "totalRecordsCount": 0,
