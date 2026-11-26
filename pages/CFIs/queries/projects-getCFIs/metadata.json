@@ -25,7 +25,7 @@
     "fullyQualifiedName": "projects.getCFIs",
     "name": "getCFIs",
     "pageId": "CFIs",
-    "runBehaviour": "MANUAL",
+    "runBehaviour": "AUTOMATIC",
     "userSetOnLoad": false
   }
 }
