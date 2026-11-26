@@ -24,6 +24,9 @@
   "dynamicPropertyPathList": [
     {
       "key": "sourceData"
+    },
+    {
+      "key": "onOptionChange"
     }
   ],
   "dynamicTriggerPathList": [
@@ -55,7 +58,7 @@
   "mobileTopRow": 1,
   "needsErrorInfo": false,
   "onDropdownClose": "",
-  "onOptionChange": "",
+  "onOptionChange": "{{projects.setCFIs()}}",
   "optionLabel": "label",
   "optionValue": "value",
   "parentColumnSpace": 11.25390625,

@@ -25,7 +25,7 @@
     "fullyQualifiedName": "ops.reselectCFI",
     "name": "reselectCFI",
     "pageId": "CFI Details",
-    "runBehaviour": "MANUAL",
-    "userSetOnLoad": false
+    "runBehaviour": "ON_PAGE_LOAD",
+    "userSetOnLoad": true
   }
 }

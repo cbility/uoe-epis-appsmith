@@ -1,0 +1,24 @@
+{
+  "gitSyncId": "6a60d6b58645f77de1f5ec75_a250fffb-eef6-49c3-9be6-10e554705f71",
+  "id": "Projects_projects",
+  "unpublishedCollection": {
+    "name": "projects",
+    "pageId": "Projects",
+    "pluginId": "js-plugin",
+    "pluginType": "JS",
+    "variables": [
+      {
+        "name": "myProjectCore",
+        "value": "[]"
+      },
+      {
+        "name": "projects",
+        "value": "[]"
+      },
+      {
+        "name": "allProjects",
+        "value": "[]"
+      }
+    ]
+  }
+}

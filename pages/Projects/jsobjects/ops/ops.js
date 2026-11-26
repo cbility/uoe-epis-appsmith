@@ -1,5 +1,21 @@
 export default {
 	legacy_projects_filtered_out: false,
+	async migrateProject() {
+		const projectCode = Input_ProjectCode.text;
+		const projectId = Input_MyProjectID.text;
+		const myProjectRow = projects.myProjectCore.find(row => row.project_code == projectCode);
+		//check match found
+		if (!myProjectRow) {
+			showAlert("No project found in myProject for project code " + projectCode + ". myProject data was last synced at " + projects.myProjectCore[0].data_export_datetime +". Please double check the project code - or try again later.", "error")
+			throw new Error("No match on myProject");
+		}
+		// check ID matches
+		if (projectId != myProjectRow.project_id) {
+			showAlert("The myProject ID for the project with code " + projectCode + " is "+ myProjectRow.project_id  + ". Please ensure you havae entered the correct project code and project ID.", "error")
+			throw new Error("Incorrect ID");
+		}
+		await Migrate_Project.run();
+	},
 	async loadProjects() {
 		// runs on page load - fixes issue where the auto-population of the project multi select from url parameters does not cause the project select query to filter
 		await Select_Project.run()

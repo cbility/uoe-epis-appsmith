@@ -47,7 +47,7 @@
   "mobileRightColumn": 18,
   "mobileTopRow": 1,
   "needsErrorInfo": false,
-  "onClick": "{{ops.legacy_projects_filtered_out = !ops.legacy_projects_filtered_out; Select_Project.run()}}",
+  "onClick": "{{ops.legacy_projects_filtered_out = !ops.legacy_projects_filtered_out; projects.setProjects()}}",
   "parentColumnSpace": 17.7783203125,
   "parentId": "59rw5mx0bq",
   "parentRowSpace": 10,
