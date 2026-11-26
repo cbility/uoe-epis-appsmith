@@ -25,7 +25,7 @@
     "fullyQualifiedName": "projects.init",
     "name": "init",
     "pageId": "CFI Details",
-    "runBehaviour": "ON_PAGE_LOAD",
+    "runBehaviour": "MANUAL",
     "userSetOnLoad": true
   }
 }

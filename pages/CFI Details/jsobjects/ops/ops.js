@@ -6,7 +6,8 @@ export default {
 				Select_Project.run(),
 				Select_AppPages.run(),
 				Descriptions_CFI.run(),
-				Descriptions_ProjectsView.run()
+				Descriptions_ProjectsView.run(),
+				projects.init()
 			]
 		);
 		await Promise.all(
