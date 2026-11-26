@@ -64,7 +64,8 @@
     "myproject_project_name": 275,
     "project_code": 125
   },
-  "customIsLoading": false,
+  "customIsLoading": true,
+  "customIsLoadingValue": "{{projects.isLoading}}",
   "defaultPageSize": 0,
   "defaultSelectedRowIndex": "{{appsmith.URL.queryParams.project_id ? Select_Project.data.findIndex(row => row.project_id == appsmith.URL.queryParams.project_id) : 0}}",
   "delimiter": ",",
@@ -205,6 +206,9 @@
     },
     {
       "key": "primaryColumns.project.computedValue"
+    },
+    {
+      "key": "customIsLoadingValue"
     }
   ],
   "dynamicPropertyPathList": [
@@ -1091,7 +1095,7 @@
   "rightColumn": 64,
   "searchKey": "",
   "serverSidePaginationEnabled": true,
-  "tableData": "{{projects.getProjects.data}}",
+  "tableData": "{{projects.projects}}",
   "textSize": "0.875rem",
   "topRow": 7,
   "totalRecordsCount": 0,
