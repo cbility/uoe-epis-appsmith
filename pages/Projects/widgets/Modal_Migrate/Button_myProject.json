@@ -1,0 +1,60 @@
+{
+  "animateLoading": true,
+  "borderRadius": "{{appsmith.theme.borderRadius.appBorderRadius}}",
+  "bottomRow": 25,
+  "boxShadow": "none",
+  "buttonColor": "#041e42",
+  "buttonVariant": "SECONDARY",
+  "disabledWhenInvalid": false,
+  "dynamicBindingPathList": [
+    {
+      "key": "borderRadius"
+    },
+    {
+      "key": "isDisabled"
+    }
+  ],
+  "dynamicPropertyPathList": [
+    {
+      "key": "isDisabled"
+    }
+  ],
+  "dynamicTriggerPathList": [
+    {
+      "key": "onClick"
+    }
+  ],
+  "iconAlign": "left",
+  "iconName": "link",
+  "isDefaultClickDisabled": true,
+  "isDisabled": "{{!Input_ProjectCode.isValid ||(ops.matchedProject?.project_code != Input_ProjectCode.text) }}",
+  "isLoading": false,
+  "isVisible": true,
+  "key": "bvhdfz1z9u",
+  "leftColumn": 48,
+  "minWidth": 120,
+  "mobileBottomRow": 19,
+  "mobileLeftColumn": 46,
+  "mobileRightColumn": 62,
+  "mobileTopRow": 15,
+  "needsErrorInfo": false,
+  "onClick": "{{navigateTo(ops.matchedProject.myproject_url, {}, 'NEW_WINDOW');}}",
+  "originalBottomRow": 25,
+  "originalTopRow": 21,
+  "parentColumnSpace": 16.9375,
+  "parentId": "1sekf4mcvi",
+  "parentRowSpace": 10,
+  "placement": "CENTER",
+  "recaptchaType": "V3",
+  "renderMode": "CANVAS",
+  "resetFormOnClick": false,
+  "responsiveBehavior": "hug",
+  "rightColumn": 64,
+  "text": "Open project on myProject",
+  "tooltip": "Please note you will have to click this button twice if you are not logged into myProject the first time.",
+  "topRow": 21,
+  "type": "BUTTON_WIDGET",
+  "version": 1,
+  "widgetId": "mti45nv1j8",
+  "widgetName": "Button_myProject"
+}

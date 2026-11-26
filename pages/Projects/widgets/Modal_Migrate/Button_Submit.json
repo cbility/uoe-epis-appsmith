@@ -1,12 +1,8 @@
 {
   "animateLoading": true,
   "borderRadius": "{{appsmith.theme.borderRadius.appBorderRadius}}",
-  "bottomRow": 35,
+  "bottomRow": 49,
   "boxShadow": "none",
-  "buttonColor": "#041e42",
-  "buttonStyle": "PRIMARY_BUTTON",
-  "buttonVariant": "PRIMARY",
-  "disabledWhenInvalid": false,
   "dynamicBindingPathList": [
     {
       "key": "borderRadius"
@@ -20,40 +16,53 @@
       "key": "isDisabled"
     },
     {
-      "key": "onClick"
+      "key": "menuItems.menuItem1.onClick"
     }
   ],
   "dynamicTriggerPathList": [
     {
-      "key": "onClick"
+      "key": "menuItems.menuItem1.onClick"
     }
   ],
-  "isDefaultClickDisabled": true,
-  "isDisabled": "{{!Input_MyProjectID.isValid || !Input_ProjectCode.isValid}}",
+  "iconAlign": "left",
+  "iconName": "tick",
+  "isCompact": false,
+  "isDisabled": "{{!Input_ProjectCode.isValid ||(ops.matchedProject?.project_code != Input_ProjectCode.text) }}",
   "isLoading": false,
   "isVisible": true,
-  "key": "qxkya5qu8x",
+  "key": "lts8ttoipr",
+  "label": "Migrate to myProject",
   "leftColumn": 47,
-  "minWidth": 120,
-  "mobileBottomRow": 22,
+  "menuColor": "#041e42",
+  "menuItems": {
+    "menuItem1": {
+      "id": "menuItem1",
+      "index": 0,
+      "isDisabled": false,
+      "isVisible": true,
+      "label": "Are you sure?",
+      "onClick": "{{ops.migrateProject()}}",
+      "widgetId": ""
+    }
+  },
+  "menuItemsSource": "STATIC",
+  "menuVariant": "PRIMARY",
+  "mobileBottomRow": 59,
   "mobileLeftColumn": 47,
   "mobileRightColumn": 63,
-  "mobileTopRow": 18,
+  "mobileTopRow": 55,
   "needsErrorInfo": false,
-  "onClick": "{{ops.migrateProject().then(() => showAlert(\"Project successfully migrated. Costs and timelines will now be managed via myProject.\", \"success\"), err => showAlert(err, \"error\")).then(() => Select_Project.run().then(() => closeModal(Modal_Migrate.name)))}}",
-  "originalBottomRow": 47,
-  "originalTopRow": 43,
+  "originalBottomRow": 57,
+  "originalTopRow": 53,
+  "parentColumnSpace": 16.9375,
   "parentId": "1sekf4mcvi",
+  "parentRowSpace": 10,
   "placement": "CENTER",
-  "recaptchaType": "V3",
   "renderMode": "CANVAS",
-  "resetFormOnClick": false,
-  "responsiveBehavior": "hug",
-  "rightColumn": 63,
-  "text": "Confirm",
-  "topRow": 31,
-  "type": "BUTTON_WIDGET",
+  "rightColumn": 64,
+  "topRow": 45,
+  "type": "MENU_BUTTON_WIDGET",
   "version": 1,
-  "widgetId": "j6zcgyt6e3",
+  "widgetId": "zk99lf11y1",
   "widgetName": "Button_Submit"
 }
