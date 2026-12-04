@@ -291,6 +291,21 @@ export default {
                 optional("Network area", item.network_area_name);
                 optional("Persistence", quantity(item.persistence_factor, "years"));
                 optional("Legacy funding source", item.legacy_funding_source);
+                heading("Funding", 11);
+                field("Project Work Funding", money(item.total_funding));
+                table(["Fund", "Amount", "Department", "Section", "Parent fund", "Budget holder"],
+                    [35, 25, 31, 24, 29, 32], (fundingByWork.get(key) ?? []).map(contribution => [
+                        contribution.fund_name, money(contribution.funding_amount), contribution.department,
+                        contribution.section, contribution.parent_fund, contribution.budget_holder
+                    ]), "No funding lines recorded.");
+                heading("Costs", 11);
+                const workCosts = costsByWork.get(key) ?? [];
+                field("Project Work Net Cost", money(workCosts[0]?.work_net_cost));
+                field("Project Work Gross Cost", money(item.total_cost));
+                table(["Cost type", "Net cost", "Gross cost", "Actual or estimate", "Commentary"],
+                    [36, 25, 25, 30, 60], workCosts.map(cost => [
+                        cost.cost_type, money(cost.net_cost), money(cost.gross_cost), cost.actual_or_estimate, cost.commentary
+                    ]), "No cost types recorded.");
                 metrics(item);
                 rows(assessmentByWork.get(key) ?? [], assessment => {
                     heading(`Project Work Assessment: ${assessment.utility || "Utility not recorded"}`, 11);
@@ -314,21 +329,6 @@ export default {
                     optional("Emissions data source", assessment.stated_ghg_emission_data_source);
                     optional("Source URL", assessment.stated_ghg_emission_data_source_url);
                 }, "No assessments recorded.");
-                heading("Funding", 11);
-                field("Project Work Funding", money(item.total_funding));
-                table(["Fund", "Amount", "Department", "Section", "Parent fund", "Budget holder"],
-                    [35, 25, 31, 24, 29, 32], (fundingByWork.get(key) ?? []).map(contribution => [
-                        contribution.fund_name, money(contribution.funding_amount), contribution.department,
-                        contribution.section, contribution.parent_fund, contribution.budget_holder
-                    ]), "No funding lines recorded.");
-                heading("Costs", 11);
-                const workCosts = costsByWork.get(key) ?? [];
-                field("Project Work Net Cost", money(workCosts[0]?.work_net_cost));
-                field("Project Work Gross Cost", money(item.total_cost));
-                table(["Cost type", "Net cost", "Gross cost", "Actual or estimate", "Commentary"],
-                    [36, 25, 25, 30, 60], workCosts.map(cost => [
-                        cost.cost_type, money(cost.net_cost), money(cost.gross_cost), cost.actual_or_estimate, cost.commentary
-                    ]), "No cost types recorded.");
             }, "No project work recorded.");
 
             const banner = branding.uoe_banner;
