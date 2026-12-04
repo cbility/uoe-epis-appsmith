@@ -16,6 +16,7 @@ export default {
 				Options_Priority.run(),
 				Options_RiskStatus.run(),
 				Options_WorkType.run(),
+				Options_Employee.run(),
 				Select_Approvals.run(),
 				Select_BudgetContribution.run(),
 				Select_DRiskQuestionAnswers.run(),
@@ -24,8 +25,7 @@ export default {
 				Select_ProjectCosts.run(),
 				Select_ProjectTeam.run(),
 				Select_ProjectWork.run(),
-				Select_Short_ProjectAssessment.run(),
-				Options_Employee.run()
+				Select_Short_ProjectAssessment.run()
 			]
 		);
 	},
