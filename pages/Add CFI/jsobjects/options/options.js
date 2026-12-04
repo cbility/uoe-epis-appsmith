@@ -9,5 +9,5 @@ export default {
 	employee: Options_Employee.data?.map(row => ({label: row.full_name , value: row.employee_id})),
 	employee_department: Options_Employee.data?.map(row => ({label: row.department , value: row.employee_id})),
 	employee_section: Options_Employee.data?.map(row => ({label: row.section , value: row.employee_id})),
-	projects: Options_Project.data?.map(row => ({label: row.project , value: row.project_id}))
+	projects: projects.allProjects?.map(row => ({label: row.project , value: row.project_id}))
 };
