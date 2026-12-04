@@ -5,7 +5,7 @@
     "pluginType": "DB",
     "unpublishedAction": {
         "actionConfiguration": {
-            "body": "SELECT c.project_work_id, c.cost_type, c.net_cost, c.gross_cost,\n       c.actual_or_estimate, c.commentary\nFROM projects.project_work w\nJOIN projects.project_cost c USING (project_work_id)\nLEFT JOIN projects.project_cost_type t USING (cost_type)\nWHERE w.cfi_no = {{appsmith.store.cfi.cfi_no}}::integer\nORDER BY c.project_work_id, t.cost_type_order, c.cost_type;",
+            "body": "SELECT w.project_work_id, t.cost_type, c.net_cost, c.gross_cost,\n       c.actual_or_estimate, c.commentary,\n       SUM(c.net_cost) OVER (PARTITION BY w.project_work_id) AS work_net_cost,\n       SUM(c.net_cost) OVER () AS cfi_net_cost\nFROM projects.project_work w\nCROSS JOIN projects.project_cost_type t\nLEFT JOIN projects.project_cost c\n    ON c.project_work_id = w.project_work_id AND c.cost_type = t.cost_type\nWHERE w.cfi_no = {{appsmith.store.cfi.cfi_no}}::integer\nORDER BY w.project_work_id, t.cost_type_order, t.cost_type;",
             "encodeParamsToggle": true,
             "paginationType": "NONE",
             "pluginSpecifiedTemplates": [

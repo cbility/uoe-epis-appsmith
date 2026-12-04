@@ -46,10 +46,12 @@ export default {
             let cursor = contentTop;
             const missing = value => value == null || value === "";
             const display = value => missing(value) ? "Not recorded" : String(value);
-            const footer = `EPIS | ${display(cfi.project_code)} | ${projectName} | CFI Version ${display(cfi.cfi_version_number)} | CFI No. ${cfi.cfi_no}`;
+            const projectTitle = `${display(cfi.project_code)}: ${projectName}`;
+            const footer = `${projectTitle} | Version ${display(cfi.cfi_version_number)} | CFI ${cfi.cfi_no}`;
+            const footerLabel = "EPIS: Energy Projects Information System";
             doc.setFont("helvetica", "normal");
             doc.setFontSize(8);
-            const footerLines = doc.splitTextToSize(footer, textWidth);
+            const footerLines = doc.splitTextToSize(footer, textWidth - doc.getTextWidth(footerLabel) - 5);
             const footerTop = pageHeight - 9 - footerLines.length * 4;
             const bottom = footerTop - 10;
             const amount = new Intl.NumberFormat("en-GB", { style: "currency", currency: "GBP" });
@@ -140,6 +142,68 @@ export default {
             const optional = (label, value) => {
                 if (!missing(value)) field(label, value);
             };
+            const table = (headings, weights, entries, empty) => {
+                if (!entries.length) {
+                    text(empty);
+                    return;
+                }
+                const padding = 2;
+                const lineHeight = 4.2;
+                const minimumRowHeight = lineHeight + 2 * padding;
+                const weightTotal = weights.reduce((total, weight) => total + weight, 0);
+                const widths = weights.map(weight => textWidth * weight / weightTotal);
+                const wrap = (cells, isHeader) => {
+                    doc.setFontSize(9);
+                    doc.setFont("helvetica", isHeader ? "bold" : "normal");
+                    return cells.map((cell, index) => doc.splitTextToSize(String(cell ?? ""), widths[index] - 2 * padding));
+                };
+                const lineCount = cells => Math.max(1, ...cells.map(cell => cell.length));
+                const draw = (cells, offset, count, isHeader) => {
+                    const height = count * lineHeight + 2 * padding;
+                    doc.setFontSize(9);
+                    doc.setFont("helvetica", isHeader ? "bold" : "normal");
+                    doc.setTextColor(isHeader ? navy : bodyColour);
+                    doc.setDrawColor(ruleColour);
+                    doc.setLineWidth(0.2);
+                    doc.setFillColor("#EEF2F6");
+                    let left = margin;
+                    cells.forEach((cell, index) => {
+                        doc.rect(left, cursor, widths[index], height, isHeader ? "FD" : "S");
+                        cell.slice(offset, offset + count).forEach((line, lineIndex) => {
+                            if (line) doc.text(line, left + padding, cursor + padding + lineIndex * lineHeight, { baseline: "top" });
+                        });
+                        left += widths[index];
+                    });
+                    cursor += height;
+                };
+                const headerCells = wrap(headings, true);
+                const headerLines = lineCount(headerCells);
+                const headerHeight = headerLines * lineHeight + 2 * padding;
+                let needsHeader = true;
+                for (const entry of entries) {
+                    const cells = wrap(entry, false);
+                    const count = lineCount(cells);
+                    const rowHeight = count * lineHeight + 2 * padding;
+                    const required = rowHeight <= bottom - contentTop - headerHeight ? rowHeight : minimumRowHeight;
+                    if (cursor + required + (needsHeader ? headerHeight : 0) > bottom) {
+                        doc.addPage();
+                        cursor = contentTop;
+                        needsHeader = true;
+                    }
+                    if (needsHeader) draw(headerCells, 0, headerLines, true);
+                    needsHeader = false;
+                    for (let offset = 0; offset < count;) {
+                        const lines = Math.min(count - offset, Math.floor((bottom - cursor - 2 * padding) / lineHeight));
+                        draw(cells, offset, lines, false);
+                        offset += lines;
+                        if (offset < count) {
+                            doc.addPage();
+                            cursor = contentTop;
+                            draw(headerCells, 0, headerLines, true);
+                        }
+                    }
+                }
+            };
             const rows = (entries, render, empty) => {
                 if (!entries.length) text(empty);
                 for (const entry of entries) {
@@ -147,23 +211,24 @@ export default {
                     cursor += 2;
                 }
             };
-            const metrics = record => {
-                field("Simple payback", quantity(record.simple_payback_period, "years"));
-                field("Simple marginal abatement cost", missing(record.simple_marginal_abatement_cost) ? null : `${money(record.simple_marginal_abatement_cost)} / tCO2e`);
-                field("Approx. annual cost savings", money(record.approximate_annual_avoided_cost));
-                field("Approx. annual emissions savings", quantity(record.approximate_annual_avoided_ghg, "tCO2e"));
-                field("Expected lifetime cost savings", money(record.expected_lifetime_cost_savings));
-                field("Expected lifetime emissions savings", quantity(record.expected_lifetime_ghg_savings, "tCO2e"));
+            const metrics = (record, overall = false) => {
+                const metric = (label, value) => field(overall ? `Overall ${label.toLowerCase()}` : label, value);
+                metric("Simple payback", quantity(record.simple_payback_period, "years"));
+                metric("Simple marginal abatement cost", missing(record.simple_marginal_abatement_cost) ? null : `${money(record.simple_marginal_abatement_cost)} / tCO2e`);
+                metric("Approx. annual cost savings", money(record.approximate_annual_avoided_cost));
+                metric("Approx. annual emissions savings", quantity(record.approximate_annual_avoided_ghg, "tCO2e"));
+                metric("Expected lifetime cost savings", money(record.expected_lifetime_cost_savings));
+                metric("Expected lifetime emissions savings", quantity(record.expected_lifetime_ghg_savings, "tCO2e"));
             };
 
             section("Project Overview");
-            field("Project", `${display(cfi.project_code)} | ${projectName}`);
+            field("Project", projectTitle);
             field("Project status", cfi.project_status);
             if (!cfi.is_internal) field("RIBA stage", myProject?.riba_stage);
             field("Project summary", cfi.project_summary);
 
             section("CFI Overview");
-            field("CFI", `${cfi.cfi_no} | Version ${display(cfi.cfi_version_number)}`);
+            field("Version", cfi.cfi_version_number);
             field("CFI status", cfi.cfi_status_name);
             optional("Building", cfi.building_name);
             optional("Priority", cfi.priority_name);
@@ -177,14 +242,15 @@ export default {
             optional("Previous experience", cfi.previous_experience);
             optional("Revision notes", cfi.revision_notes);
             optional("Notes", cfi.notes);
-            heading("Assessment", 11);
-            metrics(cfi);
+            heading("Project Assessment", 11);
+            metrics(cfi, true);
             heading("Funding", 11);
-            field("Total funding", money(cfi.total_funding));
+            field("Total Funding", money(cfi.total_funding));
             if (cfi.cost_differs_funding === true) field("Funding differs from costs", "Yes");
             optional("Funding mismatch explanation", cfi.explain_cost_differs_funding);
             heading("Costs", 11);
-            field("Total gross cost", money(cfi.total_cost));
+            field("Total Net Cost", money(costs[0]?.cfi_net_cost));
+            field("Total Gross Cost", money(cfi.total_cost));
 
             section("Delivery Risks");
             rows(deliveryRisks, risk => {
@@ -222,7 +288,7 @@ export default {
                 optional("Network area", item.network_area_name);
                 optional("Persistence", quantity(item.persistence_factor, "years"));
                 optional("Legacy funding source", item.legacy_funding_source);
-                heading("Assessment", 11);
+                heading("Project Work Assessment", 11);
                 metrics(item);
                 rows(assessmentByWork.get(key) ?? [], assessment => {
                     heading(assessment.utility || "Assessment record", 10);
@@ -239,6 +305,7 @@ export default {
                     field("Expected annual emissions savings", quantity(assessment.expected_annual_ghg_savings, "tCO2e"));
                     optional("Calculated on", date(assessment.calculation_date));
                     optional("Calculated by", assessment.calculated_by);
+                    field("Checked by", assessment.checked_by_name);
                     optional("Savings start", date(assessment.est_savings_start));
                     optional("Savings end", date(assessment.est_savings_end));
                     optional("Emissions factor group", assessment.stated_ghg_emission_factor_group);
@@ -246,23 +313,20 @@ export default {
                     optional("Source URL", assessment.stated_ghg_emission_data_source_url);
                 }, "No assessments recorded.");
                 heading("Funding", 11);
-                field("Work funding total", money(item.total_funding));
-                rows(fundingByWork.get(key) ?? [], contribution => {
-                    field(contribution.fund_name || "Fund", money(contribution.funding_amount));
-                    optional("Department", contribution.department);
-                    optional("Section", contribution.section);
-                    optional("Parent fund", contribution.parent_fund);
-                    optional("Budget holder", contribution.budget_holder);
-                }, "No funding lines recorded.");
+                field("Total Funding", money(item.total_funding));
+                table(["Fund", "Amount", "Department", "Section", "Parent fund", "Budget holder"],
+                    [35, 25, 31, 24, 29, 32], (fundingByWork.get(key) ?? []).map(contribution => [
+                        contribution.fund_name, money(contribution.funding_amount), contribution.department,
+                        contribution.section, contribution.parent_fund, contribution.budget_holder
+                    ]), "No funding lines recorded.");
                 heading("Costs", 11);
-                field("Work gross cost total", money(item.total_cost));
-                rows(costsByWork.get(key) ?? [], cost => {
-                    heading(cost.cost_type || "Cost line", 10);
-                    field("Net cost", money(cost.net_cost));
-                    field("Gross cost", money(cost.gross_cost));
-                    optional("Actual or estimate", cost.actual_or_estimate);
-                    optional("Commentary", cost.commentary);
-                }, "No cost lines recorded.");
+                const workCosts = costsByWork.get(key) ?? [];
+                field("Total Net Cost", money(workCosts[0]?.work_net_cost));
+                field("Total Gross Cost", money(item.total_cost));
+                table(["Cost type", "Net cost", "Gross cost", "Actual or estimate", "Commentary"],
+                    [36, 25, 25, 30, 60], workCosts.map(cost => [
+                        cost.cost_type, money(cost.net_cost), money(cost.gross_cost), cost.actual_or_estimate, cost.commentary
+                    ]), "No cost types recorded.");
             }, "No project work recorded.");
 
             const banner = branding.uoe_banner;
@@ -275,6 +339,16 @@ export default {
                 doc.setFillColor("#223147");
                 doc.rect(0, 0, pageWidth, headerHeight, "F");
                 doc.addImage(banner, "WEBP", margin, (headerHeight - bannerHeight) / 2, bannerWidth, bannerHeight, "uoe-banner");
+                if (page === 1) {
+                    const headerRight = { align: "right", baseline: "top" };
+                    doc.setTextColor("#FFFFFF");
+                    doc.setFont("helvetica", "bold");
+                    doc.setFontSize(19);
+                    doc.text("Case for Investment", pageWidth - margin, 4, headerRight);
+                    doc.setFont("helvetica", "normal");
+                    doc.setFontSize(10);
+                    doc.text("Net Zero and Carbon Leadership", pageWidth - margin, 13, headerRight);
+                }
                 doc.setDrawColor(ruleColour);
                 doc.setLineWidth(0.2);
                 doc.line(margin, footerTop - 2, pageWidth - margin, footerTop - 2);
@@ -283,6 +357,7 @@ export default {
                 doc.setTextColor(navy);
                 doc.text(`Page ${page} of ${pages}`, pageWidth - margin, footerTop - 6, { align: "right", baseline: "top" });
                 footerLines.forEach((line, index) => doc.text(line, margin, footerTop + index * 4, { baseline: "top" }));
+                doc.text(footerLabel, pageWidth - margin, footerTop, { align: "right", baseline: "top" });
             }
 
             const londonTime = new Intl.DateTimeFormat("en-GB", {

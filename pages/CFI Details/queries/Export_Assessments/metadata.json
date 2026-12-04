@@ -5,7 +5,7 @@
     "pluginType": "DB",
     "unpublishedAction": {
         "actionConfiguration": {
-            "body": "SELECT a.*\nFROM projects.project_assessment_view a\nWHERE a.cfi_no = {{appsmith.store.cfi.cfi_no}}::integer\nORDER BY a.project_work_id, a.emission_source_id, a.project_assessment_id;",
+            "body": "SELECT a.*, checker.full_name AS checked_by_name\nFROM projects.project_assessment_view a\nLEFT JOIN projects.project_assessment assessment USING (project_assessment_id)\nLEFT JOIN projects.employee checker ON checker.employee_id = assessment.checked_by_employee_id\nWHERE a.cfi_no = {{appsmith.store.cfi.cfi_no}}::integer\nORDER BY a.project_work_id, a.emission_source_id, a.project_assessment_id;",
             "encodeParamsToggle": true,
             "paginationType": "NONE",
             "pluginSpecifiedTemplates": [
