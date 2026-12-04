@@ -2,6 +2,7 @@ export default {
 	legacy_projects_filtered_out: false,
 	async loadCFIs() {
 		// Manually run this query on page load so that it picks up the defaults from URL parameters
+		MultiSelectProject.setSelectedOptions(appsmith.URL.queryParams.projectIds ?? []);
 		await Select_CFIs.run();
 	},
 	async deleteCFI() {

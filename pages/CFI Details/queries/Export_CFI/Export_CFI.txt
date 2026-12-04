@@ -1,0 +1,9 @@
+SELECT v.*,
+       p.energy_status AS project_status,
+       c.project_summary, c.notes, c.previous_experience, c.revision_notes,
+       c.cost_differs_funding, submitter.full_name AS submitted_by
+FROM projects.cfi_view v
+JOIN projects.cfi c USING (cfi_no)
+LEFT JOIN projects.project_view p ON p.project_id = v.project_id
+LEFT JOIN projects.employee submitter ON submitter.employee_id = c.cfi_submitted_by_employee_id
+WHERE v.cfi_no = {{appsmith.store.cfi.cfi_no}}::integer;

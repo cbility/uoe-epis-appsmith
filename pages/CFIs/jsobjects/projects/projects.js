@@ -5,6 +5,7 @@ export default {
 	CFIs: [],
 
 	async init() {
+		await MultiSelectProject.setSelectedOptions(appsmith.URL.queryParams.projectIds ?? []);
 		await this.setMyprojectCore();
 		await this.setCFIs();
 		await this.setAllProjects();

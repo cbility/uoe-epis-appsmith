@@ -16,6 +16,7 @@ export default {
 				Options_Priority.run(),
 				Options_RiskStatus.run(),
 				Options_WorkType.run(),
+				Options_Employee.run(),
 				Select_Approvals.run(),
 				Select_BudgetContribution.run(),
 				Select_DRiskQuestionAnswers.run(),
@@ -24,16 +25,15 @@ export default {
 				Select_ProjectCosts.run(),
 				Select_ProjectTeam.run(),
 				Select_ProjectWork.run(),
-				Select_Short_ProjectAssessment.run(),
-				Options_Employee.run()
+				Select_Short_ProjectAssessment.run()
 			]
 		);
 	},
 	aggregateProjectMetrics() {
 		const data = appsmith.store.cfi;
-		const totalCost = data.total_cost.toLocaleString("en-GB", {minimumFractionDigits:2, maximumFractionDigits:2});
-		const approxAnnualAvoidedGhg = data.approximate_annual_avoided_ghg.toLocaleString("en-GB", {minimumFractionDigits:2, maximumFractionDigits:2});
-		const approxAnnualAvoidedCosts = data.approximate_annual_avoided_cost.toLocaleString("en-GB", {minimumFractionDigits:2, maximumFractionDigits:2});
+		const totalCost = data.total_cost?.toLocaleString("en-GB", {minimumFractionDigits:2, maximumFractionDigits:2}) ?? 0;
+		const approxAnnualAvoidedGhg = data.approximate_annual_avoided_ghg?.toLocaleString("en-GB", {minimumFractionDigits:2, maximumFractionDigits:2}) ?? 0;
+		const approxAnnualAvoidedCosts = data?.approximate_annual_avoided_cost?.toLocaleString("en-GB", {minimumFractionDigits:2, maximumFractionDigits:2}) ?? 0;
 		const totalPayback = this.judgePaybackPeriod(data.simple_payback_period);
 		const totalMAC = this.judgeSMAC(data.simple_marginal_abatement_cost);
 		return {totalCost, approxAnnualAvoidedGhg, approxAnnualAvoidedCosts, totalPayback, totalMAC};

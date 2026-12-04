@@ -1,0 +1,16 @@
+{
+  "gitSyncId": "6a60d6b58645f77de1f5ec75_6991dab0-c62e-4d94-b8f5-0285b5099460",
+  "id": "CFI Details_pdf",
+  "unpublishedCollection": {
+    "name": "pdf",
+    "pageId": "CFI Details",
+    "pluginId": "js-plugin",
+    "pluginType": "JS",
+    "variables": [
+      {
+        "name": "isExporting",
+        "value": "false"
+      }
+    ]
+  }
+}

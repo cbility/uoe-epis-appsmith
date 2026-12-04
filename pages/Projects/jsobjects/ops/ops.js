@@ -74,6 +74,7 @@ export default {
 			await COMMIT.run();
 			// display success message
 			showAlert("Inserted project " + Insert_Form.formData.project_code, "success")
+			await projects.setProjects();
 		} catch (err) {
 			// display error message
 			showAlert(err.message + ' Rolling back changes...', "error");

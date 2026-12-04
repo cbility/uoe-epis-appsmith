@@ -1,0 +1,6 @@
+SELECT a.*, checker.full_name AS checked_by_name
+FROM projects.project_assessment_view a
+LEFT JOIN projects.project_assessment assessment USING (project_assessment_id)
+LEFT JOIN projects.employee checker ON checker.employee_id = assessment.checked_by_employee_id
+WHERE a.cfi_no = {{appsmith.store.cfi.cfi_no}}::integer
+ORDER BY a.project_work_id, a.emission_source_id, a.project_assessment_id;

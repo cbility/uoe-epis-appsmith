@@ -1,7 +1,7 @@
 {
   "animateLoading": true,
   "borderRadius": "{{appsmith.theme.borderRadius.appBorderRadius}}",
-  "bottomRow": 93,
+  "bottomRow": 94,
   "boxShadow": "none",
   "buttonColor": "#d50032",
   "buttonVariant": "PRIMARY",
@@ -62,7 +62,7 @@
   "rightColumn": 24,
   "text": "Decline CFI",
   "tooltip": "{{descriptions.getDeclineButtonTooltip() }}",
-  "topRow": 89,
+  "topRow": 90,
   "type": "BUTTON_WIDGET",
   "version": 1,
   "widgetId": "34d8g3xg5v",

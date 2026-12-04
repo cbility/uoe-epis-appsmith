@@ -1,7 +1,7 @@
 {
   "animateLoading": true,
   "borderRadius": "{{appsmith.theme.borderRadius.appBorderRadius}}",
-  "bottomRow": 93,
+  "bottomRow": 94,
   "bottomRowBeforeCollapse": 105,
   "boxShadow": "none",
   "buttonColor": "#041e42",
@@ -65,7 +65,7 @@
   "rightColumn": 15,
   "text": "Approve CFI",
   "tooltip": "{{descriptions.getApprovalButtonTooltip() }}",
-  "topRow": 89,
+  "topRow": 90,
   "topRowBeforeCollapse": 101,
   "type": "BUTTON_WIDGET",
   "version": 1,

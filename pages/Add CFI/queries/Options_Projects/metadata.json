@@ -1,6 +1,6 @@
 {
   "gitSyncId": "6a60d6b58645f77de1f5ec75_5de3edd5-cc33-4da6-a291-5aa3855b9b33",
-  "id": "Add CFI_Options_Project",
+  "id": "Add CFI_Options_Projects",
   "pluginId": "postgres-plugin",
   "pluginType": "DB",
   "unpublishedAction": {
@@ -23,7 +23,7 @@
       "pluginId": "postgres-plugin"
     },
     "dynamicBindingPathList": [],
-    "name": "Options_Project",
+    "name": "Options_Projects",
     "pageId": "Add CFI",
     "runBehaviour": "AUTOMATIC",
     "userSetOnLoad": true

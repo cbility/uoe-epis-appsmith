@@ -100,9 +100,6 @@
       "key": "schema.__root_schema__.cellBorderRadius"
     },
     {
-      "key": "resetButtonStyles.buttonColor"
-    },
-    {
       "key": "resetButtonStyles.borderRadius"
     },
     {
@@ -113,9 +110,6 @@
     },
     {
       "key": "submitButtonStyles.borderRadius"
-    },
-    {
-      "key": "submitButtonStyles.buttonColor"
     },
     {
       "key": "schema.__root_schema__.children.project_id.defaultValue"
@@ -302,7 +296,7 @@
   "leftColumn": 0,
   "maxDynamicHeight": 9000,
   "minDynamicHeight": 4,
-  "onSubmit": "{{ops.insertInternalProject().then(() => Select_Project.run().then(() => closeModal(Insert_Modal.name) ))}}",
+  "onSubmit": "{{ops.insertInternalProject().then(() => closeModal(Insert_Modal.name) )}}",
   "originalBottomRow": 91,
   "originalTopRow": 11,
   "parentColumnSpace": 16.3125,
@@ -313,7 +307,7 @@
   "resetButtonStyles": {
     "borderRadius": "{{appsmith.theme.borderRadius.appBorderRadius}}",
     "boxShadow": "none",
-    "buttonColor": "{{appsmith.theme.colors.primaryColor}}",
+    "buttonColor": "#231f20",
     "buttonVariant": "SECONDARY"
   },
   "rightColumn": 64,
@@ -691,7 +685,7 @@
   "submitButtonStyles": {
     "borderRadius": "{{appsmith.theme.borderRadius.appBorderRadius}}",
     "boxShadow": "none",
-    "buttonColor": "{{appsmith.theme.colors.primaryColor}}",
+    "buttonColor": "#041e42",
     "buttonVariant": "PRIMARY"
   },
   "title": "Create new Project",

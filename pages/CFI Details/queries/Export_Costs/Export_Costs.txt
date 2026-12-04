@@ -1,0 +1,10 @@
+SELECT w.project_work_id, t.cost_type, c.net_cost, c.gross_cost,
+       c.actual_or_estimate, c.commentary,
+       SUM(c.net_cost) OVER (PARTITION BY w.project_work_id) AS work_net_cost,
+       SUM(c.net_cost) OVER () AS cfi_net_cost
+FROM projects.project_work w
+CROSS JOIN projects.project_cost_type t
+LEFT JOIN projects.project_cost c
+    ON c.project_work_id = w.project_work_id AND c.cost_type = t.cost_type
+WHERE w.cfi_no = {{appsmith.store.cfi.cfi_no}}::integer
+ORDER BY w.project_work_id, t.cost_type_order, t.cost_type;
