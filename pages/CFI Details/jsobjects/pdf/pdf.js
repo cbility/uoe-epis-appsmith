@@ -89,13 +89,13 @@ export default {
                 text(title, size, true);
                 cursor += 2;
             };
-            const section = title => {
+            const section = (title, size = 12) => {
                 ensureSpace(42);
                 cursor += 5;
                 doc.setFillColor(navy);
                 doc.rect(margin, cursor, textWidth, 9, "F");
                 doc.setFont("helvetica", "bold");
-                doc.setFontSize(12);
+                doc.setFontSize(size);
                 doc.setTextColor("#FFFFFF");
                 doc.text(title, margin + 3, cursor + 2, { baseline: "top" });
                 cursor += 12;
@@ -210,8 +210,8 @@ export default {
             };
             const rows = (entries, render, empty) => {
                 if (!entries.length) text(empty);
-                for (const entry of entries) {
-                    render(entry);
+                for (const [index, entry] of entries.entries()) {
+                    render(entry, index);
                     cursor += 2;
                 }
             };
@@ -283,10 +283,10 @@ export default {
                 optional("Commentary", approval.commentary);
             }, "This CFI is not approved.");
 
-            section("Project Work");
-            rows(work, item => {
+            section("Project Work", 14);
+            rows(work, (item, index) => {
                 const key = String(item.project_work_id);
-                workHeading(item.description_of_work || "Work description not recorded");
+                workHeading(`Project Work: ${index + 1}. ${item.description_of_work || "Work description not recorded"}`);
                 optional("Work type", item.work_type_name);
                 optional("Network area", item.network_area_name);
                 optional("Persistence", quantity(item.persistence_factor, "years"));
