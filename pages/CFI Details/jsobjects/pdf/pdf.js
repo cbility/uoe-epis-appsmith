@@ -336,6 +336,12 @@ export default {
             const image = doc.getImageProperties(banner);
             const bannerHeight = 13;
             const bannerWidth = bannerHeight * image.width / image.height;
+            const londonTime = new Intl.DateTimeFormat("en-GB", {
+                timeZone: "Europe/London", year: "numeric", month: "2-digit", day: "2-digit",
+                hour: "2-digit", minute: "2-digit", hourCycle: "h23"
+            });
+            const { year, month, day, hour, minute } = Object.fromEntries(londonTime.formatToParts(new Date()).map(part => [part.type, part.value]));
+            const exportedAt = `Exported at ${hour}:${minute} on ${day}/${month}/${year} (UK time)`;
             const pages = doc.getNumberOfPages();
             for (let page = 1; page <= pages; page++) {
                 doc.setPage(page);
@@ -358,16 +364,12 @@ export default {
                 doc.setFont("helvetica", "normal");
                 doc.setFontSize(8);
                 doc.setTextColor(navy);
+                doc.text(exportedAt, margin, footerTop - 6, { baseline: "top" });
                 doc.text(`Page ${page} of ${pages}`, pageWidth - margin, footerTop - 6, { align: "right", baseline: "top" });
                 footerLines.forEach((line, index) => doc.text(line, margin, footerTop + index * 4, { baseline: "top" }));
                 doc.text(footerLabel, pageWidth - margin, footerTop, { align: "right", baseline: "top" });
             }
 
-            const londonTime = new Intl.DateTimeFormat("en-GB", {
-                timeZone: "Europe/London", year: "numeric", month: "2-digit", day: "2-digit",
-                hour: "2-digit", minute: "2-digit", hourCycle: "h23"
-            });
-            const { year, month, day, hour, minute } = Object.fromEntries(londonTime.formatToParts(new Date()).map(part => [part.type, part.value]));
             const filenamePart = value => String(value ?? "").trim().replace(/[<>:"/\\|?*\u0000-\u001f\s]+/g, "-").replace(/^[.-]+|[.-]+$/g, "");
             const filename = `${filenamePart(cfi.project_code) || "No-project-code"}_${filenamePart(projectName) || "Unnamed-project"}_CFI-v${filenamePart(cfi.cfi_version_number) || "unknown"}_${year}-${month}-${day}-${hour}.${minute}.pdf`;
             const dataUri = doc.output("datauristring").replace(/;filename=[^;]+(?=;base64,)/, "");
