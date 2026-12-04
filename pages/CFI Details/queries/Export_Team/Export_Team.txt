@@ -1,4 +1,4 @@
-SELECT r.project_delivery_role, e.full_name
+SELECT r.project_delivery_role, e.full_name, e.email, e.section, e.role AS job_title
 FROM projects.project_delivery_role r
 LEFT JOIN projects.project_delivery_team t
     ON t.project_delivery_role = r.project_delivery_role

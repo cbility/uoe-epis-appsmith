@@ -41,6 +41,7 @@ export default {
             const navy = "#041E42";
             const bodyColour = "#252A30";
             const ruleColour = "#CBD5DF";
+            const labelFill = "#EEF2F6";
             const headerHeight = 22;
             const contentTop = headerHeight + 8;
             let cursor = contentTop;
@@ -121,7 +122,7 @@ export default {
                     const height = lines * lineHeight + 2 * padding;
                     doc.setDrawColor(ruleColour);
                     doc.setLineWidth(0.2);
-                    doc.setFillColor("#EEF2F6");
+                    doc.setFillColor(labelFill);
                     doc.rect(margin, cursor, labelWidth, height, "FD");
                     doc.rect(margin + labelWidth, cursor, textWidth - labelWidth, height, "S");
                     doc.setFont("helvetica", "bold");
@@ -165,9 +166,9 @@ export default {
                     doc.setTextColor(isHeader ? navy : bodyColour);
                     doc.setDrawColor(ruleColour);
                     doc.setLineWidth(0.2);
-                    doc.setFillColor("#EEF2F6");
                     let left = margin;
                     cells.forEach((cell, index) => {
+                        if (isHeader) doc.setFillColor(labelFill);
                         doc.rect(left, cursor, widths[index], height, isHeader ? "FD" : "S");
                         cell.slice(offset, offset + count).forEach((line, lineIndex) => {
                             if (line) doc.text(line, left + padding, cursor + padding + lineIndex * lineHeight, { baseline: "top" });
@@ -253,20 +254,19 @@ export default {
             field("Total Gross Cost", money(cfi.total_cost));
 
             section("Delivery Risks");
-            rows(deliveryRisks, risk => {
-                heading(risk.risk_question || "Delivery risk", 10);
-                field("Risk status", risk.risk_status ?? "Not answered");
-                optional("Commentary", risk.commentary);
-            }, "No delivery risk questions.");
+            table(["Question", "Risk status", "Commentary"], [75, 29, 72], deliveryRisks.map(risk => [
+                risk.risk_question || "Delivery risk", risk.risk_status ?? "Not answered", risk.commentary
+            ]), "No delivery risk questions.");
             section("Masterplanning Risks");
-            rows(masterplanningRisks, risk => {
-                heading(risk.risk_question || "Masterplanning risk", 10);
-                field("Answer", risk.question_answer == null ? "Not answered" : risk.question_answer ? "Yes" : "No");
-                optional("Commentary", risk.commentary);
-            }, "No masterplanning risk questions.");
+            table(["Question", "Answer", "Commentary"], [75, 29, 72], masterplanningRisks.map(risk => [
+                risk.risk_question || "Masterplanning risk",
+                risk.question_answer == null ? "Not answered" : risk.question_answer ? "Yes" : "No",
+                risk.commentary
+            ]), "No masterplanning risk questions.");
             section("Project Team");
-            if (!team.length) text("No team roles recorded.");
-            for (const member of team) field(member.project_delivery_role, member.full_name ?? "Unassigned");
+            table(["Delivery role", "Name", "Email", "Section", "Job title"], [32, 30, 48, 32, 34], team.map(member => [
+                member.project_delivery_role, member.full_name ?? "Unassigned", member.email, member.section, member.job_title
+            ]), "No team roles recorded.");
             section("Programme");
             rows(programme, milestone => {
                 field(milestone.milestone, date(milestone.milestone_date) ?? "Not dated");
@@ -278,7 +278,7 @@ export default {
                 field("Date", date(approval.approval_date));
                 field("Recorded by", approval.full_name);
                 optional("Commentary", approval.commentary);
-            }, "No approval decisions recorded.");
+            }, "This CFI is not approved");
 
             section("Project Work");
             rows(work, item => {
