@@ -338,16 +338,16 @@ export default {
                 doc.setPage(page);
                 doc.setFillColor("#223147");
                 doc.rect(0, 0, pageWidth, headerHeight, "F");
-                doc.addImage(banner, "WEBP", margin, (headerHeight - bannerHeight) / 2, bannerWidth, bannerHeight, "uoe-banner");
+                doc.addImage(banner, "WEBP", pageWidth - margin - bannerWidth, (headerHeight - bannerHeight) / 2, bannerWidth, bannerHeight, "uoe-banner");
                 if (page === 1) {
-                    const headerRight = { align: "right", baseline: "top" };
+                    const headerText = { align: "left", baseline: "top" };
                     doc.setTextColor("#FFFFFF");
                     doc.setFont("helvetica", "bold");
                     doc.setFontSize(19);
-                    doc.text("Case for Investment", pageWidth - margin, 4, headerRight);
+                    doc.text("Case for Investment", margin, 4, headerText);
                     doc.setFont("helvetica", "normal");
                     doc.setFontSize(10);
-                    doc.text("Net Zero and Carbon Leadership", pageWidth - margin, 13, headerRight);
+                    doc.text("Net Zero and Carbon Leadership", margin, 13, headerText);
                 }
                 doc.setDrawColor(ruleColour);
                 doc.setLineWidth(0.2);
