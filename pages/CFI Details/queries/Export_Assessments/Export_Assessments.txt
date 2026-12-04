@@ -1,0 +1,4 @@
+SELECT a.*
+FROM projects.project_assessment_view a
+WHERE a.cfi_no = {{appsmith.store.cfi.cfi_no}}::integer
+ORDER BY a.project_work_id, a.emission_source_id, a.project_assessment_id;

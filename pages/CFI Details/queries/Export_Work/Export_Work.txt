@@ -1,0 +1,6 @@
+SELECT w.*, wt.work_type_name, na.network_area_name
+FROM projects.project_work_view w
+LEFT JOIN projects.work_type wt USING (work_type_id)
+LEFT JOIN projects.network_area na USING (network_area_id)
+WHERE w.cfi_no = {{appsmith.store.cfi.cfi_no}}::integer
+ORDER BY w.project_work_id;

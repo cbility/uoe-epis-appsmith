@@ -1,0 +1,7 @@
+SELECT c.project_work_id, c.cost_type, c.net_cost, c.gross_cost,
+       c.actual_or_estimate, c.commentary
+FROM projects.project_work w
+JOIN projects.project_cost c USING (project_work_id)
+LEFT JOIN projects.project_cost_type t USING (cost_type)
+WHERE w.cfi_no = {{appsmith.store.cfi.cfi_no}}::integer
+ORDER BY c.project_work_id, t.cost_type_order, c.cost_type;
