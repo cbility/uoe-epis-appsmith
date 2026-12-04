@@ -1,7 +1,7 @@
 {
   "animateLoading": true,
   "borderRadius": "{{appsmith.theme.borderRadius.appBorderRadius}}",
-  "bottomRow": 93,
+  "bottomRow": 94,
   "bottomRowBeforeCollapse": 96,
   "boxShadow": "none",
   "buttonColor": "#041e42",
@@ -65,7 +65,7 @@
   "rightColumn": 64,
   "text": "Submit CFI",
   "tooltip": "{{descriptions.getSubmissionButtonTooltip()}}",
-  "topRow": 89,
+  "topRow": 90,
   "topRowBeforeCollapse": 92,
   "type": "BUTTON_WIDGET",
   "version": 1,

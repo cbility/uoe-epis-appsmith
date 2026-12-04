@@ -29,6 +29,9 @@ export default {
 			]
 		);
 	},
+	exportCFI() {
+		throw new Error("Not Implemented");
+	},
 	aggregateProjectMetrics() {
 		const data = appsmith.store.cfi;
 		const totalCost = data.total_cost.toLocaleString("en-GB", {minimumFractionDigits:2, maximumFractionDigits:2});
