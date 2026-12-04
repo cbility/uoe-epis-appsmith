@@ -1,7 +1,10 @@
 export default {
+    isExporting: false,
     async exportCFI() {
-        showAlert("Starting CFI PDF export...", "warning")
+        if (this.isExporting) return;
+        this.isExporting = true;
         try {
+            showAlert("Starting CFI PDF export...", "warning");
             const [headers, work, assessments, funding, costs, deliveryRisks, masterplanningRisks, team, programme, approvals] = await Promise.all([
                 Export_CFI.run(),
                 Export_Work.run(),
@@ -373,6 +376,8 @@ export default {
         } catch (err) {
             showAlert(err.message, "error");
             throw err;
+        } finally {
+            this.isExporting = false;
         }
     },
 }
