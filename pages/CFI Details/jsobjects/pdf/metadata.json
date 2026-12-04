@@ -6,6 +6,11 @@
     "pageId": "CFI Details",
     "pluginId": "js-plugin",
     "pluginType": "JS",
-    "variables": []
+    "variables": [
+      {
+        "name": "isExporting",
+        "value": "false"
+      }
+    ]
   }
 }
