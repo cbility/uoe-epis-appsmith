@@ -278,7 +278,7 @@ export default {
                 field("Date", date(approval.approval_date));
                 field("Recorded by", approval.full_name);
                 optional("Commentary", approval.commentary);
-            }, "This CFI is not approved");
+            }, "This CFI is not approved.");
 
             section("Project Work");
             rows(work, item => {
