@@ -116,10 +116,10 @@
       "key": "primaryColumns.question_answer.isCellEditable"
     },
     {
-      "key": "primaryColumns.commentary.isCellEditable"
+      "key": "primaryColumns.question_active.computedValue"
     },
     {
-      "key": "primaryColumns.question_active.computedValue"
+      "key": "primaryColumns.commentary.isCellEditable"
     }
   ],
   "dynamicPropertyPathList": [
@@ -136,13 +136,13 @@
       "key": "primaryColumns.question_answer.isCellEditable"
     },
     {
-      "key": "primaryColumns.commentary.isCellEditable"
-    },
-    {
       "key": "primaryColumns.EditActions1.onSave"
     },
     {
       "key": "primaryColumns.commentary.validation.isColumnEditableCellRequired"
+    },
+    {
+      "key": "primaryColumns.commentary.isCellEditable"
     }
   ],
   "dynamicTriggerPathList": [
