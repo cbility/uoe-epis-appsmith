@@ -1,6 +1,6 @@
 export default {
     async exportCFI() {
-			showAlert("Starting CFI PDF export...", "warning")
+        showAlert("Starting CFI PDF export...", "warning")
         try {
             const [headers, work, assessments, funding, costs, deliveryRisks, masterplanningRisks, team, programme, approvals] = await Promise.all([
                 Export_CFI.run(),
@@ -38,10 +38,20 @@ export default {
             const pageWidth = doc.internal.pageSize.getWidth();
             const pageHeight = doc.internal.pageSize.getHeight();
             const textWidth = pageWidth - 2 * margin;
-            const bottom = pageHeight - 21;
-            let cursor = margin;
+            const navy = "#041E42";
+            const bodyColour = "#252A30";
+            const ruleColour = "#CBD5DF";
+            const headerHeight = 22;
+            const contentTop = headerHeight + 8;
+            let cursor = contentTop;
             const missing = value => value == null || value === "";
             const display = value => missing(value) ? "Not recorded" : String(value);
+            const footer = `EPIS | ${display(cfi.project_code)} | ${projectName} | CFI Version ${display(cfi.cfi_version_number)} | CFI No. ${cfi.cfi_no}`;
+            doc.setFont("helvetica", "normal");
+            doc.setFontSize(8);
+            const footerLines = doc.splitTextToSize(footer, textWidth);
+            const footerTop = pageHeight - 9 - footerLines.length * 4;
+            const bottom = footerTop - 10;
             const amount = new Intl.NumberFormat("en-GB", { style: "currency", currency: "GBP" });
             const decimal = new Intl.NumberFormat("en-GB", { maximumFractionDigits: 2 });
             const money = value => missing(value) ? null : amount.format(value);
@@ -52,15 +62,15 @@ export default {
                 return Number.isNaN(parsed.getTime()) ? value : parsed.toLocaleDateString("en-GB", { timeZone: "Europe/London" });
             };
             const ensureSpace = height => {
-                if (cursor + height <= bottom) return;
+                if (cursor + height <= bottom || cursor === contentTop) return;
                 doc.addPage();
-                cursor = margin;
+                cursor = contentTop;
             };
             const text = (value, size = 10, bold = false) => {
                 const lineHeight = size * 0.47;
                 doc.setFont("helvetica", bold ? "bold" : "normal");
                 doc.setFontSize(size);
-                doc.setTextColor(bold ? "#142949" : "#252a30");
+                doc.setTextColor(bold ? navy : bodyColour);
                 for (const line of doc.splitTextToSize(display(value), textWidth)) {
                     ensureSpace(lineHeight);
                     doc.text(line, margin, cursor, { baseline: "top" });
@@ -73,7 +83,60 @@ export default {
                 text(title, size, true);
                 cursor += 2;
             };
-            const field = (label, value) => text(`${label}: ${display(value)}`);
+            const section = title => {
+                ensureSpace(42);
+                cursor += 5;
+                doc.setFillColor(navy);
+                doc.rect(margin, cursor, textWidth, 9, "F");
+                doc.setFont("helvetica", "bold");
+                doc.setFontSize(12);
+                doc.setTextColor("#FFFFFF");
+                doc.text(title, margin + 3, cursor + 2, { baseline: "top" });
+                cursor += 12;
+            };
+            const workHeading = title => {
+                ensureSpace(25);
+                cursor += 4;
+                doc.setDrawColor(navy);
+                doc.setLineWidth(0.4);
+                doc.line(margin, cursor, pageWidth - margin, cursor);
+                heading(title, 12);
+            };
+            const field = (label, value) => {
+                const labelWidth = 58;
+                const padding = 2;
+                const lineHeight = 4.5;
+                doc.setFontSize(10);
+                doc.setFont("helvetica", "bold");
+                const labels = doc.splitTextToSize(display(label), labelWidth - 2 * padding);
+                doc.setFont("helvetica", "normal");
+                const values = doc.splitTextToSize(display(value), textWidth - labelWidth - 2 * padding);
+                const lineCount = Math.max(labels.length, values.length);
+                const rowHeight = lineCount * lineHeight + 2 * padding;
+                ensureSpace(rowHeight <= bottom - contentTop ? rowHeight : lineHeight + 2 * padding);
+                for (let offset = 0; offset < lineCount;) {
+                    const lines = Math.min(lineCount - offset, Math.floor((bottom - cursor - 2 * padding) / lineHeight));
+                    const height = lines * lineHeight + 2 * padding;
+                    doc.setDrawColor(ruleColour);
+                    doc.setLineWidth(0.2);
+                    doc.setFillColor("#EEF2F6");
+                    doc.rect(margin, cursor, labelWidth, height, "FD");
+                    doc.rect(margin + labelWidth, cursor, textWidth - labelWidth, height, "S");
+                    doc.setFont("helvetica", "bold");
+                    doc.setTextColor(navy);
+                    const labelLines = labels.slice(offset, offset + lines);
+                    if (!labelLines.length && offset >= labels.length) {
+                        labelLines.push(...labels.slice(0, lines));
+                    }
+                    labelLines.forEach((line, index) => doc.text(line, margin + padding, cursor + padding + index * lineHeight, { baseline: "top" }));
+                    doc.setFont("helvetica", "normal");
+                    doc.setTextColor(bodyColour);
+                    values.slice(offset, offset + lines).forEach((line, index) => doc.text(line, margin + labelWidth + padding, cursor + padding + index * lineHeight, { baseline: "top" }));
+                    cursor += height;
+                    offset += lines;
+                    if (offset < lineCount) ensureSpace(lineHeight + 2 * padding);
+                }
+            };
             const optional = (label, value) => {
                 if (!missing(value)) field(label, value);
             };
@@ -93,22 +156,16 @@ export default {
                 field("Expected lifetime emissions savings", quantity(record.expected_lifetime_ghg_savings, "tCO2e"));
             };
 
-            const banner = branding.uoe_banner;
-            const image = doc.getImageProperties(banner);
-            const bannerWidth = Math.min(textWidth, 33 * image.width / image.height);
-            const bannerHeight = bannerWidth * image.height / image.width;
-            doc.addImage(banner, "WEBP", margin, cursor, bannerWidth, bannerHeight);
-            cursor += bannerHeight + 2;
-            heading("Project Overview");
-            text(`${display(cfi.project_code)} | ${projectName}`, 12, true);
+            section("Project Overview");
+            field("Project", `${display(cfi.project_code)} | ${projectName}`);
             field("Project status", cfi.project_status);
             if (!cfi.is_internal) field("RIBA stage", myProject?.riba_stage);
             field("Project summary", cfi.project_summary);
 
-            heading("CFI Overview");
+            section("CFI Overview");
             field("CFI", `${cfi.cfi_no} | Version ${display(cfi.cfi_version_number)}`);
             field("CFI status", cfi.cfi_status_name);
-            optional("Building", cfi.building || cfi.building_name || cfi.building_number);
+            optional("Building", cfi.building_name);
             optional("Priority", cfi.priority_name);
             optional("Created", date(cfi.cfi_created_date));
             optional("Submitted", date(cfi.cfi_submission_date));
@@ -129,10 +186,38 @@ export default {
             heading("Costs", 11);
             field("Total gross cost", money(cfi.total_cost));
 
-            heading("Project Work");
+            section("Delivery Risks");
+            rows(deliveryRisks, risk => {
+                heading(risk.risk_question || "Delivery risk", 10);
+                field("Risk status", risk.risk_status ?? "Not answered");
+                optional("Commentary", risk.commentary);
+            }, "No delivery risk questions.");
+            section("Masterplanning Risks");
+            rows(masterplanningRisks, risk => {
+                heading(risk.risk_question || "Masterplanning risk", 10);
+                field("Answer", risk.question_answer == null ? "Not answered" : risk.question_answer ? "Yes" : "No");
+                optional("Commentary", risk.commentary);
+            }, "No masterplanning risk questions.");
+            section("Project Team");
+            if (!team.length) text("No team roles recorded.");
+            for (const member of team) field(member.project_delivery_role, member.full_name ?? "Unassigned");
+            section("Programme");
+            rows(programme, milestone => {
+                field(milestone.milestone, date(milestone.milestone_date) ?? "Not dated");
+                optional("Commentary", milestone.commentary);
+            }, "No programme milestones recorded.");
+            section("Approval History");
+            rows(approvals, approval => {
+                heading(approval.approval_type || "Decision", 10);
+                field("Date", date(approval.approval_date));
+                field("Recorded by", approval.full_name);
+                optional("Commentary", approval.commentary);
+            }, "No approval decisions recorded.");
+
+            section("Project Work");
             rows(work, item => {
                 const key = String(item.project_work_id);
-                heading(`Work #${key}: ${display(item.description_of_work)}`, 12);
+                workHeading(item.description_of_work || "Work description not recorded");
                 optional("Work type", item.work_type_name);
                 optional("Network area", item.network_area_name);
                 optional("Persistence", quantity(item.persistence_factor, "years"));
@@ -173,47 +258,31 @@ export default {
                 field("Work gross cost total", money(item.total_cost));
                 rows(costsByWork.get(key) ?? [], cost => {
                     heading(cost.cost_type || "Cost line", 10);
-                    text(`Net: ${display(money(cost.net_cost))} | Gross: ${display(money(cost.gross_cost))}`);
+                    field("Net cost", money(cost.net_cost));
+                    field("Gross cost", money(cost.gross_cost));
                     optional("Actual or estimate", cost.actual_or_estimate);
                     optional("Commentary", cost.commentary);
                 }, "No cost lines recorded.");
             }, "No project work recorded.");
 
-            heading("Delivery Risks");
-            rows(deliveryRisks, risk => {
-                heading(risk.risk_question || "Delivery risk", 10);
-                field("Risk status", risk.risk_status ?? "Not answered");
-                optional("Commentary", risk.commentary);
-            }, "No delivery risk questions.");
-            heading("Masterplanning Risks");
-            rows(masterplanningRisks, risk => {
-                heading(risk.risk_question || "Masterplanning risk", 10);
-                field("Answer", risk.question_answer == null ? "Not answered" : risk.question_answer ? "Yes" : "No");
-                optional("Commentary", risk.commentary);
-            }, "No masterplanning risk questions.");
-            heading("Project Team");
-            rows(team, member => field(member.project_delivery_role, member.full_name ?? "Unassigned"), "No team roles recorded.");
-            heading("Programme");
-            rows(programme, milestone => {
-                field(milestone.milestone, date(milestone.milestone_date) ?? "Not dated");
-                optional("Commentary", milestone.commentary);
-            }, "No programme milestones recorded.");
-            heading("Approval History");
-            rows(approvals, approval => {
-                heading(approval.approval_type || "Decision", 10);
-                field("Date", date(approval.approval_date));
-                field("Recorded by", approval.full_name);
-                optional("Commentary", approval.commentary);
-            }, "No approval decisions recorded.");
-
+            const banner = branding.uoe_banner;
+            const image = doc.getImageProperties(banner);
+            const bannerHeight = 13;
+            const bannerWidth = bannerHeight * image.width / image.height;
             const pages = doc.getNumberOfPages();
             for (let page = 1; page <= pages; page++) {
                 doc.setPage(page);
+                doc.setFillColor("#223147");
+                doc.rect(0, 0, pageWidth, headerHeight, "F");
+                doc.addImage(banner, "WEBP", margin, (headerHeight - bannerHeight) / 2, bannerWidth, bannerHeight, "uoe-banner");
+                doc.setDrawColor(ruleColour);
+                doc.setLineWidth(0.2);
+                doc.line(margin, footerTop - 2, pageWidth - margin, footerTop - 2);
                 doc.setFont("helvetica", "normal");
-                doc.setFontSize(9);
-                doc.setTextColor("#495665");
-                doc.text(`CFI ${cfi.cfi_no} | Version ${display(cfi.cfi_version_number)}`, margin, pageHeight - 11);
-                doc.text(`Page ${page} of ${pages}`, pageWidth - margin, pageHeight - 11, { align: "right" });
+                doc.setFontSize(8);
+                doc.setTextColor(navy);
+                doc.text(`Page ${page} of ${pages}`, pageWidth - margin, footerTop - 6, { align: "right", baseline: "top" });
+                footerLines.forEach((line, index) => doc.text(line, margin, footerTop + index * 4, { baseline: "top" }));
             }
 
             const londonTime = new Intl.DateTimeFormat("en-GB", {
@@ -224,7 +293,7 @@ export default {
             const filenamePart = value => String(value ?? "").trim().replace(/[<>:"/\\|?*\u0000-\u001f\s]+/g, "-").replace(/^[.-]+|[.-]+$/g, "");
             const filename = `${filenamePart(cfi.project_code) || "No-project-code"}_${filenamePart(projectName) || "Unnamed-project"}_CFI-v${filenamePart(cfi.cfi_version_number) || "unknown"}_${year}-${month}-${day}-${hour}.${minute}.pdf`;
             const dataUri = doc.output("datauristring").replace(/;filename=[^;]+(?=;base64,)/, "");
-						showAlert("Created CFI PDF. Opening...", "success")
+            showAlert("Created CFI PDF. Opening...", "success")
             await download(dataUri, filename, "application/pdf");
         } catch (err) {
             showAlert(err.message, "error");
