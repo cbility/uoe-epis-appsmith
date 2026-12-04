@@ -1,5 +1,6 @@
 export default {
     async exportCFI() {
+			showAlert("Starting CFI PDF export...", "warning")
         try {
             const [headers, work, assessments, funding, costs, deliveryRisks, masterplanningRisks, team, programme, approvals] = await Promise.all([
                 Export_CFI.run(),
@@ -223,6 +224,7 @@ export default {
             const filenamePart = value => String(value ?? "").trim().replace(/[<>:"/\\|?*\u0000-\u001f\s]+/g, "-").replace(/^[.-]+|[.-]+$/g, "");
             const filename = `${filenamePart(cfi.project_code) || "No-project-code"}_${filenamePart(projectName) || "Unnamed-project"}_CFI-v${filenamePart(cfi.cfi_version_number) || "unknown"}_${year}-${month}-${day}-${hour}.${minute}.pdf`;
             const dataUri = doc.output("datauristring").replace(/;filename=[^;]+(?=;base64,)/, "");
+						showAlert("Created CFI PDF. Opening...", "success")
             await download(dataUri, filename, "application/pdf");
         } catch (err) {
             showAlert(err.message, "error");
