@@ -286,7 +286,7 @@ export default {
             section("Project Work", 14);
             rows(work, (item, index) => {
                 const key = String(item.project_work_id);
-                workHeading(`Project Work: ${index + 1}. ${item.description_of_work || "Work description not recorded"}`);
+                workHeading(`Project Work ${index + 1}: ${item.description_of_work || "Work description not recorded"}`);
                 optional("Work type", item.work_type_name);
                 optional("Network area", item.network_area_name);
                 optional("Persistence", quantity(item.persistence_factor, "years"));
