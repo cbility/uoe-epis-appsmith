@@ -291,10 +291,9 @@ export default {
                 optional("Network area", item.network_area_name);
                 optional("Persistence", quantity(item.persistence_factor, "years"));
                 optional("Legacy funding source", item.legacy_funding_source);
-                heading("Project Work Assessment", 11);
                 metrics(item);
                 rows(assessmentByWork.get(key) ?? [], assessment => {
-                    heading(assessment.utility || "Assessment record", 10);
+                    heading(`Project Work Assessment: ${assessment.utility || "Utility not recorded"}`, 11);
                     field("Baseline annual demand", quantity(assessment.baseline_demand_per_annum, assessment.unit));
                     optional("Baseline measurement type", assessment.baseline_measurement_type);
                     field("Post-project annual demand", quantity(assessment.post_project_demand_per_annum, assessment.unit));
@@ -316,7 +315,7 @@ export default {
                     optional("Source URL", assessment.stated_ghg_emission_data_source_url);
                 }, "No assessments recorded.");
                 heading("Funding", 11);
-                field("Total Funding", money(item.total_funding));
+                field("Project Work Funding", money(item.total_funding));
                 table(["Fund", "Amount", "Department", "Section", "Parent fund", "Budget holder"],
                     [35, 25, 31, 24, 29, 32], (fundingByWork.get(key) ?? []).map(contribution => [
                         contribution.fund_name, money(contribution.funding_amount), contribution.department,
@@ -324,8 +323,8 @@ export default {
                     ]), "No funding lines recorded.");
                 heading("Costs", 11);
                 const workCosts = costsByWork.get(key) ?? [];
-                field("Total Net Cost", money(workCosts[0]?.work_net_cost));
-                field("Total Gross Cost", money(item.total_cost));
+                field("Project Work Net Cost", money(workCosts[0]?.work_net_cost));
+                field("Project Work Gross Cost", money(item.total_cost));
                 table(["Cost type", "Net cost", "Gross cost", "Actual or estimate", "Commentary"],
                     [36, 25, 25, 30, 60], workCosts.map(cost => [
                         cost.cost_type, money(cost.net_cost), money(cost.gross_cost), cost.actual_or_estimate, cost.commentary
@@ -341,7 +340,7 @@ export default {
                 hour: "2-digit", minute: "2-digit", hourCycle: "h23"
             });
             const { year, month, day, hour, minute } = Object.fromEntries(londonTime.formatToParts(new Date()).map(part => [part.type, part.value]));
-            const exportedAt = `Exported at ${hour}:${minute} on ${day}/${month}/${year} (UK time)`;
+            const exportedAt = `Exported at ${hour}:${minute} on ${day}/${month}/${year}`;
             const pages = doc.getNumberOfPages();
             for (let page = 1; page <= pages; page++) {
                 doc.setPage(page);
