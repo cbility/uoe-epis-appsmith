@@ -28,7 +28,7 @@
   "mobileRightColumn": 64,
   "mobileTopRow": 1,
   "needsErrorInfo": false,
-  "onClick": "{{ops.exportCFI()\n}}",
+  "onClick": "{{pdf.exportCFI()\n}}",
   "parentColumnSpace": 20.3125,
   "parentId": "0",
   "parentRowSpace": 10,
